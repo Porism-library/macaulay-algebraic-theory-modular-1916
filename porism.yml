@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: macaulay-algebraic-theory-modular-1916
+scan: {provider: internet-archive, provider_id: "algebraictheoryo00macauoft", sha256: e85a7adbf1ebc70f9bfb66ef660926b2960c53b7c8693a1d3024251353ec8d5c}
