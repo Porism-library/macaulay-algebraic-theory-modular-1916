@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: F. S. Macaulay, The algebraic theory of modular systems, Cambridge, Cambridge University Press, 1916. -->
+<!-- Catalog record: books/macaulay-algebraic-theory-modular-1916.yml.  Scan: internet-archive algebraictheoryo00macauoft. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-macaulay-algebraic-theory-modular-1916">
+        <title>The algebraic theory of modular systems</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Preface, printed pages v-vi -->
+            <xi:include href="entries/preface.ptx"/>
+            <!-- Original: Definitions, printed pages xi-xii -->
+            <xi:include href="entries/definitions.ptx"/>
+            <!-- Original: List of References, printed pages xiii-xiv -->
+            <xi:include href="entries/references.ptx"/>
+        </frontmatter>
+
+        <!-- Original: Introduction, printed pages 1-2 -->
+        <xi:include href="entries/introduction.ptx"/>
+        <!-- Original: I. The Resultant, printed pages 3-17 -->
+        <xi:include href="entries/ch1.ptx"/>
+        <!-- Original: II. The Resolvent, printed pages 18-28 -->
+        <xi:include href="entries/ch2.ptx"/>
+        <!-- Original: III. General Properties of Modules, printed pages 29-63 -->
+        <xi:include href="entries/ch3.ptx"/>
+        <!-- Original: IV. The Inverse System and Modular Equations, printed pages 64-100 -->
+        <xi:include href="entries/ch4.ptx"/>
+
+        <backmatter>
+            <!-- Original: Note on the Theory of Ideals, printed pages 101-112 -->
+            <xi:include href="entries/note-ideals.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
