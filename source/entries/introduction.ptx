@@ -1,7 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="introduction" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Introduction</title>
+
+    <!-- page 1 (PDF 21) -->
+    <!-- The page prints the title of the book, "The Algebraic Theory of Modular Systems", above the heading "Introduction". -->
+
+    <!-- Original: unnumbered Definition, page 1 -->
+    <definition xml:id="introduction-definition-modular-system">
+        <statement>
+            <p>
+                A modular system is an infinite aggregate of polynomials, or whole functions<!-- Original: footnote *, page 1 --><fn xml:id="introduction-fn-whole-function">We use the term <em>whole function</em> throughout the text (but not in the <xref ref="note-ideals" text="custom">Note at the end</xref>) as equivalent to <em>polynomial</em> and as meaning a <em>whole rational function</em>.</fn> of <m>n</m> variables <m>x_1, x_2, \ldots, x_n</m>, defined by the property that if <m>F</m>, <m>F_1</m>, <m>F_2</m> belong to the system <m>F_1 + F_2</m> and <m>AF</m> also belong to the system, where <m>A</m> is any polynomial in <m>x_1, x_2, \ldots, x_n</m>.
+            </p>
+        </statement>
+    </definition>
+
     <p>
-        Not yet transcribed (printed pages 1-2).
+        Hence if <m>F_1, F_2, \ldots, F_k</m> belong to a modular system so also does <m>A_1F_1 + A_2F_2 + \ldots + A_kF_k</m>, where <m>A_1, A_2, \ldots, A_k</m> are arbitrary polynomials.
+    </p>
+
+    <p>
+        Besides the algebraic or relative theory of modular systems there is a still more difficult and varied absolute theory. We shall only consider the latter theory in so far as it is necessary for the former.
+    </p>
+
+    <p>
+        In the algebraic theory polynomials such as <m>F</m> and <m>aF</m>, where <m>a</m> is a quantity not involving the variables, are not regarded as different polynomials, and any polynomial of degree zero is equivalent to <m>1</m>. No restriction is placed on the coefficients of <m>F_1, F_2, \ldots, F_k</m> except in so far as they may involve arbitrary parameters <m>u_1, u_2, \ldots</m>, in which case they are restricted to being rational functions of such parameters. The same restriction applies to the coefficients of the arbitrary polynomials <m>A_1, A_2, \ldots, A_k</m> above.
+    </p>
+
+    <p>
+        In the absolute theory the coefficients of <m>F_1, F_2, \ldots, A_1, A_2, \ldots</m> are restricted to a domain of integrity, generally ordinary integers or whole functions of parameters <m>u_1, u_2, \ldots</m> with integral coefficients; and a polynomial of degree zero other than <m>1</m> or a unit is not equivalent to <m>1</m>.
+    </p>
+
+    <!-- page 2 (PDF 22) -->
+    <!-- Original: unnumbered "Definitions." (plural run-in head over four paragraphs), page 2 -->
+    <definition xml:id="introduction-definition-module">
+        <statement>
+            <p>
+                A modular system will be called a <em>module</em> (of polynomials).
+            </p>
+
+            <p>
+                Any polynomial <m>F</m> belonging to a module <m>M</m> is called a <em>member</em> (or element) of <m>M</m>.
+            </p>
+
+            <p>
+                According as we wish to denote that <m>F</m> is a member of <m>M</m> in the relative or absolute sense we shall write <m>F = 0 \bmod M</m>, or <m>F \equiv 0 \bmod M</m>. The notation <m>F \equiv 0 \bmod M</m> only comes into use in the sequel in connection with the Resultant.
+            </p>
+
+            <p>
+                <!-- The first F_1 below has a broken F in the print (PDF 22); the reading is certain. -->
+                A <em>basis</em> of a module <m>M</m> is any set of members <m>F_1, F_2, \ldots, F_k</m> such that every member of <m>M</m> is of the form <m>X_1F_1 + X_2F_2 + \ldots + X_kF_k</m>, where <m>X_1, X_2, \ldots, X_k</m> are polynomials.
+            </p>
+        </statement>
+    </definition>
+
+    <!-- Original: unnumbered theorem without a heading, statement in italic, page 2 -->
+    <theorem xml:id="introduction-theorem-finite-basis">
+        <statement>
+            <p>
+                Every module of polynomials has a basis consisting of a finite number of members (Hilbert's theorem, § 37<!-- XREF: ch3, § 37 -->).
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        The proof of this theorem is from first principles, and its truth will be assumed throughout.
+    </p>
+
+    <p>
+        The theory of modular systems is very incomplete and offers a wide field for research. The object of the algebraic theory is to discover those general properties of a module which will afford a means of answering the question whether a given polynomial is a member of a given module or not. Such a question in its simpler aspect is of importance in Geometry and in its general aspect is of importance in Algebra. The theory resembles Geometry in including a great variety of detached and disconnected theorems. As a branch of Algebra it may be regarded as a generalized theory of the solution of equations in several unknowns, and assumes that any given algebraic equation in one unknown can be completely solved. In order that a polynomial <m>F</m> may be a member of a module <m>M</m> whose basis <m>(F_1, F_2, \ldots, F_k)</m> is given it is evident that <m>F</m> must vanish for all finite solutions (whether finite or infinite in number) of the equations <m>F_1 = F_2 = \ldots = F_k = 0</m>. These conditions are <em>sufficient</em> if <m>M</m> resolves into what are called <em>prime modules</em><!-- Original: footnote *, page 2 --><fn xml:id="introduction-fn-cayley-salmon">Cayley and Salmon constantly assume this. Salmon also discusses particular cases of a number of important and suggestive problems connected with modular systems (Sa<!-- XREF: references, (Sa) -->).</fn>; otherwise they are not sufficient, and <m>F</m> must satisfy further conditions, also connected with the solutions, which may be difficult to express concretely. The first step is to find all the solutions of the equations <m>F_1 = F_2 = \ldots = F_k = 0</m>; and this is completely accomplished in the theories of the resultant and resolvent.
     </p>
 </chapter>
