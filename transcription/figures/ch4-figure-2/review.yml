@@ -1,0 +1,27 @@
+figure: ch4-figure-2
+findings:
+  - kind: label
+    severity: minor
+    where: "compartment l_1 of the lower array, third dashed row, x = 356 to 364, y = 289"
+    scan_shows: "The third row has one dash left of the label and two clear dashes right of the label, near x = 380 and x = 392. Between the letter l and those two dashes there is only the subscript, whose top stroke may or may not include a dash."
+    redraw_shows: "Three dashes right of the letter l. The first of the three runs into the upper part of the subscript 1, so the subscript looks as if it had a bar on its right side."
+    confidence: medium
+  - kind: label
+    severity: minor
+    where: "compartment l_1 of the upper array, second dashed row, x = 354 to 366, y = 969"
+    scan_shows: "A dash touches the end of the letter l and the top of the slanted subscript; the stem of the subscript hangs clear below the dash."
+    redraw_shows: "The dash runs through the upper part of the subscript 1 and sticks out to its right, which makes the subscript slightly harder to read."
+    confidence: medium
+  - kind: label
+    severity: minor
+    where: "lower array, compartment l_1 + 2, subscript near x = 600, y = 105 to 124; upper array, compartment l_1 + 2, subscript foot near x = 622, y = 789"
+    scan_shows: "The foot of each slanted subscript touches a dash of the row below the label. In the lower compartment the dash of the middle row lies between the letter l and the subscript, clear of the subscript."
+    redraw_shows: "Dashes lie along the foot of each subscript 1 and thicken the foot; in the lower compartment a dash of the middle row also touches the top of the subscript."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "annotations box-low-2, box-low-3 and out-low-1"
+    scan_shows: "The text makes each compartment of the inverse array from l_1 on inverse to the compartment of the same name in the dialytic array, and continues the rows of l_1 + 1 backwards so as to be inverse to the first set of rows of the dialytic array."
+    redraw_shows: "Only compartments l one and l one plus one are called inverse to their counterparts; l one plus two and l one plus three are only said to be in the same column. The purpose of the backward continuation is not stated."
+    confidence: medium
+summary: "All three rules, eleven compartments, eleven labels and every dashed row of the scan are present in the right place, with the same corner contacts and row counts, and nothing is added apart from one doubtful dash. The remaining differences are small: a few dashes run into the subscripts, and the annotations could say more about which compartments are inverse."

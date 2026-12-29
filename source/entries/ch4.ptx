@@ -195,7 +195,8 @@
         <!-- Original: unnumbered diagram without a caption, page 67; the page sets it in the middle of the paragraph above, after "we obtain a power" -->
         <figure xml:id="ch4-figure-dialytic-inverse-arrays">
             <caption/>
-            <image source="ch4-figure-1" width="98%">
+            <image width="98%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch4-figure-1.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two arrays, one above the other, separated by a horizontal rule, with a rule above the upper array and a rule below the lower one. The rows of both arrays are drawn as dashed lines. Over the top rule the columns are headed <m>\omega_1, \omega_2, \omega_3</m> and a row of dashes; under the bottom rule they are labelled <m>\omega_{-1}, \omega_{-2}, \omega_{-3}</m> and a row of dashes.
@@ -207,6 +208,215 @@
                         The lower array, the inverse array, begins at the first column with three small compartments labelled <m>0</m>, <m>1</m>, <m>2</m>, also descending to the right. After a gap come four compartments labelled <m>l</m>, <m>l + 1</m>, <m>l + 2</m>, <m>l + 3</m>, standing in the same columns as those of the upper array. The dashed rows of each compartment are continued to the right, and nothing stands to the left of the compartments.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch4-figure-1-diagram">
+                    <diagram dimensions="(1200,1167)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1200,1167)">
+
+                        <!-- The three rules -->
+                        <polygon at="rule-top" points="((16,1123.2),(390,1125.5),(620,1126.7),(900,1127.5),(1186,1126.3))" stroke="black" thickness="3.4"/>
+                        <polygon at="rule-middle" points="((7,664),(310,666.3),(620,666.9),(929,668.7),(1181.5,669.5))" stroke="black" thickness="3.4"/>
+                        <polygon at="rule-bottom" points="((24,61.4),(155,57.9),(349,54),(465,52),(620,50.9),(1188,50.5))" stroke="black" thickness="3.2"/>
+
+                        <!-- Column headings, above and below -->
+                        <label at="lab-w1" anchor="(50,1141)" alignment="c" scale="2.4"><m>\omega_1</m></label>
+                        <label at="lab-w2" anchor="(104,1141)" alignment="c" scale="2.4"><m>\omega_2</m></label>
+                        <label at="lab-w3" anchor="(160,1141)" alignment="c" scale="2.4"><m>\omega_3</m></label>
+                        <line at="more-top" endpoints="((191.8,1138.3),(361.1,1139.9))" thickness="2.3" dash="11 11.6"/>
+                        <label at="lab-v1" anchor="(59.7,34)" alignment="c" scale="1.9"><m>\omega_{-1}</m></label>
+                        <label at="lab-v2" anchor="(118.8,33)" alignment="c" scale="1.9"><m>\omega_{-2}</m></label>
+                        <label at="lab-v3" anchor="(177,32)" alignment="c" scale="1.9"><m>\omega_{-3}</m></label>
+                        <line at="more-bottom" endpoints="((205.4,36.2),(363.5,33.1))" thickness="2.5" dash="17 11.2"/>
+
+                        <!-- Upper (dialytic) array: the compartments -->
+                        <polygon at="d0-box" points="((359.6,1050.4),(452.6,1050.2),(452.6,1106.6),(359.6,1106.6))" closed="yes" stroke="black" thickness="3.5"/>
+                        <polygon at="d1-box" points="((452.6,974),(582.8,974.2),(582.8,1049.6),(452.6,1050.2))" closed="yes" stroke="black" thickness="3.5"/>
+                        <polygon at="d2-box" points="((582.8,856.6),(786.9,856.8),(786.9,974.4),(582.8,974.2))" closed="yes" stroke="black" thickness="3.5"/>
+                        <polygon at="d3-box" points="((786.9,707),(1053.5,708.2),(1053.5,858.2),(786.9,856.8))" closed="yes" stroke="black" thickness="3.5"/>
+                        <label at="lab-d0" anchor="(392.7,1077.5)" alignment="c" scale="2.4"><m>l</m></label>
+                        <label at="lab-d1" anchor="(514.4,1009.7)" alignment="c" scale="2.6"><m>l{+}1</m></label>
+                        <label at="lab-d2" anchor="(677.3,916.6)" alignment="c" scale="2.6"><m>l{+}2</m></label>
+                        <label at="lab-d3" anchor="(912,787.1)" alignment="c" scale="2.5"><m>l+3</m></label>
+
+                        <!-- Upper array: the dashed rows, broken where a label stands in them -->
+                        <group at="d0-rows">
+                          <line endpoints="((32.5,1094.1),(452.6,1096.9))" thickness="2.3" dash="12.5 13"/>
+                          <line endpoints="((34,1073.2),(378,1075.3))" thickness="2.3" dash="12 15.7"/>
+                          <line endpoints="((405,1075.4),(441,1075.5))" thickness="2.3" dash="10.9 14.3"/>
+                          <line endpoints="((34,1056.2),(444.5,1058.5))" thickness="2.3" dash="12 14.6"/>
+                        </group>
+                        <group at="d1-rows">
+                          <line endpoints="((33,1034.1),(578,1036.4))" thickness="2.3" dash="13 15"/>
+                          <line endpoints="((34,1008.9),(479.3,1010.8))" thickness="2.3" dash="12.5 14.5"/>
+                          <line endpoints="((551,1011),(581,1011.2))" thickness="2.3" dash="11.6 8"/>
+                          <line endpoints="((36.8,983.3),(582.8,985.3))" thickness="2.3" dash="13 16.6"/>
+                        </group>
+                        <group at="d2-rows">
+                          <line endpoints="((35,948.4),(781.5,952.2))" thickness="2.3" dash="13 13.2"/>
+                          <line endpoints="((31.8,917.1),(630.8,920.3))" thickness="2.5" dash="13.5 13.1"/>
+                          <line endpoints="((723.4,921.8),(786.9,922.1))" thickness="2.3" dash="16 9"/>
+                          <line endpoints="((29.8,888),(784.6,893))" thickness="2.5" dash="14 14.5"/>
+                          <line endpoints="((33.7,863.6),(656.3,867.1))" thickness="2.5" dash="14 15.2"/>
+                        </group>
+                        <group at="d3-rows">
+                          <line endpoints="((32.2,829.9),(1047,834.9))" thickness="2.3" dash="14 16.3"/>
+                          <line endpoints="((33.3,800.4),(856.7,804.6))" thickness="2.3" dash="13.5 13.6"/>
+                          <line endpoints="((896.2,805),(1045,805.8))" thickness="2.3" dash="13 14.1"/>
+                          <line endpoints="((31.8,772.5),(856.3,775.7))" thickness="2.3" dash="13.5 14.4"/>
+                          <line endpoints="((958.6,776.5),(1047.7,777.2))" thickness="2.3" dash="13.5 11.7"/>
+                          <line endpoints="((34,746.6),(1047,750.4))" thickness="2.3" dash="14 14.5"/>
+                          <line endpoints="((33,719),(1046,723.3))" thickness="2.3" dash="14 14.5"/>
+                        </group>
+
+                        <!-- Lower (inverse) array: the compartments -->
+                        <polygon at="i0-box" points="((14.7,610.4),(52.2,610.1),(52.2,638.8),(14.7,638.8))" closed="yes" stroke="black" thickness="3.5"/>
+                        <polygon at="i1-box" points="((52.2,555.8),(117,556),(117,609.6),(52.2,610.1))" closed="yes" stroke="black" thickness="3.5"/>
+                        <polygon at="i2-box" points="((117,488.4),(192.6,488.4),(192.6,556.2),(117,556))" closed="yes" stroke="black" thickness="3.5"/>
+                        <polygon at="j0-box" points="((361.5,354.5),(454.2,353.9),(454.2,440.5),(361.5,441.2))" closed="yes" stroke="black" thickness="3.5"/>
+                        <polygon at="j1-box" points="((454.2,264.4),(583.5,264),(583.5,352.6),(454.2,353.9))" closed="yes" stroke="black" thickness="3.5"/>
+                        <polygon at="j2-box" points="((583.5,175.7),(786.9,175.7),(786.9,263.8),(583.5,264))" closed="yes" stroke="black" thickness="3.5"/>
+                        <polygon at="j3-box" points="((786.9,77.3),(1053.1,77.3),(1053.1,175.7),(786.9,175.7))" closed="yes" stroke="black" thickness="3.5"/>
+                        <label at="lab-i0" anchor="(30.8,624)" alignment="c" scale="1.7"><m>0</m></label>
+                        <label at="lab-i1" anchor="(83.3,584)" alignment="c" scale="2.1"><m>1</m></label>
+                        <label at="lab-i2" anchor="(152.7,523)" alignment="c" scale="2.3"><m>2</m></label>
+                        <label at="lab-j0" anchor="(400.3,401.6)" alignment="c" scale="2.6"><m>l</m></label>
+                        <label at="lab-j1" anchor="(517.8,313.2)" alignment="c" scale="2.6"><m>l{+}1</m></label>
+                        <label at="lab-j2" anchor="(682.1,223.3)" alignment="c" scale="2.6"><m>l{+}2</m></label>
+                        <label at="lab-j3" anchor="(919.4,129.2)" alignment="c" scale="2.5"><m>l+3</m></label>
+
+                        <!-- Lower array: the dashed rows, broken where a label stands in them -->
+                        <group at="i0-rows">
+                          <line endpoints="((53.1,629.5),(1149.6,631.8))" thickness="2.3" dash="14 13.8"/>
+                        </group>
+                        <group at="i1-rows">
+                          <line endpoints="((57.4,599.3),(1151.6,602.4))" thickness="2.3" dash="13 13.4"/>
+                          <line endpoints="((54,582.6),(74.8,582.6))" thickness="2" dash="9.7 7"/>
+                          <line endpoints="((93,582.6),(1149.6,586.1))" thickness="2.3" dash="13 14.5"/>
+                          <line endpoints="((60,566.3),(1149.6,570.2))" thickness="2.3" dash="13 13.3"/>
+                        </group>
+                        <group at="i2-rows">
+                          <line endpoints="((119.4,546.9),(1151.6,553.1))" thickness="2.3" dash="14 15.1"/>
+                          <line endpoints="((119.4,526.4),(131,526.5))" thickness="2.3"/>
+                          <line endpoints="((174,526.8),(1146.5,530.6))" thickness="2.3" dash="14 16.9"/>
+                          <line endpoints="((119.4,502.3),(1134.9,506.6))" thickness="2.3" dash="13.5 13.6"/>
+                        </group>
+                        <group at="j0-rows">
+                          <line endpoints="((367,426),(1145.7,428.3))" thickness="2.3" dash="14 12.4"/>
+                          <line endpoints="((368.9,409.7),(393,409.8))" thickness="2.3" dash="11 8"/>
+                          <line endpoints="((408.8,409.8),(1138.8,411.3))" thickness="2.3" dash="13.5 13"/>
+                          <line endpoints="((368.9,390.4),(382.5,390.4))" thickness="2.3"/>
+                          <line endpoints="((415.4,390.5),(1146.9,391.9))" thickness="2.3" dash="13.5 13.1"/>
+                          <line endpoints="((368.9,370.6),(1149.6,372.9))" thickness="2.3" dash="14 12.4"/>
+                        </group>
+                        <group at="j1-rows">
+                          <line endpoints="((461.1,340.8),(1151.6,343.9))" thickness="2.3" dash="15 14.4"/>
+                          <line endpoints="((456.1,321.8),(481.7,321.9))" thickness="2.3" dash="6 9 11 9"/>
+                          <line endpoints="((558,322),(1148.5,323.7))" thickness="2.3" dash="14 14.8"/>
+                          <line endpoints="((462.3,301.2),(474.7,301.2))" thickness="2.3"/>
+                          <line endpoints="((558.8,301.6),(1148.8,304.7))" thickness="2.3" dash="15.5 14.7"/>
+                          <line endpoints="((460.4,283.4),(1148.8,285.3))" thickness="2.3" dash="14.5 16.1"/>
+                        </group>
+                        <group at="j2-rows">
+                          <line endpoints="((588.5,252.8),(1148.8,256.3))" thickness="2.3" dash="14.5 14.2"/>
+                          <line endpoints="((592.8,239.2),(633,239.3))" thickness="2.3" dash="14 10.5"/>
+                          <line endpoints="((668.3,239.4),(1146.9,240.4))" thickness="2.3" dash="15.5 11.7"/>
+                          <line endpoints="((591.6,219.9),(628.4,220))" thickness="2.3" dash="14 12"/>
+                          <line endpoints="((719.5,220.1),(1147.7,220.6))" thickness="2.3" dash="14.5 15"/>
+                          <line endpoints="((590.9,198.5),(1147,201.3))" thickness="2.3" dash="14 16.1"/>
+                        </group>
+                        <group at="j3-rows">
+                          <line endpoints="((793.9,165.6),(1148,166.8))" thickness="2.3" dash="13 13.2"/>
+                          <line endpoints="((792,148.6),(865.6,148.9))" thickness="2.3" dash="14 15.8"/>
+                          <line endpoints="((908.6,149.1),(1147.7,150.1))" thickness="2.3" dash="15.5 16.4"/>
+                          <line endpoints="((793.9,126.9),(868.7,127))" thickness="2.3" dash="15 14.9"/>
+                          <line endpoints="((973.3,127.2),(1148.8,127.6))" thickness="2.3" dash="14 12.9"/>
+                          <line endpoints="((792,103.6),(1151.6,106))" thickness="2.3" dash="15 13.7"/>
+                        </group>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Two arrays of dashed rows, the dialytic array above and the inverse array below, with a horizontal rule between them. In each, rectangular compartments step down to the right like a staircase. Three parts: the dialytic array, the rule between, the inverse array.">
+                          <annotation ref="dialytic" text="The dialytic array, above. Its dashed rows start at the first column and end in a compartment; nothing stands to the right of the compartments. Six parts: the top rule, the column headings, and four compartments.">
+                            <annotation ref="rule-top" text="The rule along the top of the dialytic array, under the column headings."/>
+                            <annotation ref="heads-top" text="The column headings, above the top rule, from the left: omega one, omega two, omega three, then a row of dashes for the rest.">
+                              <annotation ref="lab-w1"/>
+                              <annotation ref="lab-w2"/>
+                              <annotation ref="lab-w3"/>
+                              <annotation ref="more-top"/>
+                            </annotation>
+                            <annotation ref="d0" text="Compartment l, the first and highest. Its lower right corner is the upper left corner of compartment l plus one.">
+                              <annotation ref="d0-box"/>
+                              <annotation ref="lab-d0"/>
+                              <annotation ref="d0-rows" text="The rows of compartment l, three as drawn, dashed from the first column to the right side of the compartment."/>
+                            </annotation>
+                            <annotation ref="d1" text="Compartment l plus one, below and to the right of compartment l. Its lower right corner is the upper left corner of compartment l plus two.">
+                              <annotation ref="d1-box"/>
+                              <annotation ref="lab-d1"/>
+                              <annotation ref="d1-rows" text="The rows of compartment l plus one, three as drawn, dashed from the first column, passing under compartment l, to the right side of their own compartment."/>
+                            </annotation>
+                            <annotation ref="d2" text="Compartment l plus two, wider and taller as drawn. Its lower right corner is the upper left corner of compartment l plus three.">
+                              <annotation ref="d2-box"/>
+                              <annotation ref="lab-d2"/>
+                              <annotation ref="d2-rows" text="The rows of compartment l plus two, four as drawn, dashed from the first column into the compartment. The lowest stops about a third of the way across it."/>
+                            </annotation>
+                            <annotation ref="d3" text="Compartment l plus three, the last, lowest and largest in the dialytic array.">
+                              <annotation ref="d3-box"/>
+                              <annotation ref="lab-d3"/>
+                              <annotation ref="d3-rows" text="The rows of compartment l plus three, five as drawn, dashed from the first column to the right side of the compartment."/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="rule-middle" text="The rule between the two arrays, across the whole width."/>
+                          <annotation ref="inverse" text="The inverse array, below. Its dashed rows start in a compartment and run on to the right edge; nothing stands to the left of the compartments. Four parts: compartments zero to two, compartments l to l plus three, the bottom rule, and the column labels.">
+                            <annotation ref="first" text="The first three compartments, zero, one and two, small, stepping down to the right from the first column. A gap follows them.">
+                              <annotation ref="i0" text="Compartment zero, the smallest, at the first column. Its lower right corner is the upper left corner of compartment one.">
+                                <annotation ref="i0-box"/>
+                                <annotation ref="lab-i0"/>
+                                <annotation ref="i0-rows" text="The single row of compartment zero, dashed from the right side of the compartment to the right edge."/>
+                              </annotation>
+                              <annotation ref="i1" text="Compartment one. Its lower right corner is the upper left corner of compartment two.">
+                                <annotation ref="i1-box"/>
+                                <annotation ref="lab-i1"/>
+                                <annotation ref="i1-rows" text="The rows of compartment one, three as drawn, dashed through the compartment and on to the right edge."/>
+                              </annotation>
+                              <annotation ref="i2" text="Compartment two, the last before the gap.">
+                                <annotation ref="i2-box"/>
+                                <annotation ref="lab-i2"/>
+                                <annotation ref="i2-rows" text="The rows of compartment two, three as drawn, dashed through the compartment and on to the right edge."/>
+                              </annotation>
+                            </annotation>
+                            <annotation ref="later" text="Four compartments after the gap, l to l plus three, stepping down to the right. Each stands in the same columns as the compartment of the same name in the dialytic array.">
+                              <annotation ref="j0" text="Compartment l, below and well to the right of compartment two. Its lower right corner is the upper left corner of compartment l plus one.">
+                                <annotation ref="j0-box"/>
+                                <annotation ref="lab-j0"/>
+                                <annotation ref="j0-rows" text="The rows of compartment l, four as drawn, dashed through the compartment and on to the right edge."/>
+                              </annotation>
+                              <annotation ref="j1" text="Compartment l plus one. Its lower right corner is the upper left corner of compartment l plus two.">
+                                <annotation ref="j1-box"/>
+                                <annotation ref="lab-j1"/>
+                                <annotation ref="j1-rows" text="The rows of compartment l plus one, four as drawn, dashed through the compartment and on to the right edge."/>
+                              </annotation>
+                              <annotation ref="j2" text="Compartment l plus two. Its lower right corner is the upper left corner of compartment l plus three.">
+                                <annotation ref="j2-box"/>
+                                <annotation ref="lab-j2"/>
+                                <annotation ref="j2-rows" text="The rows of compartment l plus two, four as drawn, dashed through the compartment and on to the right edge."/>
+                              </annotation>
+                              <annotation ref="j3" text="Compartment l plus three, the last and lowest.">
+                                <annotation ref="j3-box"/>
+                                <annotation ref="lab-j3"/>
+                                <annotation ref="j3-rows" text="The rows of compartment l plus three, four as drawn, dashed through the compartment and a short way on to the right edge."/>
+                              </annotation>
+                            </annotation>
+                            <annotation ref="rule-bottom" text="The rule along the bottom of the inverse array, above the column labels."/>
+                            <annotation ref="heads-bottom" text="The column labels, under the bottom rule, from the left: omega sub minus one, omega sub minus two, omega sub minus three, then a row of dashes for the rest.">
+                              <annotation ref="lab-v1"/>
+                              <annotation ref="lab-v2"/>
+                              <annotation ref="lab-v3"/>
+                              <annotation ref="more-bottom"/>
+                            </annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -524,7 +734,8 @@
         <!-- Original: unnumbered diagram without a caption, page 74; the page sets it in the middle of the paragraph above, after "as regards their terms of degree l_1," -->
         <figure xml:id="ch4-figure-noetherian-array">
             <caption/>
-            <image source="ch4-figure-2" width="100%">
+            <image width="100%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch4-figure-2.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two arrays, one above the other, separated by a horizontal rule, with a rule above the upper array and a rule below the lower one. The rows of both arrays are drawn as dashed lines.
@@ -536,6 +747,203 @@
                         The lower array, the inverse or Noetherian array, begins at the left with two small empty compartments labelled <m>0</m> and <m>1</m>. After a gap comes an empty compartment labelled <m>l_1 - 1</m>, and then four compartments with dashed rows labelled <m>l_1</m>, <m>l_1 + 1</m>, <m>l_1 + 2</m>, <m>l_1 + 3</m>, standing in the same columns as those of the upper array. The dashed rows of the compartments <m>l_1 + 1</m>, <m>l_1 + 2</m>, <m>l_1 + 3</m> are continued to the left as far as the left edge of the compartment <m>l_1</m>, and nothing stands to the right of the compartments.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch4-figure-2-diagram">
+                    <diagram dimensions="(1246,1046)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1246,1046)">
+
+                        <!-- The three rules -->
+                        <polygon at="rule-top" points="((18,1031),(300,1029.7),(620,1027.8),(950,1026),(1230,1024.8))" stroke="black" thickness="3.6"/>
+                        <polygon at="rule-middle" points="((14,568.2),(330,568),(480,567.4),(600,565.8),(730,564.4),(1234,564))" stroke="black" thickness="4"/>
+                        <polygon at="rule-bottom" points="((17,16),(257,13),(545,14.6),(730,15.7),(1030,18.2),(1230,19.4))" stroke="black" thickness="3.8"/>
+
+                        <!-- The dialytic array: compartments -->
+                        <polygon at="box-up-0" points="((313,1010),(399.5,1010),(399.5,947),(313,947))" closed="yes" stroke="black" thickness="4.4"/>
+                        <polygon at="box-up-1" points="((399.5,947),(554.5,947),(553.8,857.6),(399,859))" closed="yes" stroke="black" thickness="4.4"/>
+                        <polygon at="box-up-2" points="((553.8,857.6),(747.2,857),(747.2,743.2),(553,743.2))" closed="yes" stroke="black" thickness="4.4"/>
+                        <polygon at="box-up-3" points="((747.2,743.2),(1006,742.8),(1006,588.6),(746.8,588.8))" closed="yes" stroke="black" thickness="4.4"/>
+
+                        <!-- The dialytic array: rows inside each compartment, then continued to the right -->
+                        <group at="in-up-0">
+                          <line endpoints="((319,996.2),(392,996.4))" thickness="2.8" dash="10.5 10.3"/>
+                          <line endpoints="((318,969.4),(330,969.4))" thickness="2.8"/>
+                          <line endpoints="((340.5,969.4),(345.6,969.4))" thickness="2.8"/>
+                          <line endpoints="((354,969.4),(390.6,969.4))" thickness="2.8" dash="12.4 11.8"/>
+                        </group>
+                        <group at="out-up-0">
+                          <line endpoints="((406,996.2),(1232.6,991.5))" thickness="2.8" dash="11.5 14"/>
+                          <line endpoints="((407.6,969.4),(1232,966.4))" thickness="2.8" dash="11.2 14.2"/>
+                        </group>
+                        <group at="in-up-1">
+                          <line endpoints="((405.4,931.6),(552.5,931))" thickness="2.8" dash="12.2 10.3"/>
+                          <line endpoints="((407.6,904.4),(440.5,904.4))" thickness="2.8" dash="11 12"/>
+                          <line endpoints="((514.8,903.8),(543.4,903.6))" thickness="2.8" dash="9 10.6"/>
+                          <line endpoints="((408.4,875.4),(546.6,874.5))" thickness="2.8" dash="12.6 12.5"/>
+                        </group>
+                        <group at="out-up-1">
+                          <line endpoints="((566.6,930.8),(1231.6,929.3))" thickness="2.8" dash="12.3 13.8"/>
+                          <line endpoints="((564.4,903.6),(1226.9,902.2))" thickness="2.8" dash="12.5 15.8"/>
+                          <line endpoints="((570.6,874.4),(1227.2,873.1))" thickness="2.8" dash="12.4 16.9"/>
+                        </group>
+                        <group at="in-up-2">
+                          <line endpoints="((556,842.6),(729,842))" thickness="2.8" dash="12 14.8"/>
+                          <line endpoints="((560.6,815.6),(596,815.6))" thickness="2.8" dash="11.2 13"/>
+                          <line endpoints="((701.8,815),(738,814.8))" thickness="2.8" dash="11 14.2"/>
+                          <line endpoints="((562,789.2),(736.4,788.6))" thickness="2.8" dash="12 15.1"/>
+                          <line endpoints="((564.8,762.6),(728.2,761.5))" thickness="2.8" dash="12.4 17.8"/>
+                        </group>
+                        <group at="out-up-2">
+                          <line endpoints="((762.6,841.4),(1229.3,841.4))" thickness="2.8" dash="12.7 17.6"/>
+                          <line endpoints="((766,814.6),(1227.8,814.4))" thickness="2.8" dash="13.2 18.8"/>
+                          <line endpoints="((764.6,788.6),(1231.6,788.4))" thickness="2.8" dash="13 19.4"/>
+                          <line endpoints="((766,761),(1224.8,761))" thickness="2.8" dash="12.5 21.8"/>
+                        </group>
+                        <group at="in-up-3">
+                          <line endpoints="((756,722),(988,722))" thickness="2.8" dash="13 18.3"/>
+                          <line endpoints="((758,689.8),(988,689.8))" thickness="2.8" dash="12.6 18.5"/>
+                          <line endpoints="((758,658.6),(796.8,658.6))" thickness="2.8" dash="11.5 15.8"/>
+                          <line endpoints="((944.4,658.8),(990.8,658.8))" thickness="2.8" dash="11.5 23.4"/>
+                          <line endpoints="((758.4,631.2),(985.6,631.2))" thickness="2.8" dash="13 22.7"/>
+                          <line endpoints="((757,604),(990.8,604))" thickness="2.8" dash="14.5 22"/>
+                        </group>
+                        <group at="out-up-3">
+                          <line endpoints="((1021.6,722),(1234.5,722.2))" thickness="2.8" dash="11.9 16.8"/>
+                          <line endpoints="((1022.4,690),(1229.4,690))" thickness="2.8" dash="12 20.5"/>
+                          <line endpoints="((1018.7,658.9),(1229,659))" thickness="2.8" dash="12 21"/>
+                          <line endpoints="((1021,631.1),(1232.4,631.1))" thickness="2.8" dash="13 20.1"/>
+                          <line endpoints="((1022.6,604),(1233.9,604))" thickness="2.8" dash="13.5 19.5"/>
+                        </group>
+
+                        <!-- The inverse array: compartments -->
+                        <polygon at="box-0" points="((15.6,553),(46.6,553),(46.6,523.6),(15.4,523.6))" closed="yes" stroke="black" thickness="4.4"/>
+                        <polygon at="box-1" points="((46.6,523.6),(87.8,523.6),(87.6,486.3),(46.6,486.3))" closed="yes" stroke="black" thickness="4.4"/>
+                        <polygon at="box-minus" points="((228.6,394.3),(311,394.3),(311,327.3),(228.4,327.8))" closed="yes" stroke="black" thickness="4.4"/>
+                        <polygon at="box-low-0" points="((311,327.3),(398,327.3),(398.2,262.2),(310.6,262.2))" closed="yes" stroke="black" thickness="4.4"/>
+                        <polygon at="box-low-1" points="((398.2,262.2),(552.5,262.2),(552.2,164.4),(398.2,164.4))" closed="yes" stroke="black" thickness="4.4"/>
+                        <polygon at="box-low-2" points="((552.2,164.4),(747,164.4),(747.2,94.4),(552,93.8))" closed="yes" stroke="black" thickness="4.4"/>
+                        <polygon at="box-low-3" points="((747.2,94.4),(1006,95.4),(1006,43.6),(747,41.8))" closed="yes" stroke="black" thickness="4.4"/>
+
+                        <!-- The inverse array: rows inside each compartment, and continued to the left -->
+                        <group at="in-low-0">
+                          <line endpoints="((318,317.4),(392,317.6))" thickness="3" dash="8.5 7.9"/>
+                          <line endpoints="((317.3,303.9),(324.7,303.9))" thickness="3"/>
+                          <line endpoints="((352.5,304),(392.9,304))" thickness="3" dash="8.8 7"/>
+                          <line endpoints="((317.3,289),(328.3,289))" thickness="3"/>
+                          <line endpoints="((356.3,289.2),(394.5,289.2))" thickness="3" dash="8 7.1"/>
+                          <line endpoints="((317.3,275),(326,275))" thickness="3"/>
+                          <line endpoints="((368.4,275.2),(389.7,275.2))" thickness="3" dash="8.3 4.7"/>
+                        </group>
+                        <group at="out-low-1">
+                          <line endpoints="((309.3,245.8),(386,245.8))" thickness="3.2" dash="10.5 11.6"/>
+                          <line endpoints="((310,220.2),(384,220.2))" thickness="3.2" dash="9.6 11.9"/>
+                          <line endpoints="((313.7,193.2),(387.9,193.2))" thickness="3.2" dash="10 11.4"/>
+                          <line endpoints="((315,173.6),(391.4,173.6))" thickness="3.2" dash="11 10.8"/>
+                        </group>
+                        <group at="in-low-1">
+                          <line endpoints="((405,246),(546.8,246.2))" thickness="3.2" dash="11 10.8"/>
+                          <line endpoints="((406.8,220),(420,220))" thickness="3.2"/>
+                          <line endpoints="((437.5,220),(443,220))" thickness="3.2"/>
+                          <line endpoints="((514,220.3),(543.6,220.3))" thickness="3.2" dash="10.3 9"/>
+                          <line endpoints="((410.3,193.2),(421.3,193.2))" thickness="3.2"/>
+                          <line endpoints="((468,193.6),(546.8,193.8))" thickness="3.2" dash="11 11.6"/>
+                          <line endpoints="((409.6,173.7),(545,174))" thickness="3.2" dash="12 12.7"/>
+                        </group>
+                        <group at="out-low-2">
+                          <line endpoints="((315.8,148.4),(551,148.7))" thickness="3.4" dash="12 12.8"/>
+                          <line endpoints="((316.5,124),(547,124.4))" thickness="3.4" dash="12.5 14.8"/>
+                          <line endpoints="((314.4,104),(543.4,104.6))" thickness="3.4" dash="12.5 18.4"/>
+                        </group>
+                        <group at="in-low-2">
+                          <line endpoints="((563.5,148.6),(733.5,148.6))" thickness="3.4" dash="13 13.2"/>
+                          <line endpoints="((564,124.5),(575.4,124.5))" thickness="3.4"/>
+                          <line endpoints="((592.5,124.5),(600.5,124.5))" thickness="3.4"/>
+                          <line endpoints="((650,124.5),(656,124.5))" thickness="3.4"/>
+                          <line endpoints="((676.6,124.5),(741,124.5))" thickness="3.4" dash="13 12.7"/>
+                          <line endpoints="((565.7,104.8),(740.3,104.8))" thickness="3.4" dash="12 15.1"/>
+                        </group>
+                        <group at="out-low-3">
+                          <line endpoints="((313.7,76.2),(738,76.9))" thickness="3.2" dash="13 16.4"/>
+                          <line endpoints="((311.5,53.3),(734.2,53.8))" thickness="3.2" dash="14 20.1"/>
+                        </group>
+                        <group at="in-low-3">
+                          <line endpoints="((761.3,77.6),(805.4,77.6))" thickness="3.2" dash="13 18"/>
+                          <line endpoints="((908.5,79.4),(999.6,79.6))" thickness="3.2" dash="11 15.7"/>
+                          <line endpoints="((762.8,54.6),(803.3,54.8))" thickness="3.2" dash="12 16.5"/>
+                          <line endpoints="((855.6,55.6),(1004.3,56.6))" thickness="3.2" dash="12 15.3"/>
+                        </group>
+
+                        <!-- Labels -->
+                        <label at="lab-up-0" anchor="(347,971.5)" alignment="c" scale="2.5"><m>l_1</m></label>
+                        <label at="lab-up-1" anchor="(476,899)" alignment="c" scale="2.25"><m>l_1{+}1</m></label>
+                        <label at="lab-up-2" anchor="(644.7,809)" alignment="c" scale="2.5"><m>l_1{+}2</m></label>
+                        <label at="lab-up-3" anchor="(869.7,656.7)" alignment="c" scale="2.5"><m>l_1{+}3</m></label>
+                        <label at="lab-0" anchor="(31,538.4)" alignment="c" scale="1.75"><m>0</m></label>
+                        <label at="lab-1" anchor="(65,505)" alignment="c" scale="1.85"><m>1</m></label>
+                        <label at="lab-minus" anchor="(269,359)" alignment="c" scale="1.95"><m>l_1{-}1</m></label>
+                        <label at="lab-low-0" anchor="(351,291.3)" alignment="c" scale="2.5"><m>l_1</m></label>
+                        <label at="lab-low-1" anchor="(467,212.6)" alignment="c" scale="2.25"><m>l_1{+}1</m></label>
+                        <label at="lab-low-2" anchor="(626.5,122.3)" alignment="c" scale="2.5"><m>l_1{+}2</m></label>
+                        <label at="lab-low-3" anchor="(868.6,68)" alignment="c" scale="2.4"><m>l_1{+}3</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Two arrays, the dialytic array above the inverse or Noetherian array. In each, rectangular compartments step down to the right like a staircase, touching corner to corner, and dashed lines stand for rows. Three parts: the dialytic array, the inverse array, the horizontal rules.">
+                          <annotation ref="dialytic" text="The dialytic array, above. Four compartments, l one to l one plus three, each filled with dashed rows that continue to the right edge of the diagram. Nothing stands to the left of the compartments.">
+                            <annotation ref="part-up-0" text="Degree l one, the first set of rows, at the top.">
+                              <annotation ref="box-up-0" text="Compartment l one, the first and smallest. Its lower right corner is the upper left corner of compartment l one plus one."><annotation ref="lab-up-0"/></annotation>
+                              <annotation ref="in-up-0" text="The rows inside compartment l one, two dashed lines as drawn."/>
+                              <annotation ref="out-up-0" text="The same two rows continued to the right, above the later compartments, to the edge of the diagram."/>
+                            </annotation>
+                            <annotation ref="part-up-1" text="Degree l one plus one, the second set of rows.">
+                              <annotation ref="box-up-1" text="Compartment l one plus one, below and to the right of compartment l one. Its lower right corner is the upper left corner of compartment l one plus two."><annotation ref="lab-up-1"/></annotation>
+                              <annotation ref="in-up-1" text="The rows inside compartment l one plus one, three dashed lines as drawn, the middle one interrupted by the label."/>
+                              <annotation ref="out-up-1" text="The same three rows continued to the right to the edge of the diagram."/>
+                            </annotation>
+                            <annotation ref="part-up-2" text="Degree l one plus two, the third set of rows.">
+                              <annotation ref="box-up-2" text="Compartment l one plus two, below and to the right of compartment l one plus one. Its lower right corner is the upper left corner of compartment l one plus three."><annotation ref="lab-up-2"/></annotation>
+                              <annotation ref="in-up-2" text="The rows inside compartment l one plus two, four dashed lines as drawn, the second interrupted by the label."/>
+                              <annotation ref="out-up-2" text="The same four rows continued to the right to the edge of the diagram."/>
+                            </annotation>
+                            <annotation ref="part-up-3" text="Degree l one plus three, the last set of rows drawn.">
+                              <annotation ref="box-up-3" text="Compartment l one plus three, the last and largest, below and to the right of compartment l one plus two."><annotation ref="lab-up-3"/></annotation>
+                              <annotation ref="in-up-3" text="The rows inside compartment l one plus three, five dashed lines as drawn, the third interrupted by the label."/>
+                              <annotation ref="out-up-3" text="The same five rows continued to the right to the edge of the diagram."/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="inverse" text="The inverse or Noetherian array, below. Three empty compartments, then four with dashed rows, in the same columns as the four of the dialytic array. Rows continue to the left here, and nothing stands to the right of the compartments.">
+                            <annotation ref="inserted" text="The compartments inserted first, for degrees zero to l one minus one. Three are drawn, all without rows, with a gap after the second for those left out.">
+                              <annotation ref="box-0" text="Compartment zero, small, at the far left, just under the middle rule. Its lower right corner is the upper left corner of compartment one."><annotation ref="lab-0"/></annotation>
+                              <annotation ref="box-1" text="Compartment one, small, below and to the right of compartment zero. After it comes the gap."><annotation ref="lab-1"/></annotation>
+                              <annotation ref="box-minus" text="Compartment l one minus one, after the gap. Its lower right corner is the upper left corner of compartment l one."><annotation ref="lab-minus"/></annotation>
+                            </annotation>
+                            <annotation ref="part-low-0" text="Degree l one. These rows are not continued to the left.">
+                              <annotation ref="box-low-0" text="Compartment l one, inverse to compartment l one of the dialytic array and in the same column. Its lower right corner is the upper left corner of compartment l one plus one."><annotation ref="lab-low-0"/></annotation>
+                              <annotation ref="in-low-0" text="The rows inside compartment l one, four short dashed lines as drawn, the lower three interrupted by the label."/>
+                            </annotation>
+                            <annotation ref="part-low-1" text="Degree l one plus one.">
+                              <annotation ref="box-low-1" text="Compartment l one plus one, inverse to compartment l one plus one of the dialytic array and in the same column. Its lower right corner is the upper left corner of compartment l one plus two."><annotation ref="lab-low-1"/></annotation>
+                              <annotation ref="in-low-1" text="The rows inside compartment l one plus one, four dashed lines as drawn, the middle two interrupted by the label."/>
+                              <annotation ref="out-low-1" text="The same four rows continued backwards, to the left, as far as the left edge of compartment l one and lying below that compartment."/>
+                            </annotation>
+                            <annotation ref="part-low-2" text="Degree l one plus two.">
+                              <annotation ref="box-low-2" text="Compartment l one plus two, in the same column as compartment l one plus two of the dialytic array. Its lower right corner is the upper left corner of compartment l one plus three."><annotation ref="lab-low-2"/></annotation>
+                              <annotation ref="in-low-2" text="The rows inside compartment l one plus two, three dashed lines as drawn, the label printed over the middle one."/>
+                              <annotation ref="out-low-2" text="The same three rows continued to the left as far as the left edge of compartment l one."/>
+                            </annotation>
+                            <annotation ref="part-low-3" text="Degree l one plus three, the last drawn.">
+                              <annotation ref="box-low-3" text="Compartment l one plus three, wide and low, in the same column as compartment l one plus three of the dialytic array."><annotation ref="lab-low-3"/></annotation>
+                              <annotation ref="in-low-3" text="The rows inside compartment l one plus three, two dashed lines as drawn, both interrupted by the label."/>
+                              <annotation ref="out-low-3" text="The same two rows continued to the left as far as the left edge of compartment l one."/>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="rules" text="Three horizontal rules across the whole width.">
+                            <annotation ref="rule-top" text="The top rule, above the dialytic array."/>
+                            <annotation ref="rule-middle" text="The middle rule, separating the dialytic array from the inverse array."/>
+                            <annotation ref="rule-bottom" text="The bottom rule, below the inverse array."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1454,12 +1862,57 @@
             <!-- Original: unnumbered diagram without a caption, page 96, set at the right of the paragraph above -->
             <figure xml:id="ch4-figure-residuation">
                 <caption/>
-                <image source="ch4-figure-3" width="43%">
+                <image width="43%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch4-figure-3.pdf, which stays beside it. -->
                     <description>
                         <p>
                             A rectangle whose corners are labelled with modules and whose sides are labelled with polynomials: <m>M_1'</m> at the top left, <m>M_1</m> at the top right, <m>M'</m> at the bottom right, <m>M</m> at the bottom left. The bottom side, from <m>M</m> to <m>M'</m>, is labelled <m>F_1</m>; the left side, from <m>M</m> to <m>M_1'</m>, is labelled <m>F_1'</m>; the right side, from <m>M'</m> to <m>M_1</m>, is labelled <m>F'</m>. These three sides are drawn full. The top side, from <m>M_1'</m> to <m>M_1</m>, is dashed and labelled <m>F</m>. In the middle of the rectangle stands <m>(F_2, F_3, \ldots, F_r)</m>.
                         </p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch4-figure-3-diagram">
+                        <diagram dimensions="(532,328)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,532,328)">
+                            <!-- the four sides; they stop short of the corners, where the modules stand -->
+                            <line at="side-F1" endpoints="((65.8,51.8),(456.9,47.8))" thickness="3.4"/>
+                            <line at="side-F1-prime" endpoints="((56.2,56.6),(58.9,271.6))" thickness="3.4"/>
+                            <line at="side-F-prime" endpoints="((464.5,51.5),(467.4,272.1))" thickness="3.4"/>
+                            <line at="side-F" endpoints="((66.7,281.1),(462.8,277.4))" thickness="3.6" dash="18 11.6"/>
+
+                            <!-- the modules at the corners -->
+                            <label at="lab-M" anchor="(54,31)" alignment="c" scale="2.2"><m>M</m></label>
+                            <label at="lab-M-prime" anchor="(482.5,33)" alignment="c" scale="2.2"><m>M'</m></label>
+                            <label at="lab-M1-prime" anchor="(50.5,305)" alignment="c" scale="2.2"><m>M_1'</m></label>
+                            <label at="lab-M1" anchor="(491,291)" alignment="c" scale="2.2"><m>M_1</m></label>
+
+                            <!-- the polynomials along the sides -->
+                            <label at="lab-F1" anchor="(264,27)" alignment="c" scale="2.2"><m>F_1</m></label>
+                            <label at="lab-F1-prime" anchor="(31,167)" alignment="c" scale="2.2"><m>F_1'</m></label>
+                            <label at="lab-F-prime" anchor="(496,166)" alignment="c" scale="2.2"><m>F'</m></label>
+                            <label at="lab-F" anchor="(270.5,301)" alignment="c" scale="2.2"><m>F</m></label>
+
+                            <!-- the module in the middle; the scan has four short marks for the dots -->
+                            <label at="lab-middle" anchor="(249,160)" alignment="c" scale="2.05"><m>(F_2, F_3, ...., F_r)</m></label>
+                          </coordinates>
+
+                          <annotations>
+                            <annotation ref="figure" text="A rectangle with a module at each corner and a polynomial along each side. Three sides are full lines and the top side is dashed. A module is written in the middle. Three parts: the middle, the corners, the sides.">
+                              <annotation ref="middle" text="In the middle of the rectangle, the module F two, F three, and so on to F r, in parentheses. The residuals are taken on it."><annotation ref="lab-middle"/></annotation>
+                              <annotation ref="corners" text="The four corners, each marked only by the letter of a module. The sides stop just short of the corners.">
+                                <annotation ref="corner-M" text="M, at the bottom left, between the sides F one and F one prime."><annotation ref="lab-M"/></annotation>
+                                <annotation ref="corner-M-prime" text="M prime, at the bottom right, between the sides F one and F prime."><annotation ref="lab-M-prime"/></annotation>
+                                <annotation ref="corner-M1-prime" text="M one prime, at the top left, between the side F one prime and the dashed side F."><annotation ref="lab-M1-prime"/></annotation>
+                                <annotation ref="corner-M1" text="M one, at the top right, between the side F prime and the dashed side F."><annotation ref="lab-M1"/></annotation>
+                              </annotation>
+                              <annotation ref="sides" text="The four sides, each labelled with a polynomial and joining two modules.">
+                                <annotation ref="side-F1" text="F one, the bottom side, a full line from M to M prime."><annotation ref="lab-F1"/></annotation>
+                                <annotation ref="side-F1-prime" text="F one prime, the left side, a full line from M to M one prime."><annotation ref="lab-F1-prime"/></annotation>
+                                <annotation ref="side-F-prime" text="F prime, the right side, a full line from M prime to M one."><annotation ref="lab-F-prime"/></annotation>
+                                <annotation ref="side-F" text="F, the top side, a dashed line from M one prime to M one."><annotation ref="lab-F"/></annotation>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
 
