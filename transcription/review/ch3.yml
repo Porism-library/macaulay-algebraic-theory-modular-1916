@@ -1,0 +1,95 @@
+entry: ch3
+decisions:
+  - pdf_page: 55
+    where: "§ 31, first display F(φ_1/φ', ..., φ_{r-1}/φ', x_{r+1}, ..., x_n) = Xφ/φ'^l"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '\frac{\phi_{r-1}}{\phi''}, x_{r+1}, \ldots, x_n\right)'
+    corrected: '\frac{\phi_{r-1}}{\phi''}, x_r, x_{r+1}, \ldots, x_n\right)'
+    prints: '$\frac{\phi_{r-1}}{\phi''}, x_{r+1}, \ldots, x_n$'
+    means: '$\frac{\phi_{r-1}}{\phi''}, x_r, x_{r+1}, \ldots, x_n$'
+    reason: 'Only $x_1, \ldots, x_{r-1}$ are replaced in $F(x_1, \ldots, x_n)$, and the text calls the result a function of $x_r, x_{r+1}, \ldots, x_n$, so the argument $x_r$ must stand.'
+    note: "the zoom shows x_{r+1} directly after φ_{r-1}/φ'; F has n arguments and the substitution leaves x_r unchanged, as the sentences before and after say"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 55
+    where: "§ 31, second display F(x_1 - ψ_1/φ', ..., x_{r-1} - ψ_{r-1}/φ', x_{r+1}, ..., x_n) = Xφ/φ'^l"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'x_{r-1} - \frac{\psi_{r-1}}{\phi''}, x_{r+1}, \ldots, x_n\right)'
+    corrected: 'x_{r-1} - \frac{\psi_{r-1}}{\phi''}, x_r, x_{r+1}, \ldots, x_n\right)'
+    prints: '$x_{r-1} - \frac{\psi_{r-1}}{\phi''}, x_{r+1}, \ldots, x_n$'
+    means: '$x_{r-1} - \frac{\psi_{r-1}}{\phi''}, x_r, x_{r+1}, \ldots, x_n$'
+    reason: 'This display rewrites the one before it, and the next line gives $F(x_1, x_2, \ldots, x_n)$, so the argument $x_r$ must stand.'
+    note: "same omission as in the first display; the next line has F(x_1, ..., x_n) with all n arguments"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 56
+    where: "§ 32, last sentence, (ψ_1^{m²}, ψ_2, ... ψ_{r-1}^{m²}, φ^{m²})"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: '(\psi_1^{m^2}, \psi_2, \ldots \psi_{r-1}^{m^2}, \phi^{m^2})'
+    corrected: '(\psi_1^{m^2}, \psi_2^{m^2}, \ldots \psi_{r-1}^{m^2}, \phi^{m^2})'
+    prints: '$\psi_2$'
+    means: '$\psi_2^{m^2}$'
+    reason: 'The line before shows $\psi_2^{m^2} = \ldots = \psi_{r-1}^{m^2} = 0 \bmod M$, and every other member of this module carries the exponent $m^2$.'
+    note: "the zoom shows ψ_2 followed by a blank where the exponent m² was meant to stand; the missing comma after the dots is kept as printed (punctuation, not a slip)"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 57
+    where: "§ 34, Example, 'In the case n = 2'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'n = 2'
+    corrected: 'l = 2'
+    prints: '$n = 2$'
+    means: '$l = 2$'
+    reason: 'The example is in 3-dimensional space and depends on $l$: a curve of order $\frac{1}{2}l(l+1)$ is a cubic, and its basis of $l + 1 = 3$ members can be reduced to $l = 2$, only when $l = 2$.'
+    note: "the zoom clearly shows n = 2; n is the number of variables (3 here), and the cubic with three members reduced to two is the case l = 2"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 62
+    where: "§ 39, end, 'primary modules of ranks ⩽ r'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: 'ranks <m>\leqslant r</m>'
+    corrected: 'ranks <m>\geqslant r</m>'
+    prints: '$\leqslant r$'
+    means: '$\geqslant r$'
+    reason: 'M has rank $r$, and the spreads of $(M, \phi), \ldots$ have dimensions less than $n - r$, so every primary module found has rank at least $r$.'
+    note: "the zoom shows ⩽; M_1, ..., M_j have rank r and each later module (M, φ), ... has spreads of dimensions < n - r, i.e. rank > r, so the sign must be ⩾. Nothing later relies on ⩽"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 79
+    where: "§ 54, 'where A_1, A_2, ..., A_k are arbitrary polynomials'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'where <m>A_1, A_2, \ldots, A_k</m> are arbitrary polynomials'
+    corrected: 'where <m>A_1, A_2, \ldots, A_l</m> are arbitrary polynomials'
+    prints: '$A_1, A_2, \ldots, A_k$'
+    means: '$A_1, A_2, \ldots, A_l$'
+    reason: 'The array of solutions has $l$ rows, and the general solution just above is $X_i = A_1f_{1i} + \ldots + A_lf_{li}$.'
+    note: "the zoom shows A_k; the display above ends A_lf_{li}, with k the number of unknowns and l the number of rows Left as printed: the printed text stands 0 times in the entry."
+    reading: 1
+    reader_note: The original prints $A_1, A_2, \ldots, A_k$, perhaps a misprint for $A_1, A_2, \ldots, A_l$. The array of solutions has $l$ rows, and the general solution just above is $X_i = A_1f_{1i} + \ldots + A_lf_{li}$.
+  - pdf_page: 69
+    pdf_pages: [69, 80]
+    where: "centred headings 'Unmixed Modules' (before § 48) and 'Noether's Theorem' (before § 55)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "PreTeXt has no heading between sections, and nesting the articles under a new division would break the book's one-section-per-article structure; the heading is the title of the untitled article below it, and the source comment records the articles it covers"
+summary: "The reviewer found no transcription errors. All five findings of slips in the original were confirmed on zoomed scans (missing x_r twice in § 31, a missing exponent on ψ_2 in § 32, n for l in § 34, ⩽ for ⩾ in § 39, A_k for A_l in § 54). Each now has a CORRECTED marker in place of its 'as printed' comment, so six misprint decisions in all. The centred-heading point was rejected as a PreTeXt limit."
