@@ -2,7 +2,462 @@
 <!-- Original: II. The Resolvent -->
 <chapter xml:id="ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The Resolvent</title>
-    <p>
-        Not yet transcribed (printed pages 18-28).
-    </p>
+
+    <!-- page 18 (PDF 38) -->
+    <!-- Original: § 13 -->
+    <section xml:id="ch2-art-13">
+        <title/>
+
+        <p>
+            We shall follow, with some material deviations, König's exposition of Kronecker's method of solving equations by means of the resolvent. The equations are in general supposed to be non-homogeneous; and homogeneous equations are regarded as a particular case. Thus a homogeneous equation in <m>n</m> variables represents a cone of <m>n - 1</m> dimensions with its vertex at the origin. <em>Homogeneous coordinates are excluded.</em>
+        </p>
+
+        <p>
+            The problem is to find all the solutions of any given system of equations <m>F_1 = F_2 = \ldots = F_k = 0</m> in <m>n</m> unknowns <m>x_1, x_2, \ldots, x_n</m>. The unknowns are supposed if necessary to have been subjected to a homogeneous linear substitution beforehand, the object being to make the equations and their solutions of a general character, and to prevent any inconvenient result happening (such as an equation or polynomial being irregular<!-- Original: footnote *, page 18 --><fn xml:id="ch2-fn-regular">A polynomial of degree <m>l</m> is said to be regular or irregular in <m>x_1</m> according as the term <m>x_1^l</m> is present in it or not.</fn> in any of the variables) which could have been avoided by a linear substitution at the beginning. In theoretical reasoning <em>this preliminary homogeneous substitution is always to be understood</em>; but is seldom necessary in dealing with a particular example.
+        </p>
+
+        <p>
+            The solutions we shall seek are (i) those, if any, which exist for <m>x_1</m> when <m>x_2, x_3, \ldots, x_n</m> have arbitrary values; (ii) those which exist for <m>x_1, x_2</m>, not included in (i), when <m>x_3, \ldots, x_n</m> have arbitrary values; (iii) those which exist for <m>x_1, x_2, x_3</m>, not included in (i) or (ii), when <m>x_4, \ldots, x_n</m> have arbitrary values; and so on. A set of solutions for <m>x_1, x_2, \ldots, x_r</m> when <m>x_{r+1}, \ldots, x_n</m> have arbitrary values is said to be of <em>rank <m>r</m></em>, and the <em>spread</em> of the points whose coordinates are the solutions is of <em>rank <m>r</m></em> and <em>dimensions <m>n - r</m></em>. If there are solutions of rank <m>r</m> and no solutions of rank <m>\lt r</m> the system of equations <m>F_1 = F_2 = \ldots = F_k = 0</m> and the module <m>(F_1, F_2, \ldots, F_k)</m> are both said to be of rank <m>r</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 14 -->
+    <section xml:id="ch2-art-14">
+        <title/>
+
+        <p>
+            The polynomials <m>F_1, F_2, \ldots, F_k</m>, and also all their factors are regular in <m>x_1</m>. Hence their common factor <m>D</m> can be found by the ordinary process of finding the H.C.F. of <m>F_1, F_2, \ldots, F_k</m> treated as polynomials in a single variable <m>x_1</m>. If <m>D</m> does not involve the variables we take it to be <m>1</m>. If it does involve the variables the solutions of <m>D = 0</m> treated as an equation for <m>x_1</m> give the first set of solutions of the equations <m>F_1 = F_2 = \ldots = F_k = 0</m> mentioned above.
+        </p>
+
+        <!-- page 19 (PDF 39) -->
+        <p>
+            In the algebraic theory of modules we regard any algebraic equation in one unknown, whether the coefficients involve parameters or not, as completely soluble, i.e. we regard any given non-linear polynomial in one variable as <em>reducible</em>. A polynomial in two or more variables is called reducible if it is the product of two polynomials both of which involve the variables. A polynomial which is not reducible is called (absolutely) <em>irreducible</em>. Any given polynomial is either irreducible or uniquely expressible as a product of irreducible factors, leaving factors of degree zero out of account. It is assumed that the irreducible factors of any given polynomial are known. Thus the polynomial <m>D</m> above may be supposed to be expressed in its irreducible factors in <m>x_1, x_2, \ldots, x_n</m>, and to each irreducible factor corresponds an irreducible or non-degenerate spread.
+        </p>
+
+        <p>
+            Put <m>F_i = D\phi_i</m> <m>(i = 1, 2, \ldots, k)</m>. Then <m>\phi_1, \phi_2, \ldots, \phi_k</m> have no common factor involving the variables, and the same is true of the two polynomials
+            <md>
+                \lambda_1\phi_1 + \lambda_2\phi_2 + \ldots + \lambda_k\phi_k \text{ and } \mu_1\phi_1 + \mu_2\phi_2 + \ldots + \mu_k\phi_k,
+            </md>
+            where the <m>\lambda</m>'s and <m>\mu</m>'s are arbitrary quantities. Regarding them as two polynomials in a single variable <m>x_1</m> we calculate their resultant, and arrange it in the form
+            <md>
+                \rho_1F_1^{(1)} + \rho_2F_2^{(1)} + \ldots + \rho_{k_1}F_{k_1}^{(1)},
+            </md>
+            where <m>\rho_1, \rho_2, \ldots, \rho_{k_1}</m> are different power products of the <m>\lambda</m>'s and <m>\mu</m>'s, and <m>F_1^{(1)}, F_2^{(1)}, \ldots, F_{k_1}^{(1)}</m> are polynomials in <m>x_2, x_3, \ldots, x_n</m> not involving the <m>\lambda</m>'s and <m>\mu</m>'s. Each <m>F_i^{(1)}</m> is regular in <m>x_2</m>; for any homogeneous linear substitution beforehand of <m>x_2, x_3, \ldots, x_n</m> among themselves only would be carried through to the <m>F_i^{(1)}</m>.
+        </p>
+
+        <p>
+            Find the H.C.F. <m>D^{(1)}</m> of <m>F_1^{(1)}, F_2^{(1)}, \ldots, F_{k_1}^{(1)}</m> treated as polynomials in a single variable <m>x_2</m>, and put <m>F_i^{(1)} = D^{(1)}\phi_i^{(1)}</m> <m>(i = 1, 2, \ldots, k_1)</m>. Then find the resultant of
+            <md>
+                \lambda_1\phi_1^{(1)} + \lambda_2\phi_2^{(1)} + \ldots + \lambda_{k_1}\phi_{k_1}^{(1)} \text{ and } \mu_1\phi_1^{(1)} + \mu_2\phi_2^{(1)} + \ldots + \mu_{k_1}\phi_{k_1}^{(1)}
+            </md>
+            and arrange it in the form
+            <md>
+                \rho_1F_1^{(2)} + \rho_2F_2^{(2)} + \ldots + \rho_{k_2}F_{k_2}^{(2)}
+            </md>
+            as before, where <m>F_1^{(2)}, F_2^{(2)}, \ldots, F_{k_2}^{(2)}</m> are polynomials in <m>x_3, x_4, \ldots, x_n</m>, which may be assumed regular in <m>x_3</m>, and whose H.C.F. <m>D^{(2)}</m> can be found. We thus get the following series in succession:
+            <md>
+                \begin{array}{lllll}
+                F_1, \amp F_2, \amp \ldots, \amp F_k, \amp \text{with H.C.F. } D, \\
+                \phi_1, \amp \phi_2, \amp \ldots, \amp \phi_k, \amp \\
+                F_1^{(1)}, \amp F_2^{(1)}, \amp \ldots, \amp F_{k_1}^{(1)}, \amp \text{with H.C.F. } D^{(1)}, \\
+                \phi_1^{(1)}, \amp \phi_2^{(1)}, \amp \ldots, \amp \phi_{k_1}^{(1)}, \amp \\
+                F_1^{(2)}, \amp F_2^{(2)}, \amp \ldots, \amp F_{k_2}^{(2)}, \amp \text{with H.C.F. } D^{(2)}, \\
+                \phi_1^{(2)}, \amp \phi_2^{(2)}, \amp \ldots, \amp \phi_{k_2}^{(2)}, \amp \text{and so on.}
+                \end{array}
+            </md>
+        </p>
+
+        <!-- page 20 (PDF 40) -->
+        <p>
+            Now any solution of <m>F_1 = F_2 = \ldots = F_k = 0</m> is a solution of <m>D = 0</m> or of <m>\phi_1 = \phi_2 = \ldots = \phi_k = 0</m>. And any solution of <m>\phi_1 = \phi_2 = \ldots = \phi_k = 0</m> is a solution of <m>F_1^{(1)} = F_2^{(1)} = \ldots = F_{k_1}^{(1)} = 0</m>, since <m>\sum\rho_iF_i^{(1)} \equiv 0 \bmod (\sum\lambda_i\phi_i, \sum\mu_i\phi_i)</m>, and therefore a solution of <m>D^{(1)} = 0</m> or of <m>\phi_1^{(1)} = \phi_2^{(1)} = \ldots = \phi_{k_1}^{(1)} = 0</m>. Hence any solution of <m>F_1 = F_2 = \ldots = F_k = 0</m> is a solution of <m>D = 0</m> or of <m>D^{(1)} = 0</m> or of <m>\phi_1^{(1)} = \phi_2^{(1)} = \ldots = \phi_{k_1}^{(1)} = 0</m>. Proceeding in a similar way we find that any solution of <m>F_1 = \ldots = F_k = 0</m> is a solution of <m>DD^{(1)} \ldots D^{(n-1)} = 0</m>, since <m>\phi_1^{(n-1)}, \phi_2^{(n-1)}, \ldots, \phi_{k_{n-1}}^{(n-1)}</m> are polynomials in a single variable <m>x_n</m> at most and have no common factor.
+        </p>
+
+        <p>
+            <em>Conversely</em> if <m>\xi_3, x_4, \ldots, x_n</m> is any solution of <m>D^{(2)} = 0</m> the resultant of <m>\sum\lambda_i\phi_i^{(1)}</m> and <m>\sum\mu_i\phi_i^{(1)}</m> with respect to <m>x_2</m> vanishes when <m>x_3 = \xi_3</m>, and <m>\sum\lambda_i\phi_i^{(1)} = \sum\mu_i\phi_i^{(1)} = 0</m> have a solution <m>x_2 = \xi_2</m> when <m>x_3 = \xi_3</m>; i.e. the equations <m>\phi_1^{(1)} = \ldots = \phi_{k_1}^{(1)} = 0</m>, and therefore also the equations <m>F_1^{(1)} = \ldots = F_{k_1}^{(1)} = 0</m>, have a solution <m>\xi_2, \xi_3, x_4, \ldots, x_n</m>; and, by the same reasoning, the equations <m>F_1 = F_2 = \ldots = F_k = 0</m> have a solution <m>\xi_1, \xi_2, \xi_3, x_4, \ldots, x_n</m>. Similarly to any solution of <m>DD^{(1)} \ldots D^{(n-1)} = 0</m>, say a solution <m>\xi_i, x_{i+1}, \ldots, x_n</m> of <m>D^{(i-1)} = 0</m>, there corresponds a solution <m>\xi_1, \xi_2, \ldots, \xi_i, x_{i+1}, \ldots, x_n</m> of the equations <m>F_1 = F_2 = \ldots = F_k = 0</m>. Hence from the solutions of the single equation <m>DD^{(1)} \ldots D^{(n-1)} = 0</m> we can get all the solutions of the system <m>F_1 = F_2 = \ldots = F_k = 0</m>, since all the solutions of the latter satisfy the former.
+        </p>
+
+        <!-- Original: unnumbered "Definitions." (plural run-in head), page 20 -->
+        <definition xml:id="ch2-definition-complete-resolvent">
+            <statement>
+                <p>
+                    <m>DD^{(1)} \ldots D^{(n-1)}</m> is called the <em>complete (total) resolvent</em> of the equations <m>F_1 = F_2 = \ldots = F_k = 0</m> and of the module <m>(F_1, F_2, \ldots, F_k)</m>. <m>D^{(i-1)}</m> is called the <em>complete partial resolvent of rank <m>i</m></em>, and any whole factor of <m>D^{(i-1)}</m> is called a partial resolvent of rank <m>i</m>.
+                </p>
+            </statement>
+        </definition>
+    </section>
+
+    <!-- Original: § 15 -->
+    <section xml:id="ch2-art-15">
+        <title/>
+
+        <!-- Original: unnumbered theorem without a heading, statement in italic, page 20 -->
+        <theorem xml:id="ch2-theorem-resolvent-member">
+            <statement>
+                <p>
+                    The complete resolvent is a member of the module <m>(F_1, F_2, \ldots, F_k)</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For
+            <md>
+                \sum\rho_iF_i^{(1)} \equiv 0 \bmod \left(\sum\lambda_i\phi_i, \sum\mu_i\phi_i\right) = A\sum\lambda_i\phi_i + B\sum\mu_i\phi_i,
+            </md>
+            where <m>A, B</m> are whole functions of <m>x_1, x_2, \ldots, x_n, \lambda_1, \ldots, \lambda_k, \mu_1, \ldots, \mu_k</m>. Hence by equating coefficients of the power products <m>\rho_i</m> on both sides, we have
+            <md>
+                F_i^{(1)} \equiv 0 \bmod (\phi_1, \phi_2, \ldots, \phi_k),
+            </md>
+            <!-- The page prints the footnote's mark at the end of the next display, after its comma; mathematics can hold no footnote, so the note hangs on the "and" that introduces the display. -->
+            and<!-- Original: footnote *, page 20 --><fn xml:id="ch2-fn-relative-sense">Not <m>DF_i^{(1)} \equiv 0 \bmod (F_1, F_2, \ldots, F_k)</m> because any common factor of <m>F_1, F_2, \ldots, F_k</m> not involving the variables is not included in <m>D</m> and is left out of account.</fn>
+            <md>
+                DF_i^{(1)} = 0 \bmod (F_1, F_2, \ldots, F_k),
+            </md>
+            or
+            <md>
+                DD^{(1)}\phi_i^{(1)} = 0 \bmod (F_1, F_2, \ldots, F_k).
+            </md>
+            Similarly
+            <md>
+                DD^{(1)} \ldots D^{(n-1)}\phi_i^{(n-1)} = 0 \bmod (F_1, F_2, \ldots, F_k);
+            </md>
+            and since the <m>\phi_i^{(n-1)}</m> include one variable only (or none at all) and have <!-- page 21 (PDF 41) -->no common factor, we can choose polynomials <m>a_i</m> in the single variable so that <m>\sum a_i\phi_i^{(n-1)} = 1</m>. Hence
+            <md>
+                DD^{(1)} \ldots D^{(n-1)} = 0 \bmod (F_1, F_2, \ldots, F_k).
+            </md>
+        </p>
+
+        <!-- Original: unnumbered theorem without a heading, statement in italic, page 21 -->
+        <theorem xml:id="ch2-theorem-no-finite-solution">
+            <statement>
+                <p>
+                    If the equations <m>F_1 = F_2 = \ldots = F_k = 0</m> have no finite solution the complete resolvent is equal to <m>1</m>; consequently <m>1</m> is a member of <m>(F_1, F_2, \ldots, F_k)</m>, and every polynomial is a member.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 16 -->
+    <section xml:id="ch2-art-16">
+        <title/>
+
+        <p>
+            We have seen that to every solution <m>x_i = \xi_i</m> of <m>D^{(i-1)} = 0</m> there corresponds a solution <m>\xi_1, \xi_2, \ldots, \xi_i, x_{i+1}, \ldots, x_n</m> of the equations <m>F_1 = F_2 = \ldots = F_k = 0</m>. It may happen that there is an earlier complete partial resolvent <m>D^{(j-1)}</m> which vanishes when <m>x_j = \xi_j, \ldots, x_i = \xi_i</m>. In such a case the solution <m>\xi_1, \ldots, \xi_i, x_{i+1}, \ldots, x_n</m> of <m>F_1 = \ldots = F_k = 0</m> corresponding to a solution of <m>D^{(i-1)} = 0</m> is included in the solutions corresponding to <m>D^{(j-1)} = 0</m>, and may be neglected if we are seeking merely the complete solution of <m>F_1 = F_2 = \ldots = F_k = 0</m>. Such a solution is called an <em>imbedded</em> solution. All solutions corresponding to an irreducible factor of <m>D^{(i-1)}</m> will be imbedded if one of them is imbedded.
+        </p>
+    </section>
+
+    <!-- Original: § 17. Examples on the Resolvent -->
+    <section xml:id="ch2-art-17">
+        <title>Examples on the Resolvent</title>
+
+        <p>
+            Geometrically the resolvent enables us to resolve the whole spread represented by any given set of algebraic equations into definite irreducible spreads (<xref ref="ch2-art-21" text="custom">§ 21</xref>). It has been supposed that the complete resolvent also supplies a definite answer to certain other questions. The following examples disprove this to some extent.
+        </p>
+
+        <!-- Original: Example i -->
+        <example xml:id="ch2-example-i">
+            <p>
+                Find the resolvent of <m>n</m> homogeneous equations <m>F_1 = F_2 = \ldots = F_n = 0</m> of the same degree <m>l</m> and having no proper solution.
+            </p>
+
+            <p>
+                Since there are no solutions of rank <m>\lt n</m> the complete resolvent is <m>D^{(n-1)}</m>. The first derived set of polynomials <m>F_1^{(1)}, F_2^{(1)}, \ldots, F_{k_1}^{(1)}</m> are homogeneous and of degree <m>l^2</m>, the 2nd set <m>F_1^{(2)}, F_2^{(2)}, \ldots</m> are homogeneous and of degree <m>l^4</m>, and the <m>(n - 1)</m>th set <m>F_1^{(n-1)}, F_2^{(n-1)}, \ldots</m> are homogeneous and of degree <m>l^{2^{n-1}}</m>. This last set involve only one variable <m>x_n</m>, and therefore have the common factor <m>x_n^{l^{2^{n-1}}}</m>, which is therefore the required complete resolvent.
+            </p>
+
+            <p>
+                We should arrive at a similar result if we changed <m>x_i</m> to <m>x_i + a_i</m> <m>(i = 1, 2, \ldots, n)</m> beforehand, thus making the polynomials non-homogeneous. The complete resolvent would then be <m>(x_n + a_n)^{l^{2^{n-1}}}</m>. The resultant would be <m>(x_n + a_n)^{l^n}</m>. The difference in the two results is explained by the fact that the resultant is obtained by a process <!-- page 22 (PDF 42) -->applying uniformly to all the variables, and the resolvent by a process applied to the variables in succession.
+            </p>
+        </example>
+
+        <!-- Original: Example ii -->
+        <example xml:id="ch2-example-ii">
+            <p>
+                König (K<!-- XREF: references, (K) -->, p. 219) defines a module or system of equations as being <em>simple</em> or <em>mixed</em> according as only one or more than one of the complete partial resolvents <m>D, D^{(1)}, \ldots, D^{(n-1)}</m> differs from unity. Kronecker (Kr<!-- XREF: references, (Kr) -->, p. 31) says that the system of equations <m>F_1 = F_2 = \ldots = F_k = 0</m> is irreducible in this case; and the <pubtitle>Ency. des Sc. Math.</pubtitle> (<m>\mathrm{W}_2</m><!-- XREF: references, (W_2) -->, p. 352) repeats König's definition. We give two examples to show that this definition is a valueless one.
+            </p>
+
+            <p>
+                If <m>u, v, w</m> are three linear functions of three or more variables, any polynomial which contains the spread of <m>u = v = 0</m> is of the form <m>Au + Bv</m>; if it also contains the spread of <m>u = w = 0</m>, <m>B</m> must vanish when <m>u = w = 0</m>, hence <m>B</m> must be of the form <m>Cu + Dw</m>, and <m>Au + Bv</m> of the form <m>A'u + B'vw</m>; if it also contains the spread of <m>v = w = 0</m>, <m>A'</m> must be of the form <m>C'v + D'w</m>, and <m>A'u + B'vw</m> of the form <m>C'uv + D'uw + B'vw</m>. Hence a polynomial which contains all three spreads is a member of the module <m>(vw, wu, uv)</m>, and also any member of the module contains the three spreads. This module, although composite, is not mixed in any proper sense of the word.
+            </p>
+
+            <p>
+                Besides having partial resolvents of rank <m>2</m> corresponding to the three spreads the module has a partial resolvent of rank <m>3</m> corresponding to its singular spread <m>u = v = w = 0</m>. This last partial resolvent does not correspond to any property of the module which is not included in the properties corresponding to its partial resolvents of rank <m>2</m>; in other words the partial resolvent of rank <m>3</m> is purely redundant.
+            </p>
+
+            <p>
+                The resolvent <m>D^{(1)}D^{(2)}</m> can be found as follows: Suppose
+                <md>
+                    u = a_0 + a_1x_1 + a_2x_2 + \ldots,\ v = b_0 + b_1x_1 + b_2x_2 + \ldots,\ w = c_0 + c_1x_1 + c_2x_2 + \ldots.
+                </md>
+                Then the resultant of <m>\lambda_1vw + \lambda_2wu + \lambda_3uv</m> and <m>\mu_1vw + \mu_2wu + \mu_3uv</m> with respect to <m>x_1</m>, apart from a constant factor, is
+                <md>
+                    <mrow>\amp (c_1v - b_1w)(a_1w - c_1u)(b_1u - a_1v)</mrow>
+                    <mrow>\amp \qquad \times \left\{\frac{c_1v - b_1w}{\lambda_2\mu_3 - \lambda_3\mu_2} + \frac{a_1w - c_1u}{\lambda_3\mu_1 - \lambda_1\mu_3} + \frac{b_1u - a_1v}{\lambda_1\mu_2 - \lambda_2\mu_1}\right\},</mrow>
+                </md>
+                its four irreducible factors corresponding to the spreads
+                <md>
+                    <mrow>v = w = 0, \quad w = u = 0, \quad u = v = 0,</mrow>
+                    <mrow>(\lambda_2\mu_3 - \lambda_3\mu_2)u = (\lambda_3\mu_1 - \lambda_1\mu_3)v = (\lambda_1\mu_2 - \lambda_2\mu_1)w.</mrow>
+                </md>
+                Hence
+                <md>
+                    D^{(1)} = (c_1v - b_1w)(a_1w - c_1u)(b_1u - a_1v);
+                </md>
+                and
+                <md>
+                    \phi_1^{(1)} = (c_1v - b_1w), \quad \phi_2^{(1)} = (a_1w - c_1u), \quad \phi_3^{(1)} = (b_1u - a_1v),
+                </md>
+                <!-- page 23 (PDF 43) -->
+                from which we obtain
+                <md>
+                    D^{(2)} = (b_1c_2 - b_2c_1)u + (c_1a_2 - c_2a_1)v + (a_1b_2 - a_2b_1)w.
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example iii -->
+        <example xml:id="ch2-example-iii">
+            <p>
+                Compare and find the resolvents of the two modules
+                <md>
+                    <mrow>M \amp = (x_1^3, x_2^3, x_1^2 + x_2^2 + x_1x_2x_3),</mrow>
+                    <mrow>M' \amp = (x_1^3, x_1^2x_2, x_1x_2^2, x_2^3, x_1^2 + x_2^2 + x_1x_2x_3).</mrow>
+                </md>
+            </p>
+
+            <p>
+                The resolvent of <m>M'</m> will be found by obtaining the resultant with respect to <m>x_1</m> of the two equations
+                <md>
+                    \lambda_1x_1^3 + \lambda_2x_1^2x_2 + \lambda_3x_1x_2^2 + \lambda_4x_2^3 + \lambda_5(x_1^2 + x_2^2 + x_1x_2x_3) = 0,
+                </md>
+                and
+                <md>
+                    \mu_1x_1^3 + \mu_2x_1^2x_2 + \mu_3x_1x_2^2 + \mu_4x_2^3 + \mu_5(x_1^2 + x_2^2 + x_1x_2x_3) = 0.
+                </md>
+                This resultant is the same as that of the first equation and
+                <md>
+                    (\lambda_1\mu_5)x_1^3 + (\lambda_2\mu_5)x_1^2x_2 + (\lambda_3\mu_5)x_1x_2^2 + (\lambda_4\mu_5)x_2^3 = 0
+                </md>
+                except for a factor <m>\lambda_5^3</m>. The roots of the last equation are <m>\alpha_1x_2, \alpha_2x_2, \alpha_3x_2</m>. Hence the resultant, apart from a constant factor, is
+                <md>
+                    \prod\left\{(\lambda_1\alpha^3 + \lambda_2\alpha^2 + \lambda_3\alpha + \lambda_4)x_2^3 + \lambda_5(\alpha^2 + 1 + \alpha x_3)x_2^2\right\}, \quad (\alpha = \alpha_1, \alpha_2, \alpha_3)
+                </md>
+                or
+                <md>
+                    x_2^6\prod\left\{(\lambda_1\alpha^3 + \lambda_2\alpha^2 + \lambda_3\alpha + \lambda_4)x_2 + \lambda_5(\alpha^2 + 1 + \alpha x_3)\right\}.
+                </md>
+                Hence the complete resolvent is <m>x_2^6</m>, since no values of <m>x_2, x_3</m> independent of the <m>\lambda</m>'s and <m>\mu</m>'s will make the remaining product of factors of the above resultant vanish.
+            </p>
+
+            <p>
+                The complete resolvent of <m>M</m>, worked in the same way, is also <m>x_2^6</m>; i.e. <m>M</m> and <m>M'</m> have the same complete resolvent, although they are not the same module. <m>M</m>, but not <m>M'</m>, contains the two modules
+                <md>
+                    <mrow>M'' \amp = (x_3 - 1, x_1^2 + x_1x_2 + x_2^2, x_1^2x_2 + x_1x_2^2),</mrow>
+                    <mrow>M''' \amp = (x_3 + 1, x_1^2 - x_1x_2 + x_2^2, x_1^2x_2 - x_1x_2^2),</mrow>
+                </md>
+                i.e. every member of <m>M</m> is a member of <m>M''</m> and of <m>M'''</m>. Thus
+                <md>
+                    <mrow>x_1^3 \amp = x_1(x_1^2 + x_1x_2 + x_2^2) - (x_1^2x_2 + x_1x_2^2),</mrow>
+                    <mrow>x_2^3 \amp = x_2(x_1^2 + x_1x_2 + x_2^2) - (x_1^2x_2 + x_1x_2^2),</mrow>
+                    <mrow>x_1^2 + x_2^2 + x_1x_2x_3 \amp = (x_1^2 + x_1x_2 + x_2^2) + x_1x_2(x_3 - 1).</mrow>
+                </md>
+                The module <m>M</m> is what is called the L.C.M. of <m>M', M'', M'''</m>. The two modules <m>M'', M'''</m> have <m>x_1 = x_2 = x_3 - 1 = 0</m> and <m>x_1 = x_2 = x_3 + 1 = 0</m> for their spreads, which are imbedded in the spread <m>x_1 = x_2 = 0</m> of the first component of <m>M</m>, viz. <m>M'</m>.
+            </p>
+
+            <p>
+                <m>M</m> is then properly speaking a mixed module although this is not indicated by its complete resolvent <m>x_2^6</m>. It has two imbedded spreads, the points <m>(0, 0, \pm 1)</m>. The complete resolvent should have the factors <!-- page 24 (PDF 44) --><m>x_3 \pm 1</m> to indicate these, but it has no such factors. The complete resolvent may indicate imbedded modules which do not exist as in <xref ref="ch2-example-ii" text="custom">Ex. ii</xref>, or it may give no indication of them when they do exist as in <xref ref="ch2-example-iii" text="custom">Ex. iii</xref>.
+            </p>
+        </example>
+
+        <!-- Original: Example iv -->
+        <example xml:id="ch2-example-iv">
+            <p>
+                It is stated in the <pubtitle>Encyk. der Math. Wiss.</pubtitle> (<m>\mathrm{W}_1</m><!-- XREF: references, (W_1) -->, p. 305) and repeated in (<m>\mathrm{W}_2</m><!-- XREF: references, (W_2) -->, p. 354) that if only one complete partial resolvent <m>D^{(r)}</m> differs from <m>1</m>, and <m>D^{(r)}</m> has no repeated factor, the module is the product of the prime modules corresponding to the irreducible factors of <m>D^{(r)}</m>. The absurdity of this statement is shown by applying it to the module <m>(u, vw)</m>, where <m>u, v, w</m> are the same as in <xref ref="ch2-example-ii" text="custom">Ex. ii</xref>. The complete resolvent is <m>D^{(1)} = (b_1u - a_1v)(c_1u - a_1w)</m>, and the product of the prime modules <m>(u, v)</m>, <m>(u, w)</m> corresponding to its two factors is <m>(u^2, uv, uw, vw) \neq (u, vw)</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 18. The u-resolvent -->
+    <section xml:id="ch2-art-18">
+        <title>The <m>u</m>-resolvent</title>
+
+        <p>
+            The solutions of <m>F_1 = F_2 = \ldots = F_k = 0</m> are obtained in the most useful way by introducing a general unknown <m>x</m> standing for <m>u_1x_1 + u_2x_2 + \ldots + u_nx_n</m>, where <m>u_1, u_2, \ldots, u_n</m> are undetermined coefficients. This is done by putting
+            <md>
+                x_1 = \frac{x - u_2x_2 - \ldots - u_nx_n}{u_1}
+            </md>
+            in the system of equations <m>F_1 = F_2 = \ldots = F_k = 0</m>. We thus get a new system <m>f_1 = f_2 = \ldots = f_k = 0</m> in <m>x, x_2, x_3, \ldots, x_n</m>, where
+            <md>
+                f_i = u_1^{l_i}F_i\left(\frac{x - u_2x_2 - \ldots - u_nx_n}{u_1}, x_2, \ldots, x_n\right) \quad (i = 1, 2, \ldots, k),
+            </md>
+            the multiplier <m>u_1^{l_i}</m> being introduced to make <m>f_i</m> integral in <m>u_1</m>. There is evidently a one-one correspondence between the solutions of the two systems, viz. to the solution <m>\xi_1, \xi_2, \ldots, \xi_n</m> of <m>F_1 = F_2 = \ldots = F_k = 0</m> there corresponds the solution <m>\xi, \xi_2, \ldots, \xi_n</m> of <m>f_1 = f_2 = \ldots = f_k = 0</m>, and <em>vice versa</em>, where <m>\xi = u_1\xi_1 + u_2\xi_2 + \ldots + u_n\xi_n</m>.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 24 -->
+        <definition xml:id="ch2-definition-u-resolvent">
+            <statement>
+                <p>
+                    The complete resolvent <m>D_uD_u^{(1)} \ldots D_u^{(n-1)}</m> <m>(= F_u)</m> of <m>(f_1, f_2, \ldots, f_k)</m> obtained by eliminating <m>x_2, x_3, \ldots, x_n</m> in succession is called the <em>complete <m>u</m>-resolvent</em> of <m>(F_1, F_2, \ldots, F_k)</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Since <m>F_u = 0 \bmod (f_1, f_2, \ldots, f_k)</m>, by <xref ref="ch2-art-15" text="custom">§ 15</xref>, we have
+            <md>
+                (F_u)_{x = u_1x_1 + \ldots + u_nx_n} = 0 \bmod (F_1, F_2, \ldots, F_k).
+            </md>
+        </p>
+
+        <p>
+            <m>F_u</m> is a whole function of <m>x, x_2, \ldots, x_n, u_1, u_2, \ldots, u_n</m> which resolves into linear factors when regarded as a function of <m>x</m> only. The linear factors of rank <m>r</m>, that is, the linear factors of <m>D_u^{(r-1)}</m>, are of the type
+            <md>
+                x - u_1\xi_1 - \ldots - u_r\xi_r - u_{r+1}x_{r+1} - \ldots - u_nx_n
+            </md>
+            <!-- page 25 (PDF 45) -->
+            where <m>\xi_1, \ldots, \xi_r, x_{r+1}, \ldots, x_n</m> is a solution of <m>F_1 = F_2 = \ldots = F_k = 0</m>. For if <m>x - \xi</m> is any linear factor of <m>D_u^{(r-1)}</m> then <m>\xi</m> is a root of <m>D_u^{(r-1)} = 0</m> to which corresponds a solution <m>\xi, \xi_2, \ldots, \xi_r, x_{r+1}, \ldots, x_n</m> of <m>f_1 = f_2 = \ldots = f_k = 0</m> (<xref ref="ch2-art-14" text="custom">§ 14</xref>) and a solution <m>\xi_1, \xi_2, \ldots, \xi_r, x_{r+1}, \ldots, x_n</m> of <m>F_1 = F_2 = \ldots = F_k = 0</m>, where <m>\xi = u_1\xi_1 + \ldots + u_r\xi_r + u_{r+1}x_{r+1} + \ldots + u_nx_n</m>.
+        </p>
+
+        <p>
+            The linear factors of <m>F_u</m> expressed in the above form supply all the solutions of <m>f_1 = f_2 = \ldots = f_k = 0</m>, viz. <m>\xi, \xi_2, \ldots, \xi_r, x_{r+1}, \ldots, x_n</m>, and all the solutions of <m>F_1 = F_2 = \ldots = F_k = 0</m>, viz. <m>\xi_1, \xi_2, \ldots, \xi_r, x_{r+1}, \ldots, x_n</m>, of the several ranks <m>r = 1, 2, \ldots, n</m>; but it is only when <m>\xi_1, \xi_2, \ldots, \xi_r</m> are independent of <m>u_1, u_2, \ldots, u_n</m> that we know the solution from merely knowing the factor.
+        </p>
+    </section>
+
+    <!-- Original: § 19 -->
+    <section xml:id="ch2-art-19">
+        <title/>
+
+        <p>
+            A linear factor of <m>F_u</m> of rank <m>r</m> such as the above will be called a <em>true</em> linear factor if <m>\xi_1, \xi_2, \ldots, \xi_r</m> are independent of <m>u_1, u_2, \ldots, u_n</m>, that is, if it is linear in <m>x, u_1, u_2, \ldots, u_n</m>.
+        </p>
+
+        <!-- Original: unnumbered theorem without a heading, statement in italic, page 25 -->
+        <theorem xml:id="ch2-theorem-not-true-factor">
+            <statement>
+                <p>
+                    If a linear factor of <m>F_u</m> is not a true linear factor the solution supplied by it is an imbedded one.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Let <m>x - \xi</m> or <m>x - u_1\xi_1 - \ldots - u_s\xi_s - u_{s+1}x_{s+1} - \ldots - u_nx_n</m> be a non-true linear factor of <m>F_u</m>, so that <m>\xi_1, \xi_2, \ldots, \xi_s</m> depend on <m>u_1, u_2, \ldots, u_n</m>. Then <m>\xi_1, \xi_2, \ldots, \xi_s, x_{s+1}, \ldots, x_n</m> is a solution of <m>F_1 = F_2 = \ldots = F_k = 0</m>, and so also is <m>\eta_1, \eta_2, \ldots, \eta_s, x_{s+1}, \ldots, x_n</m> where <m>\eta_1, \eta_2, \ldots, \eta_s</m> are obtained from <m>\xi_1, \xi_2, \ldots, \xi_s</m> by changing <m>u_1, u_2, \ldots, u_n</m> to <m>v_1, v_2, \ldots, v_n</m>. Hence <m>\eta, \eta_2, \ldots, \eta_s, x_{s+1}, \ldots, x_n</m> (where <m>\eta = u_1\eta_1 + \ldots + u_s\eta_s + u_{s+1}x_{s+1} + \ldots + u_nx_n</m>) is a solution of <m>f_1 = f_2 = \ldots = f_k = 0</m>, and therefore makes <m>F_u</m> vanish. But it does not make <m>D_u^{(s-1)} \ldots D_u^{(n-1)}</m> vanish since this does not involve <m>x_2, \ldots, x_s</m>, and cannot have a factor <m>x - \eta</m>, where <m>\eta</m> involves <m>v_1, v_2, \ldots, v_n</m>. Hence it makes some factor <m>D_u^{(r-1)}</m> of <m>F_u</m> of rank <m>r \lt s</m> vanish. Then <m>D_u^{(r-1)}</m> vanishes when <m>x, x_{r+1}, \ldots, x_s</m> are put equal to <m>\eta, \eta_{r+1}, \ldots, \eta_s</m>; and by putting <m>v_1, v_2, \ldots, v_n</m> (of which <m>D_u^{(r-1)}</m> is independent) equal to <m>u_1, u_2, \ldots, u_n</m> it follows that <m>D_u^{(r-1)}</m> vanishes when <m>x, x_{r+1}, \ldots, x_s</m> are put equal to <m>\xi, \xi_{r+1}, \ldots, \xi_s</m>. Hence the solution <m>\xi, \xi_2, \ldots, \xi_s, x_{s+1}, \ldots, x_n</m> is an imbedded one (<xref ref="ch2-art-16" text="custom">§ 16</xref>).
+        </p>
+
+        <!-- Original: unnumbered theorem without a heading, statement in italic, page 25 -->
+        <theorem xml:id="ch2-theorem-solutions-from-true-factors">
+            <statement>
+                <p>
+                    It follows that all the solutions of <m>F_1 = F_2 = \ldots = F_k = 0</m> are obtainable from true linear factors of <m>F_u</m>; and that all the linear factors of the first complete partial <m>u</m>-resolvent (different from <m>1</m>) are true linear factors.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: unnumbered theorem without a heading, statement in italic, page 25 -->
+        <theorem xml:id="ch2-theorem-spread-not-imbedded">
+            <statement>
+                <p>
+                    It also follows that if there is a spread of rank <m>s</m> which is not imbedded there must be true linear factors of <m>F_u</m> of rank <m>s</m> corresponding to the spread.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 26 (PDF 46) -->
+        <p>
+            We have not proved that all linear factors of <m>F_u</m> are true linear factors<!-- Original: footnote *, page 26 --><fn xml:id="ch2-fn-konig-error">Kronecker states this as a fact without proving it. König's proof contains an error (K<!-- XREF: references, (K) -->, p. 210). It is not correct to say as he does that <m>\bar{E}_t^{(h)}\bar{X}_t^{(h)}</m> vanishes when <m>x = \xi_t</m>, but only when <m>x, \xi_1, \xi_2, \ldots, \xi_h</m> are put equal to <m>\xi_t, \xi_1', \xi_2', \ldots, \xi_h'</m>.</fn>, and whether this is so or not must be considered doubtful.
+        </p>
+    </section>
+
+    <!-- Original: § 20 -->
+    <section xml:id="ch2-art-20">
+        <title/>
+
+        <!-- Original: unnumbered theorem without a heading, statement in italic, page 26 -->
+        <theorem xml:id="ch2-theorem-irreducible-factor-true">
+            <statement>
+                <p>
+                    If an irreducible factor <m>R_u</m> of <m>F_u</m> considered as a whole function of all the quantities <m>x, x_2, \ldots, x_n, u_1, u_2, \ldots, u_n</m> has a true linear factor all its linear factors are true linear factors.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Let <m>R_u</m> be of rank <m>r</m>. Then <m>R_u</m> is independent of <m>x_1, x_2, \ldots, x_r</m> and there is a one-one correspondence between its true linear factors and the sets of values <m>\xi_1, \xi_2, \ldots, \xi_r</m> of <m>x_1, x_2, \ldots, x_r</m> (not involving <m>u_1, u_2, \ldots, u_n</m>) for which <m>(R_u)_{x = u_1x_1 + \ldots + u_nx_n}</m> vanishes. Let
+            <md>
+                (R_u)_{x = u_1x_1 + \ldots + u_nx_n} = \rho_1R_1 + \rho_2R_2 + \ldots + \rho_\mu R_\mu,
+            </md>
+            where <m>\rho_1, \rho_2, \ldots, \rho_\mu</m> are different power products of <m>u_1, u_2, \ldots, u_n</m> and <m>R_1, R_2, \ldots, R_\mu</m> are whole functions of <m>x_1, x_2, \ldots, x_n</m> independent of <m>u_1, u_2, \ldots, u_n</m>. Then the sets of values <m>\xi_1, \xi_2, \ldots, \xi_r</m> required are the solutions of <m>R_1 = R_2 = \ldots = R_\mu = 0</m> regarded as equations for <m>x_1, x_2, \ldots, x_r</m>. These come from the solutions <m>\xi_1, \xi_2, \ldots, \xi_r, x_{r+1}, \ldots, x_n</m> of rank <m>r</m> of the same equations in <m>x_1, x_2, \ldots, x_n</m>. Now there is at least one solution of rank <m>r</m>, since <m>R_u</m> has a true linear factor; and only a finite number of such solutions altogether, since <m>R_u</m> has only a finite number of such factors. Hence the first complete partial <m>u</m>-resolvent (different from <m>1</m>) of the equations <m>R_1 = R_2 = \ldots = R_\mu = 0</m> is of rank <m>r</m>, and resolves completely into true linear factors (<xref ref="ch2-art-19" text="custom">§ 19</xref>)
+            <md>
+                x - u_1\xi_1 - \ldots - u_r\xi_r - u_{r+1}x_{r+1} - \ldots - u_nx_n.
+            </md>
+            This complete partial <m>u</m>-resolvent of rank <m>r</m> is therefore <m>R_u</m> itself (or else a power of <m>R_u</m>), which proves the theorem.
+        </p>
+
+        <p>
+            If <m>F_u</m> is resolved into factors of the <m>R_u</m> type (irreducible with respect to <m>x, x_2, \ldots, x_n, u_1, u_2, \ldots, u_n</m>), and these into irreducible factors as regards <m>x, x_2, \ldots, x_n</m> only, <m>F_u</m> will be resolved into all its irreducible factors. Hence <em>every irreducible factor of <m>F_u</m></em> is a factor of a factor of the <m>R_u</m> type, and <em>has all or none of its linear factors true linear factors.</em>
+        </p>
+
+        <!-- Original: unnumbered theorem without a heading, statement in italic, page 26 -->
+        <theorem xml:id="ch2-theorem-factor-whole-function">
+            <statement>
+                <p>
+                    It follows that any factor of <m>F_u</m> irreducible with respect to <m>x, x_2, \ldots, x_n</m>, and having a true linear factor, has all its linear factors true linear factors, and is a whole function of <m>u_1, u_2, \ldots, u_n</m>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- page 27 (PDF 47) -->
+    <!-- Original: § 21. The irreducible spreads of a module -->
+    <section xml:id="ch2-art-21">
+        <title>The irreducible spreads of a module</title>
+
+        <p>
+            Let <m>R_u</m> be any irreducible factor of <m>F_u</m> of rank <m>r</m> having a true linear factor. We know that
+            <md>
+                R_u = A\prod_{i=1}^{i=d}(x - u_1x_{1i} - \ldots - u_rx_{ri} - u_{r+1}x_{r+1} - \ldots - u_nx_n).
+            </md>
+            Hence
+            <md>
+                (R_u)_{x = u_1x_1 + \ldots + u_nx_n} = A\prod_{i=1}^{i=d}\{u_1(x_1 - x_{1i}) + \ldots + u_r(x_r - x_{ri})\}.
+            </md>
+        </p>
+
+        <p>
+            To <m>R_u</m> corresponds what is called an <em>irreducible spread</em>, viz. the spread of all points <m>x_{1i}, \ldots, x_{ri}, x_{r+1}, \ldots, x_n</m> in which <m>x_{r+1}, \ldots, x_n</m> take all finite values, and <m>x_{1i}, \ldots, x_{ri}</m> the <m>d</m> sets of values supplied by the linear factors of <m>R_u</m>, which vary as <m>x_{r+1}, \ldots, x_n</m> vary.
+        </p>
+
+        <p>
+            The degree <m>d</m> of <m>R_u</m> is called the <em>order</em> of the irreducible spread.
+        </p>
+
+        <p>
+            From the two identities above several useful results can be deduced. It must be remembered that <m>R_u</m> is a known polynomial in <m>x, x_{r+1}, \ldots, x_n, u_1, u_2, \ldots, u_n</m>. No linear factor of <m>R_u</m> can be repeated, unless <m>x_{r+1}, \ldots, x_n</m> are given special values; for otherwise <m>R_u</m> and <m>\dfrac{\partial R_u}{\partial x}</m> would have an H.C.F. involving <m>x</m>, and <m>R_u</m> would be the product of two factors. Whatever set of values <m>x_{r+1}, \ldots, x_n</m> have, whether general or special, the <m>d</m> sets of corresponding values of <m>x_1, x_2, \ldots, x_r</m>, viz. <m>x_{1i}, x_{2i}, \ldots, x_{ri}</m> are definite and finite, because <m>R_u</m> is regular in <m>x</m>.
+        </p>
+
+        <p>
+            From the second identity it is seen that <m>(R_u)_{x = u_1x_1 + \ldots + u_nx_n}</m> is independent of <m>u_{r+1}, \ldots, u_n</m>, and vanishes identically (i.e. irrespective of <m>u_1, u_2, \ldots, u_n</m>) at every point of the spread and no other point. <em>Hence the whole coefficients</em><!-- Original: footnote *, page 27 --><fn xml:id="ch2-fn-coefficients-members">Also these coefficients are members of <m>(F_1, F_2, \ldots, F_k)</m> if <m>(R_u)_{x = u_1x_1 + \ldots + u_nx_n}</m> is a member of <m>(F_1, F_2, \ldots, F_k)</m>, as it will be proved to be when <m>(F_1, F_2, \ldots, F_k)</m> is a prime module (§ 31<!-- XREF: ch3, § 31 -->).</fn> <em>of the power products of <m>u_1, u_2, \ldots, u_r</m> in <m>(R_u)_{x = u_1x_1 + \ldots + u_nx_n}</m> all vanish at every point of the spread and do not all vanish at any other point.</em> These coefficients equated to zero give a system of equations for the spread; but it is not necessary to take them all, and some are simpler than others. The coefficient of <m>u_r^d</m> gives an equation <m>\phi(x_r, x_{r+1}, \ldots, x_n) = A\prod(x_r - x_{ri}) = 0</m> for <m>x_r</m>, whose roots are the <m>d</m> values of <m>x_r</m> corresponding to given arbitrary values of <m>x_{r+1}, \ldots, x_n</m>. The coefficient of <m>u_1u_r^{d-1}</m> gives an equation
+            <md>
+                x_1\phi' - \phi_1 = \phi\sum\frac{x_1 - x_{1i}}{x_r - x_{ri}} = 0,
+            </md>
+            where <m>\phi'</m> is <m>\dfrac{\partial\phi}{\partial x_r}</m> and <m>\phi_1</m>, or <m>\phi\sum\dfrac{x_{1i}}{x_r - x_{ri}}</m>, is a polynomial in <m>x_r, x_{r+1}, \ldots, x_n</m>. <!-- page 28 (PDF 48) -->Similarly we have <m>x_2\phi' - \phi_2 = 0, \ldots, x_{r-1}\phi' - \phi_{r-1} = 0</m>. The equations
+            <md>
+                \phi = 0, \quad x_1 = \frac{\phi_1}{\phi'}, \quad x_2 = \frac{\phi_2}{\phi'}, \quad \ldots, \quad x_{r-1} = \frac{\phi_{r-1}}{\phi'}
+            </md>
+            are called more particularly the equations of the spread, the first giving the different values of <m>x_r</m> as functions of <m>x_{r+1}, \ldots, x_n</m>, and the others giving <m>x_1, x_2, \ldots, x_{r-1}</m> as rational functions of <m>x_r, x_{r+1}, \ldots, x_n</m>. If <m>x_r, x_{r+1}, \ldots, x_n</m> have such values that <m>\phi = \phi' = 0</m> then <m>\phi_1, \phi_2, \ldots, \phi_{r-1}</m> all vanish and the expressions above for <m>x_1, x_2, \ldots, x_{r-1}</m> become indeterminate. In such a case the values of <m>x_1, x_2, \ldots, x_{r-1}</m> may be found by taking other equations from <m>(R_u)_{x = u_1x_1 + \ldots + u_nx_n}</m> for them.
+        </p>
+    </section>
+
+    <!-- Original: § 22. Geometrical property of an irreducible spread -->
+    <section xml:id="ch2-art-22">
+        <title>Geometrical property of an irreducible spread</title>
+
+        <p>
+            An algebraic spread in general is one which is determined by any finite system of algebraic equations, and consists of all points whose coordinates satisfy the equations and no other points. Such a spread has already been shown to consist of a finite number of irreducible spreads each of which is determined by a finite system of equations. The characteristic property of an irreducible spread is that any algebraic spread which contains a part of it, of the same dimensions as the irreducible spread, contains the whole of it.
+        </p>
+
+        <p>
+            Let <m>F_1 = F_2 = \ldots = F_k = 0</m> be the equations determining any algebraic spread, and <m>F_1' = F_2' = \ldots = F'_{k'} = 0</m> the equations determining an irreducible spread. The spread they have in common is determined by the combined system of equations <m>F_1 = F_2 = \ldots = F_k = F_1' = \ldots = F'_{k'} = 0</m>, and is contained in the irreducible spread and has the same or less dimensions. If it is of the same dimensions as the irreducible spread the complete <m>u</m>-resolvent of <m>F_1 = \ldots = F_k = F_1' = \ldots = F'_{k'} = 0</m> will have an irreducible factor <m>R_u''</m> of the same rank as the irreducible factor <m>R_u'</m> of the complete <m>u</m>-resolvent of <m>F_1' = F_2' = \ldots = F'_{k'} = 0</m> corresponding to the spread of the same. Also all the roots of <m>R_u'' = 0</m> regarded as an equation for <m>x</m> are roots of <m>R_u' = 0</m>. Hence <m>R_u'</m> is divisible by <m>R_u''</m>, and since they are both irreducible they must be identical. Hence the spread of <m>F_1 = \ldots = F_k = F_1' = \ldots = F'_{k'} = 0</m> contains the whole of the spread of <m>F_1' = F_2' = \ldots = F'_{k'} = 0</m>, and the spread of <m>F_1 = F_2 = \ldots = F_k = 0</m> contains the same. This proves the property stated above.
+        </p>
+    </section>
 </chapter>
