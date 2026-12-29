@@ -1,0 +1,22 @@
+entry: references
+decisions:
+  - pdf_page: 20
+    where: "(W_2), last paragraph: \"snbject matter\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'snbject'
+    corrected: 'subject'
+    prints: '"snbject"'
+    means: '"subject"'
+    note: "the page clearly prints 'snbject' (turned u); the only possible reading is 'subject'. The old 'As printed' comment is replaced by <!-- CORRECTED 1 -->."
+  - pdf_page: 20
+    where: "(Sa), closing quotation mark after \"Equations\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page closes the title with a single mark after a double opening one. <q> already gives the intended paired quotes, and a comment records what the page shows. The reviewer only listed it for the record."
+summary: "Both findings are on page 20. 'snbject' in (W_2) goes forward as a slip of the original (CORRECTED 1). The mismatched closing quote in (Sa) is already handled by <q> and its comment, so it needs no change."
