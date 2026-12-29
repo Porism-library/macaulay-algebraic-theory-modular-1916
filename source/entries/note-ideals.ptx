@@ -161,7 +161,7 @@
     <!-- page 105 (PDF 125) -->
     <p>
         <!-- The first \alpha is broken in the print; the reading is certain. -->
-        <m>\alpha</m> is called a <em>relatively whole</em> (algebraic) function if <m>A_0</m> does not involve the variables. In this case the numerical coefficients of <m>A_1, A_2, \ldots, A_m</m> may be any real or complex numbers, whether algebraic or not. Moreover <m>z</m><!-- As printed: z, the unknown of the equation, where \alpha, the function defined, is expected. --> is whole relatively to <m>x_1, x_2, \ldots, x_r</m> if <m>A_0</m> involves <m>x_{r+1}, \ldots, x_n</m><!-- The plus sign of the subscript r + 1 has lost nearly all of its upright stroke and looks like a short minus (PDF 125); the sense requires r + 1. --> only.
+        <m>\alpha</m> is called a <em>relatively whole</em> (algebraic) function if <m>A_0</m> does not involve the variables. In this case the numerical coefficients of <m>A_1, A_2, \ldots, A_m</m> may be any real or complex numbers, whether algebraic or not. Moreover <m>z</m><!-- As printed: z, the unknown of the equation, where \alpha, the function defined, is expected. --> is whole relatively to <m>x_1, x_2, \ldots, x_r</m> if <m>A_0</m> involves <m>x_{r+1}, \ldots, x_n</m><!-- The subscript sign is worn but the full-size photograph of PDF 125 shows a plus, with a thin upright above and below the bar. --> only.
     </p>
 
     <p>
@@ -369,10 +369,9 @@
         <md>
             \alpha_i'(\beta_0 + \beta_1u + \ldots + \beta_{k-l}u^{k-l}) = D(\beta_{i0} + \beta_{i1}u + \ldots + \beta_{i,\,k-l}u^{k-l}).
         </md>
-        Multiplying by <m>\alpha_u</m>, and putting <m>F_i = D\phi_i</m>, we have
-        <!-- As printed: \phi_ku^l on the left; since F_i = D\phi_i and the norm of \alpha_u ends in F_ku^k, it should be \phi_ku^k. -->
+        Multiplying by <m>\alpha_u</m>, and putting <m>F_i = D\phi_i</m>, we have<fn xml:id="note-ideals-corrected-1">The original prints <m>\phi_k u^l</m>, an apparent misprint. Since <m>F_i = D\phi_i</m> and <m>\operatorname{norm}\alpha_u = F_0 + F_1u + \ldots + F_ku^k</m>, the series ends in <m>\phi_k u^k</m>, which also matches the degree <m>k</m> of the right-hand side.</fn>
         <md>
-            \alpha_i'(\phi_0 + \phi_1u + \ldots + \phi_ku^l) = (\beta_{i0} + \beta_{i1}u + \ldots + \beta_{i,\,k-l}u^{k-l})(\alpha_0 + \alpha_1u + \ldots + \alpha_lu^l).
+            \alpha_i'(\phi_0 + \phi_1u + \ldots + \phi_ku^k) = (\beta_{i0} + \beta_{i1}u + \ldots + \beta_{i,\,k-l}u^{k-l})(\alpha_0 + \alpha_1u + \ldots + \alpha_lu^l).
         </md>
         Hence
         <md>
