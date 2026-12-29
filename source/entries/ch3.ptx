@@ -2,7 +2,1675 @@
 <!-- Original: III. General Properties of Modules -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>General Properties of Modules</title>
-    <p>
-        Not yet transcribed (printed pages 29-63).
-    </p>
+
+    <!-- page 29 (PDF 49) -->
+    <!-- Original: § 23 -->
+    <section xml:id="ch3-art-23">
+        <title/>
+
+        <p>
+            Several arithmetical terms are used in connection with modules suggesting an analogy between the properties of polynomials and the properties of natural numbers. Two modules have a G.C.M., an L.C.M., a product, and a residual (integral quotient); but no sum or difference. Also a prime module answers to a prime number and a primary module to a power of a prime number. Such terms must not be used for making deductions by analogy.
+        </p>
+
+        <!-- Original: unnumbered "Definitions." (plural run-in head over several paragraphs), pages 29-30 -->
+        <definition xml:id="ch3-definition-contains">
+            <statement>
+                <p>
+                    Any member <m>F</m> of a module <m>M</m> is said to <em>contain</em> <m>M</m>. Also the module <m>(F)</m> contains <m>M</m>. It is immaterial in this statement as in many others whether we regard <m>F</m> as a polynomial or a module. The term <em>contains</em> is used as an extension and generalisation of the phrase <em>is divisible by</em>.
+                </p>
+
+                <p>
+                    More generally a module <m>M</m> is said to <em>contain</em> another <m>M'</m> if every member of <m>M</m> contains <m>M'</m>; and this will be the case if every member of the basis of <m>M</m> contains <m>M'</m>. Thus <m>(F_1, F_2, \ldots, F_k)</m> contains <m>(F_1, F_2, \ldots, F_{k+1})</m>, and a module becomes less by adding new members to it.
+                </p>
+
+                <p>
+                    If <m>M</m> contains <m>M'</m> and <m>M'</m> contains <m>M</m> we say that <m>M</m>, <m>M'</m> are the same module, or <m>M = M'</m>.
+                </p>
+
+                <p>
+                    If <m>M</m> contains <m>M'</m> the spread of <m>M</m> contains the spread of <m>M'</m>, but the converse is not true in general.
+                </p>
+
+                <p>
+                    If in a given finite or infinite set of modules there is one which is contained in every other one, that one is called the <em>least</em> module of the set; or if there is one which contains every other one, that one is called the <em>greatest</em> module of the set. Two modules cannot be compared as to greater or less unless one contains the other.
+                </p>
+
+                <p>
+                    There is a module which is contained in all modules, the <em>unit module</em> <m>(1)</m>. Also <m>(0)</m> may be conceived of as a module which contains all modules; but it seldom comes into consideration and will not be mentioned again. These two modules are called non-proper modules, and all others are <em>proper</em> modules. In general by a module a proper module is to be understood.
+                </p>
+
+                <p>
+                    The G.C.M. of <m>k</m> given modules <m>M_1, M_2, \ldots, M_k</m> is the greatest of all modules <m>M</m> contained in <m>M_1</m> and <m>M_2 \ldots</m> and <m>M_k</m>, and is denoted by <m>(M_1, M_2, \ldots, M_k)</m>. In order that <m>M</m> may be contained in each of <m>M_1, M_2, \ldots, M_k</m>, or that each of <m>M_1, M_2, \ldots, M_k</m> may contain <m>M</m>, it is
+                    <!-- page 30 (PDF 50) -->
+                    necessary and sufficient that all the members of the bases of <m>M_1, M_2, \ldots, M_k</m> should contain <m>M</m>; hence the module whose basis consists of all these members contains all the modules <m>M</m>, and is at the same time one of the modules <m>M</m>. It is therefore the greatest of all the modules <m>M</m> and the G.C.M. of <m>M_1, M_2, \ldots, M_k</m>. The notation <m>(M_1, M_2, \ldots, M_k)</m> agrees with the notation <m>(F_1, F_2, \ldots, F_k)</m>, since the latter is the G.C.M. of <m>F_1, F_2, \ldots, F_k</m> regarded as modules.
+                </p>
+
+                <p>
+                    The L.C.M. of <m>M_1, M_2, \ldots, M_k</m> is the least of all modules <m>M</m> containing <m>M_1</m> and <m>M_2 \ldots</m> and <m>M_k</m>, and is denoted by <m>[M_1, M_2, \ldots, M_k]</m>. Its members consist of all polynomials which contain <m>M_1</m> and <m>M_2 \ldots</m> and <m>M_k</m>; for the basis of any module <m>M</m> containing <m>M_1</m> and <m>M_2 \ldots</m> and <m>M_k</m> must consist of a certain number of such polynomials, and the whole aggregate of such polynomials constitutes a module <m>M</m> which is the least of all the modules <m>M</m>.
+                </p>
+
+                <p>
+                    The <em>product</em> of <m>M_1, M_2, \ldots, M_k</m> is the module whose basis consists of all products <m>F_1F_2 \ldots F_k</m>, where <m>F_i</m> is any member of the basis of <m>M_i</m> <m>(i = 1, 2, \ldots, k)</m>. The product is denoted by <m>M_1M_2 \ldots M_k</m>, and is evidently a definite module independent of what bases may be chosen for <m>M_1, M_2, \ldots, M_k</m>. The product <m>M_1M_2 \ldots M_k</m> contains the L.C.M. <m>[M_1, M_2, \ldots, M_k]</m>.
+                </p>
+
+                <p>
+                    The product of <m>\gamma</m> modules each of which is the same module <m>M</m> is denoted by <m>M^{\gamma}</m> and is called a power of <m>M</m>. If <m>P</m> is the point <m>(a_1, a_2, \ldots, a_n)</m> the module <m>(x_1 - a_1, x_2 - a_2, \ldots, x_n - a_n)</m> is denoted by <m>P</m>. If <m>O</m> is the origin the module <m>O</m> is <m>(x_1, x_2, \ldots, x_n)</m>, and <m>O^{\gamma}</m> is a module having for basis all power products of <m>x_1, x_2, \ldots, x_n</m> of degree <m>\gamma</m>. A polynomial <m>F</m>, or module <m>M</m>, which contains <m>P^{\gamma}</m> is said to have a <m>\gamma</m>-point at <m>P</m>.
+                </p>
+
+                <p>
+                    The <em>residual</em> (L<!-- XREF: references, (L) -->, p. 49) of a given module <m>M'</m> with respect to another <m>M</m> is the least module whose product with <m>M'</m> contains <m>M</m> and is denoted by <m>M/M'</m>. Its members consist of every polynomial whose product with each member separately of the basis of <m>M'</m> is a member of <m>M</m>; for the basis of any module whose product with <m>M'</m> contains <m>M</m> must consist of a certain number of such polynomials, and the whole aggregate of such polynomials constitutes the least such module.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            In the case of the natural numbers the residual of <m>m'</m> with respect to <m>m</m> is the least number whose product with <m>m'</m> contains <m>m</m>, and is the quotient of <m>m</m> by the G.C.M. of <m>m</m> and <m>m'</m>. It is the same to some extent with modules, viz. <m>M/M' = M/(M, M')</m>; for if <m>M/M' = M''</m> then <m>M''</m> is the least module such that <m>M'M''</m> contains <m>M</m>, and is therefore the least module such that <m>(M, M')M''</m> contains <m>M</m>, i.e. <m>M'' = M/(M, M')</m>.
+            <!-- page 31 (PDF 51) -->
+            Nevertheless <m>M/(M, M')</m> is not called the quotient of <m>M</m> by <m>(M, M')</m> because it is not true in general that the product of <m>(M, M')</m> and <m>M/(M, M')</m> is <m>M</m>.
+        </p>
+
+        <!-- Original: unnumbered statement in italic, without a heading, page 31 -->
+        <theorem xml:id="ch3-theorem-product-contains">
+            <statement>
+                <p>
+                    If <m>M</m>, <m>M'</m>, <m>M''</m> are three modules such that <m>M'M''</m> contains <m>M</m> it is clear that <m>M'</m> contains <m>M/M''</m> and <m>M''</m> contains <m>M/M'</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Since <m>MM'</m> contains <m>M</m>, <m>M</m> contains <m>M/M'</m>. The module <m>M/M'</m> is a module contained in <m>M</m> having a special relation to <m>M</m> independently of what <m>M'</m> may be (<xref ref="ch3-item-26-i" text="custom">§ 26 (i)</xref>).
+        </p>
+
+        <p>
+            There is a least module which can be substituted for <m>M'</m> without changing <m>M/M'</m>, viz. <m>M/(M/M')</m>, <xref ref="ch3-item-26-ii" text="custom">§ 26 (ii)</xref>. This module is contained in <m>(M, M')</m>, for <m>(M, M')</m> can be substituted for <m>M'</m> without changing <m>M/M'</m>, but is in general different from <m>(M, M')</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 24 -->
+    <section xml:id="ch3-art-24">
+        <title>Comment on the definitions</title>
+
+        <p>
+            The non-proper unit module <m>(1)</m> has no spread. Conversely a module which has no spread is the module <m>(1)</m>, since the complete resolvent is <m>1</m> and is a member of the module. The unit module is of importance from the fact that it often comes at the end of a series of modules derived by some process from a given module.
+        </p>
+
+        <p>
+            <m>(M_1, M_2, \ldots, M_k)</m> and <m>[M_1, M_2, \ldots, M_k]</m> obey the associative law <m>[M_1, M_2, M_3] = [[M_1, M_2], M_3] = [M_1, [M_2, M_3]]</m>, and the commutative law <m>(M_1, M_2) = (M_2, M_1)</m>. Also <m>(M_1, M_2, \ldots, M_k)</m> obeys the distributive law <m>M(M_1, M_2) = (MM_1, MM_2)</m>; but <m>[M_1, M_2, \ldots, M_k]</m> does not.
+        </p>
+
+        <!-- Original: unnumbered Example, page 31 -->
+        <example xml:id="ch3-example-distributive-law">
+            <p>
+                As an example of the last statement we have
+                <md>(x_1, x_2)\,[(x_1^2, x_2^2), (x_1x_2)] = (x_1, x_2)(x_1^2x_2, x_1x_2^2) = (x_1x_2)(x_1, x_2)^2,</md>
+                while
+                <md>[(x_1, x_2)(x_1^2, x_2^2), (x_1, x_2)(x_1x_2)] = (x_1x_2)(x_1, x_2).</md>
+            </p>
+        </example>
+
+        <p>
+            Given the bases of <m>M_1, M_2, \ldots, M_k, M, M'</m> we know at once a basis for <m>(M_1, M_2, \ldots, M_k)</m> and for <m>M_1M_2 \ldots M_k</m>; but it may be extremely difficult to find a basis for <m>[M_1, M_2, \ldots, M_k]</m> or for <m>M/M'</m>. Hilbert (H<!-- XREF: references, (H) -->, pp. 492<ndash/>4, 517) has given a process for finding a basis of <m>[M_1, M_2, \ldots, M_k]</m>; and the same process can be applied for finding a basis for <m>M/M'</m>. This process is chiefly of theoretical value in so far as it has any value.
+        </p>
+
+        <p xml:id="ch3-p-statements-24">
+            We can have (i) <m>MM' = MM''</m>, or <m>M/M' = M/M''</m>, without <m>M' = M''</m>; (ii) <m>M/M' = M''</m> without <m>M/M'' = M'</m>; (iii) <m>M/M' = M''</m> and <m>M/M'' = M'</m> without <m>M = M'M''</m>; and (iv) <m>M = M'M''</m> without <m>M/M' = M''</m> or <m>M/M'' = M'</m>.
+        </p>
+
+        <!-- Original: unnumbered "Examples." (i)-(iv), pages 31-32 -->
+        <example xml:id="ch3-example-24">
+            <p>
+                <ol marker="(i)">
+                    <li xml:id="ch3-example-24-i">
+                        <p>
+                            <md>
+                                <mrow>(x_1, x_2)(x_1, x_2)^2 \amp= (x_1, x_2)(x_1^2, x_2^2),</mrow>
+                                <mrow>(x_1, x_2)^3/(x_1, x_2)^2 \amp= (x_1, x_2)^3/(x_1^2, x_2^2);</mrow>
+                            </md>
+                        </p>
+                    </li>
+                    <!-- page 32 (PDF 52) -->
+                    <li xml:id="ch3-example-24-ii">
+                        <p>
+                            <md>(x_1, x_2)^3/(x_1^2, x_2^2) = (x_1, x_2), \quad\text{while } (x_1, x_2)^3/(x_1, x_2) = (x_1, x_2)^2;</md>
+                        </p>
+                    </li>
+                    <li xml:id="ch3-example-24-iii">
+                        <p>
+                            <md>(x_1^2, x_2^2)/(x_1, x_2) = (x_1, x_2)^2 \quad\text{and}\quad (x_1^2, x_2^2)/(x_1, x_2)^2 = (x_1, x_2),</md>
+                            while
+                            <md>(x_1^2, x_2^2) \neq (x_1, x_2)(x_1, x_2)^2;</md>
+                        </p>
+                    </li>
+                    <li xml:id="ch3-example-24-iv">
+                        <p>
+                            <md>(x_1, x_2)^6 = (x_1^3, x_1^2x_2, x_2^3)(x_1^3, x_1x_2^2, x_2^3),</md>
+                            while <m>(x_1, x_2)^6/(x_1^3, x_1^2x_2, x_2^3)</m> and <m>(x_1, x_2)^6/(x_1^3, x_1x_2^2, x_2^3)</m> are both equal to <m>(x_1, x_2)^3</m>.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 25 -->
+    <section xml:id="ch3-art-25">
+        <title/>
+
+        <!-- Original: § 25, statement in italic -->
+        <theorem xml:id="ch3-theorem-gcm-lcm-product">
+            <statement>
+                <p>
+                    The product of the G.C.M. and L.C.M. of two modules contains the product of the modules.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Let <m>M = (F_1, F_2, \ldots, F_k)</m> and <m>M' = (F_1', F_2', \ldots, F'_{k'})</m> be the two modules and let <m>F_L</m> be any member of the basis of their L.C.M. Then, since <m>F_L = 0 \bmod M</m>, <m>F_i'F_L = 0 \bmod MM'</m>; and since <m>F_L = 0 \bmod M'</m>, <m>F_iF_L = 0 \bmod MM'</m>; i.e. the product of any member of the basis of <m>(M, M')</m> with any member of the basis of <m>[M, M']</m> contains <m>MM'</m>, or <m>(M, M')[M, M']</m> contains <m>MM'</m>.
+        </p>
+
+        <p>
+            When <m>M</m>, <m>M'</m> have no point in common <m>(M, M') = (1)</m> and consequently <m>[M, M']</m> contains <m>MM'</m>, i.e. <m>[M, M'] = MM'</m>. This case is proved by König (K<!-- XREF: references, (K) -->, p. 356); although it is to be noticed that <m>(M, M')</m> cannot be <m>(1)</m> in the case of modules of homogeneous polynomials. Thus the L.C.M. of any finite number of simple modules (<xref ref="ch3-art-33" text="custom">§ 33</xref>) is the same as their product (Mo<!-- XREF: references, (Mo) -->).
+        </p>
+    </section>
+
+    <!-- Original: § 26 -->
+    <section xml:id="ch3-art-26">
+        <title/>
+
+        <!-- Original: § 26, statement in italic -->
+        <theorem xml:id="ch3-theorem-mutually-residual">
+            <statement>
+                <p>
+                    The modules <m>M/M'</m> and <m>M/(M/M')</m> are mutually residual with respect to <m>M</m>, i.e. each is the residual of the other with respect to <m>M</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Let <m>M/M' = M''</m> and <m>M/(M/M') = M'''</m>; then we have <m>M''' = M/M''</m>, and we have to prove that <m>M'' = M/M'''</m>. Let <m>M/M''' = M^{\mathrm{iv}}</m>. Now <m>M'M''</m> contains <m>M</m>; therefore <m>M'</m> contains <m>M/M''</m> or <m>M'''</m>. Also <m>M''M'''</m> contains <m>M</m>; therefore <m>M''</m> contains <m>M/M'''</m> or <m>M^{\mathrm{iv}}</m>. Again,<!-- The comma after "Again" has a speck above it (PDF 52), so that it resembles a semicolon. --> since <m>M'</m> contains <m>M'''</m> (proved) and <m>M'''M^{\mathrm{iv}}</m> contains <m>M</m>, <m>M'M^{\mathrm{iv}}</m> contains <m>M</m>, i.e. <m>M^{\mathrm{iv}}</m> contains <m>M/M'</m> or <m>M''</m>. But <m>M''</m> contains <m>M^{\mathrm{iv}}</m> (proved). Hence <m>M'' = M^{\mathrm{iv}} = M/M'''</m>.
+        </p>
+
+        <p>
+            Two results follow from this:
+            <ol marker="(i)">
+                <li xml:id="ch3-item-26-i">
+                    <p>
+                        <em><m>M/M'</m> is a module contained in <m>M</m> of a particular type</em>; for <m>M/M'</m> and its residual with respect to <m>M</m> are mutually residual with respect to <m>M</m>, and this is not true in general of any module contained in <m>M</m> and the residual module (<xref ref="ch3-example-24-ii" text="custom">Ex. ii, § 24</xref>).
+                    </p>
+                </li>
+                <li xml:id="ch3-item-26-ii">
+                    <p>
+                        <em>The least module which can be substituted for <m>M'</m> without changing <m>M/M'</m> is <m>M/(M/M')</m>.</em> Let <m>M^{\mathrm{iv}}</m> be any module such that <m>M/M^{\mathrm{iv}} = M/M'</m>; then the product of <m>M^{\mathrm{iv}}</m> and <m>M/M'</m> contains <m>M</m>, and <m>M^{\mathrm{iv}}</m> contains <m>M/(M/M')</m>. Also <m>M/(M/M')</m> is one of the modules <m>M^{\mathrm{iv}}</m>;
+                        <!-- page 33 (PDF 53) -->
+                        for if <m>M/(M/M') = M'''</m> then <m>M/M''' = M/M'</m>, by the theorem. Hence <m>M/(M/M')</m> is the least of the modules <m>M^{\mathrm{iv}}</m> which can be substituted for <m>M'</m> without changing <m>M/M'</m>.
+                    </p>
+                </li>
+            </ol>
+        </p>
+    </section>
+
+    <!-- Original: § 27 -->
+    <section xml:id="ch3-art-27">
+        <title/>
+
+        <!-- Original: § 27, statement in italic -->
+        <theorem xml:id="ch3-theorem-residual-product">
+            <statement>
+                <p>
+                    If <m>M'</m>, <m>M''</m> are mutually residual with respect to any module they are mutually residual with respect to <m>M'M''</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Suppose <m>M'</m>, <m>M''</m> are mutually residual with respect to <m>M</m>. Then <m>M'M''</m> contains <m>M</m>; and if <m>M'M''/M' = M'''</m>, <m>M'M'''</m> contains <m>M'M''</m> which contains <m>M</m>; hence <m>M'''</m> contains <m>M/M'</m> or <m>M''</m>. Also <m>M''</m> contains <m>M'M''/M'</m> or <m>M'''</m>. Hence <m>M'' = M''' = M'M''/M'</m>. Similarly <m>M' = M'M''/M''</m> (cf. <xref ref="ch3-p-statements-24" text="custom">statement iv, § 24</xref>).
+        </p>
+
+        <p>
+            Any module <m>M</m> with respect to which <m>M'</m>, <m>M''</m> are mutually residual contains <m>[M', M'']</m> and is contained in <m>M'M''</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 28 -->
+    <section xml:id="ch3-art-28">
+        <title/>
+
+        <!-- Original: § 28, statement in italic -->
+        <theorem xml:id="ch3-theorem-residual-gcm-lcm">
+            <statement>
+                <p>
+                    If <m>M, M_1, M_2, \ldots, M_k</m> are any modules, then
+                    <md>M/(M_1, M_2, \ldots, M_k) = [M/M_1, M/M_2, \ldots, M/M_k],</md>
+                    and
+                    <md>[M_1, M_2, \ldots, M_k]/M = [M_1/M, M_2/M, \ldots, M_k/M].</md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For <m>M/(M_1, M_2, \ldots, M_k)</m> contains <m>M/M_i</m> and therefore contains <m>[M/M_1, M/M_2, \ldots, M/M_k]</m>. Also <m>M_i[M/M_1, \ldots, M/M_k]</m> contains <m>M_i \times M/M_i</m> which contains <m>M</m>; hence <m>(M_1, \ldots, M_k)[M/M_1, \ldots, M/M_k]</m> contains <m>M</m>, and <m>[M/M_1, \ldots, M/M_k]</m> contains <m>M/(M_1, \ldots, M_k)</m>. This proves the first part.
+        </p>
+
+        <p>
+            Again <m>[M_1, \ldots, M_k]/M</m> contains <m>M_i/M</m> and therefore contains <m>[M_1/M, \ldots, M_k/M]</m>. Also <m>M[M_1/M, \ldots, M_k/M]</m> contains <m>M_i</m> and therefore contains <m>[M_1, \ldots, M_k]</m>; hence <m>[M_1/M, \ldots, M_k/M]</m> contains <m>[M_1, \ldots, M_k]/M</m>. This proves the second part.
+        </p>
+    </section>
+
+    <!-- Original: § 29 -->
+    <section xml:id="ch3-art-29">
+        <title>Prime and Primary Modules</title>
+
+        <!-- Original: unnumbered "Definitions." (plural run-in head over several paragraphs), page 33 -->
+        <definition xml:id="ch3-definition-prime-primary">
+            <statement>
+                <p>
+                    A <em>prime module</em> is defined by the property that no product of two modules contains it without one of them containing it.
+                </p>
+
+                <p>
+                    A <em>primary module</em> is defined by the property that no product of two modules contains it without one of them containing it or both containing its spread. Hence if one does not contain the spread the other contains the module.
+                </p>
+
+                <p>
+                    Primary modules will be understood to include prime modules.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Lasker introduced and defined the term primary (L<!-- XREF: references, (L) -->, p. 51), though not in the same words as given here. The conception of a primary module is a fundamental one in the theory of modular systems.
+        </p>
+
+        <!-- Original: unnumbered statement in italic, without a heading, page 33 -->
+        <theorem xml:id="ch3-theorem-irreducible-spread-prime">
+            <statement>
+                <p>
+                    Any irreducible spread determines a prime module, viz. the module whose members consist of all polynomials containing the spread.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            That this module is prime follows from the fact that no product of two
+            <!-- page 34 (PDF 54) -->
+            polynomials can contain the spread without one of them containing it (§ 22<!-- XREF: ch2, § 22 -->) and the module; and the same is true if for polynomials we write modules.
+        </p>
+
+        <p>
+            If <m>M = (F_1, F_2, \ldots, F_k)</m> is the prime module of rank <m>r</m> determined by an irreducible spread of dimensions <m>n - r</m>, and if the origin be moved to a general point of the spread, the constant terms of <m>F_1, F_2, \ldots, F_k</m> will vanish, and the linear terms will be equivalent to <m>r</m> independent linear polynomials, i.e. the sub-determinants of order <m>\gt r</m> of the matrix
+            <!-- The row of dots across the matrix is set as dots in each column, here and in the arrays below. -->
+            <md>
+                \begin{vmatrix}
+                \dfrac{\partial F_1}{\partial x_1}, \amp \dfrac{\partial F_1}{\partial x_2}, \amp \ldots \amp \dfrac{\partial F_1}{\partial x_n} \\[2ex]
+                \ldots \amp \ldots \amp \ldots \amp \ldots \\[1ex]
+                \dfrac{\partial F_k}{\partial x_1}, \amp \dfrac{\partial F_k}{\partial x_2}, \amp \ldots \amp \dfrac{\partial F_k}{\partial x_n}
+                \end{vmatrix}
+            </md>
+            will vanish, while those of order <m>r</m> will not vanish, at the origin. This will be equally true for any general point of the spread without moving the origin to it. Any point of the spread for which the sub-determinants of order <m>r</m> of this matrix vanish is called a <em>singular point</em> of the spread, and the aggregate of such points the <em>singular spread</em> contained in the given spread. The singular spread (if any exists) is therefore the spread determined by <m>F_1, F_2, \ldots, F_k</m> and the sub-determinants of order <m>r</m> of the above matrix.
+        </p>
+
+        <p>
+            If <m>M = (F_1, F_2, \ldots, F_k)</m> is the L.C.M. of the prime modules determined by any finite number of irreducible spreads of the same dimensions <m>n - r</m>, the same definition holds concerning singularities of the whole spread. In this case the singular spread consists of the intersections of all pairs of the irreducible spreads, together with all the singular spreads contained in the irreducible spreads considered individually.
+        </p>
+    </section>
+
+    <!-- Original: § 30 -->
+    <section xml:id="ch3-art-30">
+        <title/>
+
+        <!-- Original: § 30, statement in italic -->
+        <theorem xml:id="ch3-theorem-spread-irreducible">
+            <statement>
+                <p>
+                    The spread of any prime or primary module is irreducible.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For if not the complete <m>u</m>-resolvent has at least two factors corresponding to two different irreducible spreads of the module neither of which contains the other, and is the product of two polynomials neither of which contains the whole spread of the module, i.e. the module is neither prime nor primary.
+        </p>
+    </section>
+
+    <!-- Original: § 31 -->
+    <section xml:id="ch3-art-31">
+        <title/>
+
+        <!-- Original: § 31, statement in italic -->
+        <theorem xml:id="ch3-theorem-one-prime-module">
+            <statement>
+                <p>
+                    There is only one prime module with a given (irreducible) spread, viz. the module whose members consist of all polynomials containing the spread.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 35 (PDF 55) -->
+        <p>
+            Let <m>M = (F_1, F_2, \ldots, F_k)</m> be any prime module of rank <m>r</m>. It will be sufficient to prove that every polynomial which contains the spread of <m>M</m> contains the module <m>M</m>. The first complete partial <m>u</m>-resolvent of <m>M</m> other than <m>1</m> will be a power <m>R_u^m</m> of an irreducible polynomial <m>R_u</m> in <m>x, x_{r+1}, \ldots, x_n</m>. Also the complete <m>u</m>-resolvent is a member of <m>(f_1, f_2, \ldots, f_k)</m>, § 18<!-- XREF: ch2, § 18 -->, which is prime; and every factor except <m>R_u^m</m> is of too high rank to contain the spread of <m>(f_1, f_2, \ldots, f_k)</m>. Hence <m>R_u^m</m>, and therefore <m>R_u</m> itself, is a member of <m>(f_1, f_2, \ldots, f_k)</m>. Hence <m>(R_u)_{x = u_1x_1 + \ldots + u_nx_n}</m> is a member of <m>M</m>, and also the whole coefficient of any power product of <m>u_1, u_2, \ldots, u_n</m> in <m>(R_u)_{x = u_1x_1 + \ldots + u_nx_n}</m>. We have proved (§ 21<!-- XREF: ch2, § 21 -->) that
+            <md>(R_u)_{x = u_1x_1 + \ldots + u_nx_n} = \ldots + u_r^{d-1}(u_1\psi_1 + \ldots + u_{r-1}\psi_{r-1}) + u_r^d\phi,</md>
+            where <m>\psi_1 = x_1\phi' - \phi_1, \ldots, \psi_{r-1} = x_{r-1}\phi' - \phi_{r-1}</m>. Hence <m>\psi_1, \ldots, \psi_{r-1}, \phi</m> are all members of <m>M</m>.
+        </p>
+
+        <p>
+            Let <m>F</m> be any polynomial which contains the spread of <m>M</m>. In <m>F</m> put <m>x_1 = \phi_1/\phi'</m>, <m>x_2 = \phi_2/\phi', \ldots, x_{r-1} = \phi_{r-1}/\phi'</m>; then <m>F</m> becomes a rational function of <m>x_r, x_{r+1}, \ldots, x_n</m> of which the denominator is <m>\phi'^l</m>, where <m>l</m> is the degree of <m>F</m>. This rational function vanishes for all points of the spread at which <m>\phi'</m> does not vanish, and its numerator is therefore divisible by <m>\phi</m>. We have then
+            <!-- As printed: x_{r+1} follows \phi_{r-1}/\phi' directly, in this display and the next; x_r looks omitted (F has n arguments, and X is a function of x_r, x_{r+1}, ..., x_n). It should be ", x_r, x_{r+1}, ...". -->
+            <md>F\left(\frac{\phi_1}{\phi'}, \frac{\phi_2}{\phi'}, \ldots, \frac{\phi_{r-1}}{\phi'}, x_{r+1}, \ldots, x_n\right) = \frac{X\phi}{\phi'^l},</md>
+            where <m>X</m> is a whole function of <m>x_r, x_{r+1}, \ldots, x_n</m>; i.e.
+            <md>F\left(x_1 - \frac{\psi_1}{\phi'}, x_2 - \frac{\psi_2}{\phi'}, \ldots, x_{r-1} - \frac{\psi_{r-1}}{\phi'}, x_{r+1}, \ldots, x_n\right) = \frac{X\phi}{\phi'^l},</md>
+            or
+            <md>\phi'^lF(x_1, x_2, \ldots, x_n) = 0 \bmod (\psi_1, \ldots, \psi_{r-1}, \phi) = 0 \bmod M.</md>
+            Hence <m>F = 0 \bmod M</m>, which proves the theorem.
+        </p>
+
+        <p>
+            It follows that a module which is the L.C.M. of a finite number of prime modules, whether of the same rank or not, is uniquely determined by its spread, and any polynomial containing the spread contains the module.
+        </p>
+    </section>
+
+    <!-- Original: § 32 -->
+    <section xml:id="ch3-art-32">
+        <title/>
+
+        <!-- Original: § 32, statement in italic -->
+        <theorem xml:id="ch3-theorem-power-of-prime">
+            <statement>
+                <p>
+                    If <m>M</m> is a primary module and <m>M_1</m> the prime module determined by its spread some finite power of <m>M_1</m> contains <m>M</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This theorem, in conjunction with Lasker's theorem (<xref ref="ch3-art-39" text="custom">§ 39</xref>), is equivalent to the Hilbert-Netto theorem (<xref ref="ch3-art-46" text="custom">§ 46</xref>). The proofs of the theorem by Lasker and König are both wrong. Lasker first assumes the theorem (L<!-- XREF: references, (L) -->, p. 51) and then proves it (L<!-- XREF: references, (L) -->, p. 56); and König makes an absurdly false assumption concerning divisibility (K<!-- XREF: references, (K) -->, p. 399).
+        </p>
+
+        <!-- page 36 (PDF 56) -->
+        <p>
+            By the same reasoning as in the last theorem it follows that <m>R_u^m</m> (but not <m>R_u</m>) is a member of <m>(f_1, f_2, \ldots, f_k)</m>, and
+            <md>(R_u^m)_{x = u_1x_1 + \ldots + u_nx_n} = \{\ldots + u_r^{d-1}(u_1\psi_1 + \ldots + u_{r-1}\psi_{r-1}) + u_r^d\phi\}^m = 0 \bmod M.</md>
+            Picking out the coefficients of <m>u_r^{dm}</m> and <m>u_r^{dm-m}u_1^m</m>, we have
+            <md>\phi^m = 0 \bmod M, \quad\text{and}\quad \psi_1^m = X\phi \bmod M; \quad \therefore\ \psi_1^{m^2} = 0 \bmod M;</md>
+            and similarly <m>\psi_2^{m^2} = \ldots = \psi_{r-1}^{m^2} = 0 \bmod M</m>. Also if <m>F</m> is any member of <m>M_1</m>, then, by the last theorem,
+            <md>\phi'^lF = 0 \bmod (\psi_1, \ldots, \psi_{r-1}, \phi).</md>
+            Hence the product of any <m>rm^2</m> polynomials <m>F</m> and <m>\phi'^{lrm^2}</m> is a member of
+            <!-- As printed: \psi_2 has no exponent, only a blank space where one belongs; it should be \psi_2^{m^2}. The page also has no comma after the dots. -->
+            <m>(\psi_1^{m^2}, \psi_2, \ldots \psi_{r-1}^{m^2}, \phi^{m^2})</m> and of <m>M</m>, i.e. <m>M_1^{rm^2}</m> contains <m>M</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 33 -->
+    <section xml:id="ch3-art-33">
+        <title/>
+
+        <!-- Original: unnumbered "Definitions." (plural run-in head over several paragraphs), page 36 -->
+        <definition xml:id="ch3-definition-simple-module">
+            <statement>
+                <p>
+                    If <m>M</m> is a primary module and <m>M_1</m> the corresponding prime module the least number <m>\gamma</m> such that <m>M_1^{\gamma}</m> contains <m>M</m> is called the <em>characteristic number</em> of <m>M</m>.
+                </p>
+
+                <p>
+                    A <em>simple</em> module is a module containing one point only (Mo<!-- XREF: references, (Mo) -->). For example, <m>O^{\gamma} = (x_1, x_2, \ldots, x_n)^{\gamma}</m> is a simple module with characteristic number <m>\gamma</m>.
+                </p>
+
+                <p>
+                    A module of homogeneous polynomials will be called an <em><m>H</m>-module</em>. A simple <m>H</m>-module has the origin for its spread; but a simple module having the origin for spread is not in general an <m>H</m>-module.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered statement in italic, without a heading, page 36 -->
+        <theorem xml:id="ch3-theorem-simple-primary">
+            <statement>
+                <p>
+                    A simple module is primary.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For if <m>M</m> is a simple module, and <m>M'</m>, <m>M''</m> any two modules whose product contains <m>M</m>, of which <m>M'</m> does not contain the spread of <m>M</m>, then <m>(M, M')</m> contains no point and is the module <m>(1)</m>; but <m>(M, M')M''</m> contains <m>M</m>, i.e. <m>M''</m> contains <m>M</m>; hence <m>M</m> is primary.
+        </p>
+    </section>
+
+    <!-- Original: § 34 -->
+    <section xml:id="ch3-art-34">
+        <title/>
+
+        <!-- Original: § 34, statement in italic -->
+        <theorem xml:id="ch3-theorem-no-limit-basis">
+            <statement>
+                <p>
+                    There is no higher limit to the number of members that may be required to constitute a basis of a prime module.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This is not in conflict with Kronecker's statement, proved by König (K<!-- XREF: references, (K) -->, p. 234), that there always exist <m>n + 1</m> polynomials containing a given algebraic spread which have no point in common outside the spread.
+        </p>
+
+        <!-- Original: unnumbered Example, pages 36-37 -->
+        <example xml:id="ch3-example-prime-basis-size">
+            <p>
+                Consider <m>\frac{1}{2}l(l - 1)</m> straight lines through the origin <m>O</m> in 3-dimensional space, not lying on any cone of order <m>l - 2</m>. Draw a cone of order <m>l</m> and a surface (not a cone) of order <m>l</m> through the <m>\frac{1}{2}l(l - 1)</m> lines so as to intersect again in an irreducible curve of order <m>\frac{1}{2}l(l + 1)</m> with <m>\frac{1}{2}l(l - 1)</m> tangents at <m>O</m>. Then no basis of the prime module determined by this curve can have less than <m>l</m> members, where <m>l</m> is a number which can be chosen as high as we please.
+            </p>
+
+            <!-- page 37 (PDF 57) -->
+            <p>
+                This can be proved by considering residuation on the cone. The original <m>\frac{1}{2}l(l - 1)</m> generators have a residual on the cone of <m>\frac{1}{2}l(l - 1)</m> generators, which again have a residual of <m>\frac{1}{2}l(l - 1)</m> generators, of which <m>l - 1</m> can be chosen at will. This last set of generators is residual to the irreducible curve and together they make the whole intersection of the cone with a surface of order <m>l</m> having an <m>(l - 1)</m>-point at <m>O</m>. Hence there are <m>l</m> surfaces of order <m>l</m> containing the irreducible curve which have an <m>(l - 1)</m>-point at <m>O</m> and in which the terms of degree <m>l - 1</m> are linearly independent, while there is no surface containing the curve with less than an <m>(l - 1)</m>-point at <m>O</m>. The prime module determined by the curve must therefore have at least <m>l</m> members in its basis. The module has in fact a basis of <m>l + 1</m> members, the <m>l + 1</m> linearly independent surfaces of order <m>l</m> containing it (including the cone); and these can be reduced to <m>l</m> members.
+            </p>
+
+            <p>
+                <!-- As printed: "n = 2"; the sense asks for "l = 2" (the curve of order l(l+1)/2 is a cubic when l = 2, and its basis of l + 1 = 3 members is reduced to l = 2). -->
+                In the case <m>n = 2</m> the curve is an ordinary space cubic determining a prime module
+                <md>(f_1, f_2, f_3) = (vw' - v'w, wu' - w'u, uv' - u'v),</md>
+                where <m>u, v, w, u', v', w'</m> are linear. The basis of three members can be reduced to two <m>f_1 - af_2</m>, <m>f_1 - bf_3</m> provided constants <m>a, b, \lambda, \lambda'</m> and linear functions <m>\alpha, \beta</m> can be chosen so that
+                <md>f_1 = \alpha(f_1 - af_2) + \beta(f_1 - bf_3),</md>
+                or
+                <md>(1 - \alpha - \beta)f_1 + a\alpha f_2 + b\beta f_3 = 0,</md>
+                or
+                <md>1 - \alpha - \beta = \lambda u + \lambda'u', \quad a\alpha = \lambda v + \lambda'v', \quad b\beta = \lambda w + \lambda'w';</md>
+                and this can be done.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 35 -->
+    <section xml:id="ch3-art-35">
+        <title/>
+
+        <!-- Original: § 35, statement in italic -->
+        <theorem xml:id="ch3-theorem-lcm-primary">
+            <statement>
+                <p>
+                    The L.C.M. of any number of primary modules with the same spread is a primary module with the same spread.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Let <m>M_1, M_2, \ldots, M_k</m> be primary modules with the same spread, and let <m>M</m> be their L.C.M. Then <m>M</m> has the same irreducible spread, since the product, which contains the L.C.M., has the same spread. Also if the product <m>M'M''</m> contains <m>M</m>, and <m>M'</m> does not contain the spread, then <m>M''</m> contains <m>M_1</m> and <m>M_2 \ldots</m> and <m>M_k</m>, i.e. <m>M''</m> contains <m>M</m>. Hence <m>M</m> is primary. The G.C.M. is not primary in general.
+        </p>
+    </section>
+
+    <!-- Original: § 36 -->
+    <section xml:id="ch3-art-36">
+        <title/>
+
+        <!-- Original: § 36, statement in italic -->
+        <theorem xml:id="ch3-theorem-residual-primary">
+            <statement>
+                <p>
+                    If <m>M</m> is primary and <m>M'</m> is any module not containing <m>M</m> then <m>M/M'</m> is primary and has the same spread as <m>M</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Let <m>M/M' = M''</m>. Then since <m>M'M''</m> contains <m>M</m>, and <m>M'</m> does not contain <m>M</m>, <m>M''</m> contains the spread of <m>M</m>. Also <m>M</m> contains <m>M''</m>; hence <m>M''</m> has the same spread as <m>M</m>. Also if <m>M_1M_2</m> contains <m>M''</m> then
+            <!-- page 38 (PDF 58) -->
+            <m>M'M_1M_2</m> contains <m>M'M''</m> which contains <m>M</m>; and if <m>M_1</m> does not contain the spread of <m>M</m> (that is of <m>M''</m>) <m>M'M_2</m> contains <m>M</m>, and <m>M_2</m> contains <m>M/M'</m> or <m>M''</m>; i.e. <m>M''</m> is primary.
+        </p>
+    </section>
+
+    <!-- Original: § 37 -->
+    <section xml:id="ch3-art-37">
+        <title>Hilbert's Theorem</title>
+
+        <!-- Original: § 37, statement in italic; "(H, p. 474)" is printed after the article's title -->
+        <theorem xml:id="ch3-theorem-hilbert">
+            <origins><xref ref="references" text="custom">H, p. 474</xref></origins>
+            <statement>
+                <p>
+                    If <m>F_1, F_2, F_3, \ldots</m> is an infinite series of homogeneous polynomials there exists a finite number <m>k</m> such that <m>F_h = 0 \bmod (F_1, F_2, \ldots, F_k)</m> when <m>h \gt k</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The following proof is substantially König's (K<!-- XREF: references, (K) -->, p. 362). It must be clearly understood that <m>F_1, F_2, F_3, \ldots</m> <em>are given in a definite order.</em> In the case of a single variable the series <m>F_1, F_2, F_3, \ldots</m> consists of powers of the variable, and if <m>F_k</m> is the least power then <m>F_h = 0 \bmod F_k</m> when <m>h \gt k</m>. Hence the theorem is true in this case. We shall assume it for <m>n - 1</m> variables and prove it for <m>n</m> variables.
+        </p>
+
+        <p>
+            The series <m>F_1', F_2', F_3', \ldots</m> is called a modified form of the series <m>F_1, F_2, F_3, \ldots</m> if <m>F_1' = F_1</m> and <m>F_i' = F_i \bmod (F_1, F_2, \ldots, F_{i-1})</m> for <m>i \gt 1</m>. Thus the modules <m>(F_1, F_2, \ldots, F_i)</m> and <m>(F_1', F_2', \ldots, F_i')</m> are the same. The theorem will be proved if we show that the series <m>F_1', F_2', \ldots</m> can be so chosen that all its terms after a certain finite number become zero. We assume that <m>F_1</m> is regular in <m>x_n</m>, and we choose the modified series so that each of its terms <m>F_i'</m> after the first is of as low degree as possible in <m>x_n</m>, and therefore of lower degree in <m>x_n</m> than <m>F_1'</m>. The terms of the series <m>F_1', F_2', \ldots</m> of degree zero in <m>x_n</m> will be polynomials in <m>x_1, x_2, \ldots, x_{n-1}</m> and these can be modified so that all after a certain finite number become zero, since the theorem is assumed true for <m>n - 1</m> variables. Let <m>F'_{l_1}, F'_{l_2}, F'_{l_3}, \ldots</m> be all the terms of <m>F_1', F_2', F_3', \ldots</m>, taken in order, which are of one and the same degree <m>l \gt 0</m> in <m>x_n</m>; and let <m>f'_{l_1}, f'_{l_2}, \ldots</m> be the whole coefficients of <m>x_n^l</m> in them. Then <m>f'_{l_1}, f'_{l_2}, f'_{l_3}, \ldots</m> are polynomials in <m>n - 1</m> variables; and we cannot have <m>f'_{l_i} = 0 \bmod (f'_{l_1}, f'_{l_2}, \ldots, f'_{l_{i-1}})</m> for any value of <m>i</m>; for if <m>f'_{l_i} = A_1f'_{l_1} + A_2f'_{l_2} + \ldots + A_{i-1}f'_{l_{i-1}}</m>, then <m>F'_{l_i} - A_1F'_{l_1} - \ldots - A_{i-1}F'_{l_{i-1}}</m> is of less degree than <m>l</m> in <m>x_n</m>, which cannot be. Hence the number of the polynomials <m>f'_{l_1}, f'_{l_2}, \ldots</m>, or the number of terms <m>F'_{l_1}, F'_{l_2}, \ldots</m> in the series <m>F_1', F_2', \ldots</m>, is finite. And the number of values of <m>l</m> is also finite, the greatest value of <m>l</m> being the value it has in <m>F_1'</m>. Hence the theorem is proved.
+        </p>
+
+        <p>
+            The theorem can be extended at once to an infinite series <m>F_1, F_2, \ldots</m> of non-homogeneous polynomials since they can all be made homogeneous by introducing a variable <m>x_0</m> of homogeneity.
+        </p>
+
+        <p>
+            The following is an immediate consequence of the theorem:
+        </p>
+
+        <!-- page 39 (PDF 59) -->
+        <!-- Original: unnumbered statement in italic, without a heading, page 39 -->
+        <theorem xml:id="ch3-theorem-finite-basis">
+            <statement>
+                <p>
+                    Any module of polynomials has a basis consisting of a finite number of members.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            To prove this it is only necessary to show that a complete linearly independent set of members of any module can be arranged in a definite order in an infinite series. If <m>l</m> is the lowest degree of any member we can first take any complete linearly independent set of members of degree <m>l</m>, then any complete set of members of degree <m>l + 1</m> whose terms of degree <m>l + 1</m> are linearly independent, then a similar set of members of degree <m>l + 2</m>, and so on. In this way a complete linearly independent set of members is obtained in a definite order. It does not matter in what order the members of a set are taken, nor is it necessary to know how to find the members of a set. It is sufficient to know that there is a definite finite number of members belonging to each set.
+        </p>
+    </section>
+
+    <!-- Original: § 38 -->
+    <section xml:id="ch3-art-38">
+        <title>The <m>H</m>-module equivalent to a given module</title>
+
+        <p>
+            Consider a complete linearly independent set of members of a given module <m>M</m>, not an <m>H</m>-module, arranged in a series in the order described above; and make all the members homogeneous by introducing a new variable <m>x_0</m>. We then have a series of homogeneous polynomials belonging to an <m>H</m>-module <m>M_0</m>, whose basis consists of a finite number of members of the series. The module <m>M_0</m> is called <em>the <m>H</m>-module equivalent to <m>M</m></em>, and a basis of <m>M</m> obtained from any basis of <m>M_0</m> by putting <m>x_0 = 1</m> is called an <em><m>H</m>-basis</em> of <m>M</m>. The distinctive property of an <m>H</m>-basis <m>(F_1, F_2, \ldots, F_k)</m> of <m>M</m> is that any member <m>F</m> of <m>M</m> can be put in the form <m>A_1F_1 + A_2F_2 + \ldots + A_kF_k</m> where <m>A_iF_i</m> <m>(i = 1, 2, \ldots, k)</m> <em>is not of greater degree than <m>F</m>.</em> <em>Every module has an <m>H</m>-basis</em>, which may necessarily consist of more members than would suffice for a basis in general.
+        </p>
+
+        <p xml:id="ch3-p-relations-38">
+            The following relations exist between <m>M</m> and its equivalent <m>H</m>-module <m>M_0</m>: (i) to any member <m>F</m> of <m>M</m> corresponds a member <m>F_0</m> of <m>M_0</m> of the same degree as <m>F</m>, and an infinity of members <m>x_0^pF_0</m> of higher degree; (ii) to any member <m>F_0</m> of <m>M_0</m> corresponds one and only one member of <m>M</m>, viz. <m>(F_0)_{x_0 = 1}</m>; (iii) there is a one-one correspondence between the members of <m>M_0</m> of degree <m>l</m> and the members of <m>M</m> of degree <m>\leqslant l</m>.
+        </p>
+
+        <p>
+            If <m>x_0F_0 = 0 \bmod M_0</m>, then <m>(F_0)_{x_0 = 1} = 0 \bmod M</m>, and <m>F_0 = 0 \bmod M_0</m> by <xref ref="ch3-p-relations-38" text="custom">(i)</xref>, i.e. there is no member <m>x_0F_0</m> of <m>M_0</m> such that <m>F_0</m> is not a member of <m>M_0</m>, and <m>M_0/(x_0) = M_0</m>. Conversely <em>an <m>H</m>-module <m>M</m> in <m>n</m> variables <m>x_1, x_2, \ldots, x_n</m> is equivalent to the module <m>M_{x_n = 1}</m> if <m>M/(x_n) = M</m>, and not otherwise.</em>
+        </p>
+
+        <!-- page 40 (PDF 60) -->
+        <p>
+            In any basis <m>(F_1, F_2, \ldots, F_k)</m> of an <m>H</m>-module in which no member is irrelevant, i.e. no <m>F_i = 0 \bmod (F_1, \ldots, F_{i-1}, F_{i+1}, \ldots, F_k)</m>, the number of members of each degree is fixed; as can be easily seen by arranging <m>F_1, F_2, \ldots, F_k</m> in order of degree. <em>Hence in any <m>H</m>-basis of a module in which no member is irrelevant the number of members of each degree is fixed.</em> On account of this and the other properties of an <m>H</m>-basis mentioned above an <m>H</m>-basis gives a simpler and clearer representation of a module than a basis which is not an <m>H</m>-basis.
+        </p>
+
+        <!-- Original: unnumbered Example, page 40 -->
+        <example xml:id="ch3-example-h-basis">
+            <p>
+                Find an <m>H</m>-basis of the module <m>(x_1^2, x_2 + x_1x_3)</m>.
+            </p>
+
+            <p>
+                Take the <m>H</m>-module <m>(x_1^2, x_2x_0 + x_1x_3)</m> and solve the equation
+                <md>x_0X_0 = 0 \bmod (x_1^2, x_2x_0 + x_1x_3),</md>
+                or
+                <md>x_0X_0 = x_1^2X_1 + (x_2x_0 + x_1x_3)X_2.</md>
+                Putting <m>x_0 = 0</m> we have
+                <md>(x_1^2X_1 + x_1x_3X_2)_{x_0 = 0} = 0,</md>
+                i.e.
+                <md>X_1 = x_3X, \quad X_2 = -x_1X, \quad\text{when } x_0 = 0,</md>
+                i.e.
+                <md>X_1 = x_3X + x_0Y_1, \quad X_2 = -x_1X + x_0Y_2.</md>
+                Hence
+                <md>
+                    <mrow>x_0X_0 \amp= x_1^2(x_3X + x_0Y_1) + (x_2x_0 + x_1x_3)(-x_1X + x_0Y_2)</mrow>
+                    <mrow>\amp= x_0(x_1^2Y_1 - x_1x_2X + \overline{x_2x_0 + x_1x_3}\,Y_2),</mrow>
+                </md>
+                i.e.
+                <md>X_0 = 0 \bmod (x_1^2, x_1x_2, x_2x_0 + x_1x_3).</md>
+            </p>
+
+            <p>
+                Again, if we solve the equation
+                <md>x_0Y_0 = 0 \bmod (x_1^2, x_1x_2, x_2x_0 + x_1x_3),</md>
+                we find
+                <md>Y_0 = 0 \bmod (x_1^2, x_1x_2, x_2^2, x_2x_0 + x_1x_3);</md>
+                and if we solve
+                <md>x_0Z_0 = 0 \bmod (x_1^2, x_1x_2, x_2^2, x_2x_0 + x_1x_3),</md>
+                we find
+                <md>Z_0 = 0 \bmod (x_1^2, x_1x_2, x_2^2, x_2x_0 + x_1x_3).</md>
+            </p>
+
+            <p>
+                Hence <m>(x_1^2, x_1x_2, x_2^2, x_2x_0 + x_1x_3)</m> is the <m>H</m>-module equivalent to <m>(x_1^2, x_2 + x_1x_3)</m>, and <m>(x_1^2, x_1x_2, x_2^2, x_2 + x_1x_3)</m> is an <m>H</m>-basis of <m>(x_1^2, x_2 + x_1x_3)</m>.
+            </p>
+
+            <p>
+                The extra members <m>x_1x_2, x_2^2</m> might of course have been found more quickly by multiplying <m>x_2 + x_1x_3</m> first by <m>x_1</m> and then by <m>x_2</m>. The method given is a general one.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 39 -->
+    <section xml:id="ch3-art-39">
+        <title>Lasker's Theorem</title>
+
+        <!-- Original: § 39, statement in italic; "(L, p. 51)" is printed after the article's title -->
+        <theorem xml:id="ch3-theorem-lasker">
+            <origins><xref ref="references" text="custom">L, p. 51</xref></origins>
+            <statement>
+                <p>
+                    Any given module <m>M</m> is the L.C.M. of a finite number of primary modules.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Let <m>M</m> be of rank <m>r</m>. Express its first complete partial <m>u</m>-resolvent <m>D_u^{(r-1)}</m> in irreducible factors, viz.
+            <md>D_u^{(r-1)} = R_1^{m_1}R_2^{m_2} \ldots R_j^{m_j};</md>
+            <!-- page 41 (PDF 61) -->
+            and let <m>C_1, C_2, \ldots, C_j</m> denote the irreducible spreads, of dimensions <m>n - r</m>, corresponding to <m>R_1, R_2, \ldots, R_j</m> respectively.
+        </p>
+
+        <p>
+            Consider the whole aggregate <m>M_i</m> of polynomials <m>F</m> for each of which there exists a polynomial <m>F'</m>, not containing <m>C_i</m>, such that <m>FF' = 0 \bmod M</m>. We shall prove first that <m>M_i</m> is a primary module whose spread is <m>C_i</m> <m>(i = 1, 2, \ldots, j)</m>.
+        </p>
+
+        <p>
+            Let <m>F_1</m>, <m>F_2</m> be any two members of <m>M_i</m>. Then since <m>F_1F_1' = 0 \bmod M</m>, and <m>F_2F_2' = 0 \bmod M</m>, where neither <m>F_1'</m> nor <m>F_2'</m> contains <m>C_i</m>, we have <m>(A_1F_1 + A_2F_2)F_1'F_2' = 0 \bmod M</m>, where <m>F_1'F_2'</m> does not contain <m>C_i</m>. Hence <m>A_1F_1 + A_2F_2</m> belongs to the aggregate <m>M_i</m>, i.e. <m>M_i</m> is a module.
+        </p>
+
+        <p>
+            Again, since <m>FF' = 0 \bmod M</m>, <m>F</m> contains <m>C_i</m>, and <m>M_i</m> contains <m>C_i</m>. Now, if <m>F_u</m> is the complete <m>u</m>-resolvent of <m>M</m>,
+            <md>(F_u)_{x = u_1x_1 + \ldots + u_nx_n} = 0 \bmod M,</md>
+            while <m>(R_i^{m_i})_{x = u_1x_1 + \ldots + u_nx_n}</m> is the only factor of <m>(F_u)_{x = u_1x_1 + \ldots + u_nx_n}</m> which contains <m>C_i</m>. Hence <m>(R_i^{m_i})_{x = u_1x_1 + \ldots + u_nx_n} = 0 \bmod M_i</m>. But the polynomial <m>(R_i)_{x = u_1x_1 + \ldots + u_nx_n}</m> does not vanish identically (i.e. irrespective of <m>u_1, u_2, \ldots, u_n</m>) for any point outside <m>C_i</m> (§ 21<!-- XREF: ch2, § 21 -->); hence <m>M_i</m> contains no point outside <m>C_i</m>, i.e. <m>C_i</m> is the spread of <m>M_i</m>.
+        </p>
+
+        <p>
+            Lastly <m>M_i</m> is primary; for if <m>F''F''' = 0 \bmod M_i</m>, then
+            <md>F'F''F''' = 0 \bmod M,</md>
+            where <m>F'</m> does not contain <m>C_i</m>; hence, if <m>F''</m> does not contain <m>C_i</m>, <m>F'F''</m> does not, and <m>F''' = 0 \bmod M_i</m>. Hence also if <m>M''M'''</m> contains <m>M_i</m>, and <m>M''</m> does not contain <m>C_i</m>, <m>M'''</m> contains <m>M_i</m>. Thus <m>M_i</m> is a primary module whose spread is <m>C_i</m>. Also <m>M</m> contains <m>M_i</m>, for every member of <m>M</m> is a member of <m>M_i</m>.
+        </p>
+
+        <p>
+            The module <m>M/M_i</m> does not contain <m>C_i</m>; for if <m>M_i = (F_1, F_2, \ldots, F_k)</m> and <m>F_1', F_2', \ldots, F_k'</m> are polynomials not containing <m>C_i</m> such that
+            <md>F_lF_l' = 0 \bmod M \quad (l = 1, 2, \ldots, k),</md>
+            then
+            <md>F_lF_1'F_2' \ldots F_k' = 0 \bmod M \quad (l = 1, 2, \ldots, k).</md>
+            Hence <m>F_1'F_2' \ldots F_k'</m> is a member of <m>M/M_i</m> not containing <m>C_i</m>; and therefore <m>M/M_i</m> cannot contain <m>C_i</m>.
+        </p>
+
+        <p>
+            Since <m>M/M_i</m> does not contain <m>C_i</m>, <m>(M/M_1, M/M_2, \ldots, M/M_j)</m> does not contain any of the spreads <m>C_1, C_2, \ldots, C_j</m>. We can now prove that if <m>\phi</m> is any single member of <m>(M/M_1, M/M_2, \ldots, M/M_j)</m> which does not contain any of the spreads <m>C_1, C_2, \ldots, C_j</m>, then
+            <md>M = [M_1, M_2, \ldots, M_j, (M, \phi)].</md>
+            Since <m>M</m> contains <m>[M_1, M_2, \ldots, M_j, (M, \phi)]</m> it has only to be proved that the latter contains <m>M</m>, or that
+            <md>F = 0 \bmod [M_1, M_2, \ldots, M_j, (M, \phi)] \text{ requires } F = 0 \bmod M.</md>
+            <!-- page 42 (PDF 62) -->
+            We have
+            <md>F = 0 \bmod (M, \phi) = f\phi \bmod M = f\phi \bmod M_i;</md>
+            but <m>F = 0 \bmod M_i</m>; therefore <m>f\phi = 0 \bmod M_i</m>, and, since <m>\phi</m> does not contain <m>C_i</m>,
+            <md>f = 0 \bmod M_i = 0 \bmod [M_1, M_2, \ldots, M_j].</md>
+            Hence <m>f\phi = 0 \bmod [M_1, M_2, \ldots, M_j](M/M_1, \ldots, M/M_j) = 0 \bmod M</m> (<xref ref="ch3-art-28" text="custom">§ 28</xref>), and <m>F = f\phi \bmod M = 0 \bmod M</m>. Hence <m>M = [M_1, M_2, \ldots, M_j, (M, \phi)]</m>.
+        </p>
+
+        <p>
+            Now the spread of <m>(M, \phi)</m> is of dimensions <m>\lt n - r</m>, since <m>\phi</m> does not contain any spread of <m>M</m> of dimensions <m>n - r</m>. Hence the same process can be applied to <m>(M, \phi)</m> as to <m>M</m>; and we finally arrive at a module <m>(M, \phi, \phi', \ldots)</m> with no spread, which is the module <m>(1)</m>. Hence <m>M = [Q_1, Q_2, \ldots, Q_k]</m> where <m>Q_1, Q_2, \ldots, Q_k</m> are all primary modules of ranks <m>\leqslant r</m>.<!-- As printed: "ranks \leqslant r" (zoomed, PDF 62). The sense asks for \geqslant r, since (M, \phi), ... have spreads of dimensions less than n - r, that is of rank greater than r. -->
+        </p>
+    </section>
+
+    <!-- Original: § 40 -->
+    <section xml:id="ch3-art-40">
+        <title>Comment on Lasker's Theorem</title>
+
+        <p>
+            The above is in all essentials the remarkable proof given by Lasker of this fundamental theorem. He considers <m>H</m>-modules only and makes use of homogeneous coordinates, in consequence of which his enunciation of the theorem is not quite as simple as the one above.
+        </p>
+
+        <p>
+            Any module among <m>Q_1, Q_2, \ldots, Q_k</m> which is contained in the L.C.M. of all the rest is <em>irrelevant</em> and may be omitted. It will be understood in writing <m>M = [Q_1, Q_2, \ldots, Q_k]</m> that all irrelevant modules have been omitted. Those that remain will be called the <em>relevant primary modules</em> into which <m>M</m> resolves, and their spreads will be called the <em>relevant spreads</em> of <m>M</m>. A relevant spread which is not contained in another of higher dimensions is called an <em>isolated spread</em> and the corresponding module an <em>isolated primary module</em> of <m>M</m>. The other relevant spreads and modules are called <em>imbedded</em> spreads and modules of <m>M</m>. All the relevant spreads of <m>M</m> whether isolated or imbedded are unique. Also the isolated primary modules are unique, but the imbedded primary modules are to some extent indeterminate.
+        </p>
+
+        <p>
+            A process by which <m>Q_1, Q_2, \ldots, Q_k</m> can be theoretically obtained, without bringing in any irrelevant modules, is described in (M<!-- XREF: references, (M) -->). The isolated spreads are found from the irreducible factors of the complete <m>u</m>-resolvent after rejecting all factors which give imbedded spreads. To these correspond unique primary modules of <m>M</m> which can be found. Let <m>M^{(0)}</m> be their L.C.M. The isolated spreads of <m>M/M^{(0)}</m> are the relevant spreads of <m>M</m> imbedded to the first degree. To these correspond indeterminate imbedded primary modules of <m>M</m> which are chosen as simply as possible. Although not uniquely determinate the L.C.M. of each one and <m>M^{(0)}</m> is unique, and the L.C.M. of them all and <m>M^{(0)}</m> is
+            <!-- page 43 (PDF 63) -->
+            a unique module <m>M^{(1)}</m>. The isolated spreads of <m>M/M^{(1)}</m> are the relevant spreads of <m>M</m> imbedded to the second degree; and the L.C.M. of the corresponding (indeterminate) primary modules and <m>M^{(1)}</m> is a unique module <m>M^{(2)}</m>. The process is continued until a module <m>M^{(l)}</m> is obtained such that <m>M/M^{(l)} = (1)</m>, when there will be no more relevant primary modules to find.
+        </p>
+    </section>
+
+    <!-- Original: § 41 -->
+    <section xml:id="ch3-art-41">
+        <title/>
+
+        <p>
+            An <em>unmixed module</em> is usually understood to be one whose <em>isolated</em> irreducible spreads are all of the same dimensions; but it is clear from the above that this cannot be regarded as a satisfactory view. It should be defined as follows:
+        </p>
+
+        <!-- Original: unnumbered Definition, page 43 -->
+        <definition xml:id="ch3-definition-unmixed">
+            <statement>
+                <p>
+                    An <em>unmixed module</em> is one whose relevant spreads, both isolated and imbedded, are all of the same dimensions; and a <em>mixed module</em> is one having at least two relevant spreads of different dimensions.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            An unmixed module cannot have any relevant imbedded spreads.
+        </p>
+
+        <p>
+            A primary module is an unmixed module whose spread is irreducible. This cannot be taken as a definition because the meaning of <em>unmixed</em> depends on the meaning of <em>primary</em>.
+        </p>
+
+        <!-- Original: italic run-in head "Condition that a module may be unmixed.", page 43 -->
+        <paragraphs xml:id="ch3-condition-unmixed">
+            <title>Condition that a module may be unmixed</title>
+
+            <p>
+                In order that a module <m>M</m> of rank <m>r</m> may be unmixed it is necessary and sufficient that it should have no relevant spread of rank <m>\gt r</m>. This condition may be expressed by saying that <m>\phi F = 0 \bmod M</m> requires <m>F = 0 \bmod M</m> where <m>\phi</m> is any polynomial involving <m>x_{r+1}, \ldots, x_n</m> only. For if <m>M</m> contains a relevant primary module of rank <m>\gt r</m> a <m>\phi</m> can be chosen which contains it, and an <m>F</m> which does not contain it but contains all the other relevant primary modules of <m>M</m>, so that <m>\phi F = 0 \bmod M</m> does not require <m>F = 0 \bmod M</m>; while if <m>M</m> contains no relevant primary module of rank <m>\gt r</m> there is no <m>\phi</m> containing a relevant spread of <m>M</m> and <m>\phi F = 0 \bmod M</m> requires <m>F = 0 \bmod M/(\phi) = 0 \bmod M</m> (<xref ref="ch3-art-42" text="custom">§ 42</xref>).
+            </p>
+
+            <p>
+                A primary module <m>Q</m> has a certain <em>multiplicity</em> (§ 68<!-- XREF: ch4, § 68 -->). To a given primary module <m>Q^{(\mu)}</m> of multiplicity <m>\mu</m> corresponds a series of primary modules <m>Q^{(1)}, Q^{(2)}, \ldots, Q^{(\mu)}</m> of multiplicities <m>1, 2, \ldots, \mu</m> all having the same spread as <m>Q^{(\mu)}</m> and such that <m>Q^{(p)}</m> contains <m>Q^{(p-1)}</m> and is contained in <m>Q^{(p+1)}</m>. <m>Q^{(1)}</m> is the prime module determined by the spread of <m>Q^{(\mu)}</m> and is unique; but the intermediate modules <m>Q^{(2)}, Q^{(3)}, \ldots, Q^{(\mu-1)}</m> are to a great extent indeterminate (M<!-- XREF: references, (M) -->, p. 89). Thus <m>Q^{(1)}, Q^{(2)}, \ldots, Q^{(\mu)}</m> may be regarded as successive stages in constructing <m>Q^{(\mu)}</m>. <em>Two primary modules with the same spread and the same multiplicity such that one contains the other must be the same module.</em>
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- page 44 (PDF 64) -->
+    <!-- Original: § 42 -->
+    <section xml:id="ch3-art-42">
+        <title>Deductions from Lasker's Theorem</title>
+
+        <!-- Original: § 42, first statement in italic -->
+        <theorem xml:id="ch3-theorem-rank-n-simple">
+            <statement>
+                <p>
+                    A module of rank <m>n</m> resolves into simple (primary) modules of which it is the product (<xref ref="ch3-art-25" text="custom">§ 25</xref>).
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: § 42, second statement in italic -->
+        <theorem xml:id="ch3-theorem-no-relevant-spread">
+            <statement>
+                <p>
+                    If <m>M'</m> does not contain any relevant spread of <m>M</m> then <m>M/M' = M</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Let <m>M/M' = M''</m>. Then since <m>M'M''</m> contains <m>M</m>, and <m>M'</m> does not contain any relevant spread of <m>M</m>, <m>M''</m> contains all the relevant primary modules into which <m>M</m> resolves, i.e. <m>M'' = M</m>.
+        </p>
+
+        <p>
+            It follows that if <m>M/M' \neq M</m>, <m>M'</m> must contain a relevant spread of <m>M</m>. <em>Thus if a polynomial <m>F</m> exists such that <m>(x_1 - a_1)F, (x_2 - a_2)F, \ldots, (x_n - a_n)F</m> are all members of <m>M</m>, while <m>F</m> is not, <m>M</m> contains a relevant simple module whose spread is the point <m>P(a_1, a_2, \ldots, a_n)</m>; for <m>M/P \neq M</m>.</em>
+        </p>
+
+        <!-- Original: unnumbered Example, page 44 -->
+        <example xml:id="ch3-example-42">
+            <p>
+                The module <m>M = (x_1^3, x_2^3, \overline{x_1^2 + x_2^2}\,x_4 + x_1x_2x_3)</m> has a relevant simple module at the origin; for <m>x_ix_1^2x_2^2</m> is a member of <m>M</m> <m>(i = 1, 2, 3, 4)</m>, but <m>x_1^2x_2^2</m> is not. The simplest corresponding imbedded primary module, not contained in the L.C.M. of all the other relevant primary modules of <m>M</m>, is <m>(x_1^3, x_2^3, x_3, x_4)</m>; cf. Ex. iii, § 17<!-- XREF: ch2, § 17, Ex. iii -->. This example shows that <em>it is possible for a mixed module <m>M</m> to contain a relevant primary module of higher rank than the number of members in a basis of <m>M</m>.</em> For the rank of <m>(x_1^3, x_2^3, x_3, x_4)</m> is <m>4</m>.
+            </p>
+        </example>
+
+        <p>
+            If <m>M</m> is an <m>H</m>-module not having a relevant simple module at the origin the variables can be subjected to such a linear homogeneous substitution that <m>x_n</m> will not contain any relevant spread of <m>M</m>, and we shall then have <m>M/(x_n) = M</m>, and <m>M</m> will be equivalent to <m>M_{x_n = 1}</m> (<xref ref="ch3-art-38" text="custom">§ 38</xref>). <em>Thus the only condition (remaining permanent under a linear substitution) that an <m>H</m>-module <m>M</m> may be equivalent to the module <m>M_{x_n = 1}</m> is that <m>M</m> should not contain a relevant simple module.</em>
+        </p>
+
+        <p>
+            A simple <m>H</m>-module <m>M</m> is not equivalent to <m>M_{x_n = 1}</m>; in fact <m>M_{x_n = 1}</m> is in this case the module <m>(1)</m>.
+        </p>
+
+        <!-- Original: § 42, third statement in italic -->
+        <theorem xml:id="ch3-theorem-relevant-spread">
+            <statement>
+                <p>
+                    If <m>M'</m> contains any relevant spread of <m>M</m> then <m>M/M' \neq M</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Let <m>M = [Q_1, Q_2, \ldots, Q_k]</m>, and let <m>M'</m> contain the spread of <m>Q_i</m>. Then some power <m>M'^{\gamma}</m> of <m>M'</m> contains <m>Q_i</m> (<xref ref="ch3-art-32" text="custom">§ 32</xref>), and <m>Q_i/M'^{\gamma} = (1)</m>. Hence the spread of <m>Q_i</m> is not a relevant spread of
+            <md>M/M'^{\gamma} = [Q_1/M'^{\gamma}, Q_2/M'^{\gamma}, \ldots, Q_k/M'^{\gamma}],</md>
+            <!-- The reference stands inside the display line on the page. -->
+            <xref ref="ch3-art-28" text="custom">§ 28</xref>; and consequently <m>M/M'^{\gamma} \neq M</m>. Hence also <m>M/M' \neq M</m>; for if <m>M/M' = M</m> then <m>M/M'^{\gamma} = M</m>.
+        </p>
+
+        <p>
+            It follows that if <m>M/M' = M</m> then <m>M'</m> does not contain any relevant spread of <m>M</m>. If <m>M_0</m> is the <m>H</m>-module equivalent to <m>M</m> we know that <m>M_0/(x_0) = M_0</m> (<xref ref="ch3-art-38" text="custom">§ 38</xref>); hence <m>x_0</m> does not contain any relevant spread of <m>M_0</m>, i.e. <em>no module has a relevant spread at infinity.</em>
+        </p>
+
+        <!-- page 45 (PDF 65) -->
+        <!-- Original: § 42, fourth statement in italic -->
+        <theorem xml:id="ch3-theorem-isolated-residual">
+            <statement>
+                <p>
+                    If <m>M</m>, <m>M'</m> are any two modules such that <m>M</m> resolves into isolated primary modules only, viz. <m>Q_1, Q_2, \ldots, Q_k</m>, and <m>(M, M')</m> into primary modules <m>Q_1', Q_2', \ldots, Q_l'</m>, of which <m>Q_1', Q_2', \ldots, Q_k'</m> have the same spreads as <m>Q_1, Q_2, \ldots, Q_k</m> respectively, then
+                    <md>M/M' = [Q_1/Q_1', Q_2/Q_2', \ldots, Q_k/Q_k'].</md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The spread of <m>(M, M')</m> is contained in the spread of <m>M</m>; and it is to be understood that if <m>(M, M')</m> does not contain the spread of <m>Q_i</m>, then <m>Q_i' = (1)</m>. The spreads of <m>Q'_{k+1}, \ldots, Q_l'</m> are contained in those of <m>Q_1, Q_2, \ldots, Q_k</m>, but do not contain any of the latter. Now we have
+            <md>M/M' = M/(M, M') = [Q_1, Q_2, \ldots, Q_k]/[Q_1', Q_2', \ldots, Q_l'].</md>
+            Hence the theorem follows, by the second part of <xref ref="ch3-art-28" text="custom">§ 28</xref>, provided
+            <md>Q_i/[Q_1', Q_2', \ldots, Q_l'] = Q_i/Q_i'.</md>
+            This is true; for <m>Q_i/Q_i'</m> contains <m>Q_i/[Q_1', Q_2', \ldots, Q_l']</m>, since <m>[Q_1', Q_2', \ldots, Q_l']</m> contains <m>Q_i'</m>, and, for a similar reason, <m>Q_i/[Q_1', Q_2', \ldots, Q_l']</m> contains <m>Q_i/Q_1'Q_2' \ldots Q_l'</m> or <m>Q_i/Q_i'</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 43 -->
+    <section xml:id="ch3-art-43">
+        <title/>
+
+        <!-- Original: § 43, statement in italic -->
+        <theorem xml:id="ch3-theorem-module-s-variables">
+            <statement>
+                <p>
+                    If a module <m>M</m> of rank <m>r</m> is regarded as a module <m>M^{(s)}</m> in <m>s</m> variables <m>x_1, x_2, \ldots, x_s</m>, while <m>x_{s+1}, \ldots, x_n</m> are regarded as parameters; and if <m>F^{(s)}</m> is a whole member of <m>M^{(s)}</m>, that is, a whole function of the parameters as well as of the variables, then <m>F^{(s)}</m>, regarded as a polynomial in <m>x_1, x_2, \ldots, x_n</m>, contains all the relevant primary modules of <m>M</m> of rank <m>\leqslant s</m>; and conversely, any polynomial which contains all these primary modules is a member of <m>M^{(s)}</m>. The most important case is that in which <m>s = r</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            In other words, to treat a module <m>M</m> as a module in <m>s</m> variables has the sole effect of eliminating all the primary modules of <m>M</m> of rank <m>\gt s</m>; and when <m>s \lt r</m> it reduces <m>M</m> to the module <m>(1)</m>.
+        </p>
+
+        <p>
+            Let <m>M = (F_1, F_2, \ldots, F_k)</m>; then <m>F^{(s)} = A_1F_1 + A_2F_2 + \ldots + A_kF_k</m>, where <m>A_1, A_2, \ldots, A_k</m> are whole functions of <m>x_1, x_2, \ldots, x_s</m> and rational functions of <m>x_{s+1}, \ldots, x_n</m>, with a common denominator <m>D^{(s)}</m>. Hence <m>D^{(s)}F^{(s)} = 0 \bmod M</m>, and <m>F^{(s)}</m> contains all the primary modules of <m>M</m> of rank <m>\leqslant s</m>, since <m>D^{(s)}</m> does not contain any of their spreads.
+        </p>
+
+        <p>
+            Conversely, if <m>F^{(s)}</m> contains all the primary modules of <m>M</m> of rank <m>\leqslant s</m>, and <m>D^{(s)}</m>, a whole function of <m>x_{s+1}, \ldots, x_n</m> only, contains all the primary modules of <m>M</m> of rank <m>\gt s</m>, then <m>D^{(s)}F^{(s)} = 0 \bmod M</m>, and <m>F^{(s)} = 0 \bmod M^{(s)}</m>, since <m>D^{(s)}</m> in respect to <m>M^{(s)}</m> does not involve the variables.
+        </p>
+
+        <p>
+            The module <m>M^{(r)}</m> resolves into simple modules, any primary module of <m>M</m> of rank <m>r</m> and order <m>d</m> contributing <m>d</m> simple modules to <m>M^{(r)}</m>. By finding these simple modules we are able to find the primary
+            <!-- page 46 (PDF 66) -->
+            modules of <m>M</m> of rank <m>r</m>; and this completely resolves <m>M</m> if <m>M</m> is unmixed.
+        </p>
+    </section>
+
+    <!-- Original: § 44 -->
+    <section xml:id="ch3-art-44">
+        <title/>
+
+        <!-- Original: § 44, statement in italic -->
+        <theorem xml:id="ch3-theorem-test-unmixed">
+            <statement>
+                <p>
+                    If <m>M</m> is a module of rank <m>r \lt n</m> and no-one of the modules <m>M, (M, x_n - a_n), (M, x_{n-1} - a_{n-1}, x_n - a_n), \ldots (M, x_{r+2} - a_{r+2}, \ldots, x_n - a_n)</m> contains a relevant simple module (<m>a_{r+2}, \ldots, a_n</m> having non-special values) then <m>M</m> is unmixed. In the contrary case <m>M</m> is mixed.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This theorem will be used later for proving that certain modules are unmixed. We shall prove first that if <m>M</m> is mixed and does not contain a relevant simple module then <m>(M, x_n - a_n)</m> is mixed. Let <m>M'</m> be the prime module determined by a relevant spread of <m>M</m> of rank <m>\gt r</m> and <m>\lt n</m>, since <m>M</m> is mixed and has no relevant spread of rank <m>n</m>. To prove that <m>(M, x_n - a_n)</m> is mixed it is sufficient to show that <m>(M', x_n - a_n)</m> contains a relevant spread of <m>(M, x_n - a_n)</m>.
+        </p>
+
+        <p>
+            Suppose this is not the case; then (<xref ref="ch3-art-42" text="custom">§ 42</xref>)
+            <md>(M, x_n - a_n)/(M', x_n - a_n) = (M, x_n - a_n),</md>
+            i.e.
+            <md>(M, x_n - a_n)/M' = (M, x_n - a_n),</md>
+            and therefore <m>M/M'</m> contains <m>(M, x_n - a_n)</m>. Let <m>F</m> be any member of <m>M/M'</m> and <m>(F_1, F_2, \ldots, F_k)</m> a basis of <m>M</m>; then
+            <md>F = A_1F_1 + \ldots + A_kF_k \bmod (x_n - a_n),</md>
+            i.e.
+            <md>F_{x_n = a_n} = (A_1F_1 + \ldots + A_kF_k)_{x_n = a_n}.</md>
+            Here we may regard <m>a_n</m> as a parameter replacing <m>x_n</m>. Hence <m>F</m> is a member of <m>M</m> regarded as a module in <m>n - 1</m> variables, and therefore contains all the primary modules of <m>M</m> of rank <m>\leqslant n - 1</m> (<xref ref="ch3-art-43" text="custom">§ 43</xref>); i.e. <m>F = 0 \bmod M</m>. Hence <m>M/M'</m> contains <m>M</m>, which is not true. It follows that <m>(M, x_n - a_n)</m> is mixed in general, i.e. if <m>a_n</m> has a non-special value. By the same reasoning, if <m>(M, x_n - a_n)</m> does not contain a relevant simple module, <m>(M, x_{n-1} - a_{n-1}, x_n - a_n)</m> is mixed, and so on. Finally if <m>(M, x_{r+2} - a_{r+2}, \ldots, x_n - a_n)</m> is mixed it must contain a relevant simple module since it is of rank <m>n - 1</m>. Hence if <m>M</m> is mixed one of the above modules contains a relevant simple module. It follows that if no-one of the modules contains a relevant simple module, then <m>M</m> is unmixed.
+        </p>
+
+        <p>
+            Conversely if one of the above modules contains a relevant simple module (or more generally if one is mixed) then <m>M</m> is mixed. Suppose for instance that <m>(M, x_n - a_n)</m> is mixed. Then since <m>(M, x_n - a_n)</m> is of rank <m>r + 1</m> it has a relevant spread of rank <m>\geqslant r + 2</m>. Hence there is a whole function <m>\phi</m> of <m>x_{r+1}, \ldots, x_{n-1}</m> only containing this spread, and a polynomial <m>F</m> in <m>x_1, x_2, \ldots, x_n</m> such that
+            <md>\phi F = 0 \bmod (M, x_n - a_n), \text{ while } F \neq 0 \bmod (M, x_n - a_n).</md>
+            <!-- page 47 (PDF 67) -->
+            Let <m>(F_1, F_2, \ldots, F_k)</m> be a basis of <m>M</m>. Then
+            <md>\phi F = A_1F_1 + \ldots + A_kF_k \bmod (x_n - a_n),</md>
+            where we may assume that <m>F, \phi, A_1, \ldots, A_k</m> are whole functions of <m>a_n</m> as well as of <m>x_1, x_2, \ldots x_n</m>. Putting <m>x_n = a_n</m>,
+            <md>(\phi F)_{x_n = a_n} = (A_1F_1 + \ldots + A_kF_k)_{x_n = a_n}.</md>
+            In this we can replace <m>a_n</m> by <m>x_n</m>, and we then have
+            <md>(\phi F)_{a_n = x_n} = 0 \bmod M.</md>
+            But <m>\phi_{a_n = x_n}</m> is a whole function of <m>x_{r+1}, \ldots, x_n</m> only, and <m>F_{a_n = x_n} \neq 0 \bmod M</m>, since <m>F \neq 0 \bmod (M, x_n - a_n)</m>. Hence <m>M</m> is mixed. This completes the proof of the theorem.
+        </p>
+
+        <p>
+            If <m>M</m> is unmixed all the modules are unmixed; nevertheless <em>if <m>a_{r+2}, \ldots, a_n</m> have special values, some of the modules may be mixed notwithstanding that <m>M</m> is unmixed.</em>
+        </p>
+
+        <!-- Original: unnumbered Example, page 47 -->
+        <example xml:id="ch3-example-44">
+            <p>
+                The module
+                <md>M = (u_0u_4 - u_1u_3, u_1^3 - u_0^2u_3, u_3^3 - u_1u_4^2, u_1^2u_4 - u_0u_3^2)</md>
+                is prime and of rank <m>2</m> (its spread being given by <m>\dfrac{u_0}{\lambda^0} = \dfrac{u_1}{\lambda^1} = \dfrac{u_3}{\lambda^3} = \dfrac{u_4}{\lambda^4}</m>) while the module <m>(M, c_4u_0 + c_3u_1 + c_1u_3 + c_0u_4)</m> is of rank <m>3</m> and mixed. For the latter has <m>u_0F, u_1F, u_3F, u_4F</m> as members, where
+                <md>F = c_4u_1^2 + c_3u_0u_3 + c_1u_1u_4 + c_0u_3^2 \neq 0 \bmod (M, c_4u_0 + c_3u_1 + c_1u_3 + c_0u_4).</md>
+                Hence if <m>u_0, u_1, u_3, u_4</m> are linear functions of <m>x_1, x_2, x_3, x_4</m> and <m>(a_1, a_2, a_3, a_4)</m> their common point, the module <m>(M, x_4 - a_4)</m> is mixed notwithstanding that <m>M</m> is unmixed (cf. § 89<!-- XREF: ch4, § 89, end -->, end).
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 45 -->
+    <section xml:id="ch3-art-45">
+        <title/>
+
+        <!-- Original: § 45, statement in italic -->
+        <theorem xml:id="ch3-theorem-simple-module-section">
+            <statement>
+                <p>
+                    If <m>M</m> contains a relevant simple module at the point <m>(a_1, a_2, \ldots, a_n)</m> then <m>(M, x_n - a_n)</m> contains a relevant simple module at the same point.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Let <m>u, u', u'', \ldots</m> be linear functions of <m>x_1, x_2, \ldots, x_n</m> containing the point <m>(a_1, a_2, \ldots, a_n)</m> and no other relevant spread of <m>M</m>. Suppose that <m>(M, x_n - a_n)</m> does not contain a relevant simple module at <m>(a_1, a_2, \ldots, a_n)</m>; then it may be assumed that <m>(M, u), (M, u'), (M, u''), \ldots</m> do not either. Let <m>F</m> be a polynomial such that <m>uF = 0 \bmod M</m> and <m>F \neq 0 \bmod M</m>.
+        </p>
+
+        <p>
+            Then
+            <md>uF = 0 \bmod (M, u'),</md>
+            therefore
+            <md>F = 0 \bmod (M, u') = u'F' \bmod M,</md>
+            therefore
+            <md>uu'F' = 0 \bmod M = 0 \bmod (M, u''),</md>
+            therefore
+            <md>F' = 0 \bmod (M, u'') = u''F'' \bmod M,</md>
+            and
+            <md>F = u'u''F'' \bmod M.</md>
+            Similarly
+            <md>F = u'u'' \ldots u^{(l)}F^{(l)} \bmod M.</md>
+            <!-- page 48 (PDF 68) -->
+            Now <m>l</m> can be chosen so great that <m>u'u'' \ldots u^{(l)}</m> contains the relevant simple module of <m>M</m> at <m>(a_1, a_2, \ldots, a_n)</m>; and since <m>F</m> contains all the other relevant primary modules of <m>M</m> we have <m>F = 0 \bmod M</m>, which is not true. Hence <m>(M, x_n - a_n)</m> does contain a relevant simple module at the point <m>(a_1, a_2, \ldots, a_n)</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 46 -->
+    <section xml:id="ch3-art-46">
+        <title>The Hilbert-Netto Theorem</title>
+
+        <!-- Original: § 46, statement in italic; "(H_1, Ne)" is printed after the article's title -->
+        <theorem xml:id="ch3-theorem-hilbert-netto">
+            <origins><xref ref="references" text="custom"><m>\mathrm{H}_1</m></xref><xref ref="references" text="custom">Ne</xref></origins>
+            <statement>
+                <p>
+                    If <m>M'</m> is any module containing the spread of a given module <m>M</m> some finite power of <m>M'</m> contains <m>M</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For <m>M'</m> contains all the relevant spreads of <m>M</m> and some finite power of <m>M'</m> contains all the relevant primary modules of <m>M</m> (<xref ref="ch3-art-32" text="custom">§ 32</xref>) and therefore contains <m>M</m>.
+        </p>
+
+        <p>
+            The theorem is proved in (Ne<!-- XREF: references, (Ne) -->) for the case of two variables and in (<m>\mathrm{H}_1</m><!-- XREF: references, (H_1) -->) for the general case.
+        </p>
+    </section>
+
+    <!-- Original: § 47 -->
+    <section xml:id="ch3-art-47">
+        <title/>
+
+        <!-- Original: unnumbered Definition, page 48 -->
+        <definition xml:id="ch3-definition-principal-class">
+            <statement>
+                <p>
+                    A module of rank <m>r</m> having a basis consisting of <m>r</m> members only is called a <em>module of the principal class</em> (Kr<!-- XREF: references, (Kr) -->, p. 80). Hence a module <m>(F_1, F_2, \ldots, F_r)</m> of rank <m>r</m> is of the principal class.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            It is possible for the resultant of a module of the principal class to vanish identically. An example is given at the end of § 12<!-- XREF: ch1, § 12, example at the end -->.
+        </p>
+
+        <p>
+            The <m>H</m>-module equivalent to a given module of the principal class is not necessarily of the principal class, e.g. the <m>H</m>-module equivalent to <m>(x_1^2, x_2 + x_1x_3)</m> has four members in its basis <m>(x_1^2, x_1x_2, x_2^2, x_2x_0 + x_1x_3)</m>, <xref ref="ch3-example-h-basis" text="custom">§ 38</xref>.
+        </p>
+
+        <p>
+            A proper module is of rank <m>\leqslant n</m> and <m>\geqslant 1</m>.
+        </p>
+
+        <p>
+            A proper module with a basis consisting of <m>r</m> members is of rank <m>\leqslant r</m> (cf. <xref ref="ch3-example-42" text="custom">ex. § 42</xref>); for the module contains some point <m>P</m> in the finite region and a spread of dimensions <m>n - r</m> at least through any such point. Nevertheless a module with a basis of two or more members may be the non-proper module <m>(1)</m>; e.g. <m>(F, 1 + F) = (1)</m>.
+        </p>
+
+        <p>
+            The unit module is sometimes said to be of rank <m>n + 1</m>; but it is better to say that it is without rank, and that no module is of rank <m>\gt n</m>. In the absolute theory a module can be of rank <m>n + 1</m>.
+        </p>
+
+        <p>
+            If <m>(F_1, F_2, \ldots, F_r)</m> is of rank <m>r</m> it does not necessarily follow that <m>(F_2, F_3, \ldots, F_r)</m> is of rank <m>r - 1</m>. Thus <m>(f, f_1 + ff_1, f_2 + ff_2)</m> is the same as <m>(f, f_1, f_2)</m>, and can be of rank <m>3</m>, while <m>(f_1 + ff_1, f_2 + ff_2)</m> contains <m>(1 + f)</m> and is of rank <m>1</m>. If however the series <m>F_1, F_2, \ldots, F_r</m> is suitably modified beforehand (<xref ref="ch3-art-37" text="custom">§ 37</xref>) then <m>(F_{s+1}, \ldots, F_r)</m> will be of rank <m>r - s</m> if <m>(F_1, F_2, \ldots, F_r)</m> is of rank <m>r</m>. It will be sufficient to prove that <m>(F_2 + a_2F_1, F_3 + a_3F_1, \ldots, F_r + a_rF_1)</m> is of rank <m>r - 1</m> when <m>a_2, a_3, \ldots, a_r</m>
+            <!-- page 49 (PDF 69) -->
+            are (at first) undetermined constants. If it is of rank <m>s \lt r - 1</m> then the module <m>(\phi_1, \phi_2, \ldots, \phi_s)</m> is of rank <m>s</m>, where
+            <md>
+                <mrow>\phi_i \amp= \lambda_{i2}(F_2 + a_2F_1) + \lambda_{i3}(F_3 + a_3F_1) + \ldots + \lambda_{ir}(F_r + a_rF_1)</mrow>
+                <mrow>\amp= \lambda_{i1}F_1 + \lambda_{i2}F_2 + \ldots + \lambda_{ir}F_r</mrow>
+                <mrow>\amp(\lambda_{i1} = \lambda_{i2}a_2 + \lambda_{i3}a_3 + \ldots + \lambda_{ir}a_r, \quad i = 1, 2, \ldots, s),</mrow>
+            </md>
+            and the <m>\lambda_{ij}</m> are all arbitrary constants. We may regard the <m>s</m> relations <m>\lambda_{i1} = \lambda_{i2}a_2 + \ldots + \lambda_{ir}a_r</m> as determining the <m>s</m> constants <m>a_2, a_3, \ldots, a_{s+1}</m>, leaving at least <m>a_r</m> <m>(s + 1 \leqslant r - 1)</m> quite arbitrary, whatever the values of the <m>\lambda_{ij}</m> are. Now some spread of <m>(\phi_1, \phi_2, \ldots, \phi_s)</m> of rank <m>s</m> is a spread of <m>(F_2 + a_2F_1, \ldots, F_r + a_rF_1)</m> and is contained in <m>F_r + a_rF_1</m>, and therefore in <m>F_1</m> (since <m>a_r</m> is independent of the <m>\lambda_{ij}</m>), and in each of <m>F_2, F_3, \ldots, F_r</m>. This would make <m>(F_1, F_2, \ldots, F_r)</m> of rank <m>s</m>, which is not the case.
+        </p>
+    </section>
+
+    <!-- Original: § 48.  "Unmixed Modules" is a centred heading above the article (over §§ 48-53); the article has no title of its own. -->
+    <section xml:id="ch3-art-48">
+        <title>Unmixed Modules</title>
+
+        <p>
+            A useful test as to whether a given module is mixed or unmixed is proved in <xref ref="ch3-art-44" text="custom">§ 44</xref>.
+        </p>
+
+        <!-- Original: unnumbered Theorem, § 48, page 49 -->
+        <theorem xml:id="ch3-theorem-principal-class-unmixed">
+            <statement>
+                <p>
+                    A module of the principal class is unmixed.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Lasker proves this for <m>H</m>-modules (L<!-- XREF: references, (L) -->, p. 58). The following is a general proof.
+        </p>
+
+        <p>
+            It is clear that any module of rank <m>n</m> is unmixed, since it resolves into primary modules which are all of rank <m>n</m>. Also a module of the principal class of rank <m>1</m> is unmixed. Hence the theorem is true for two variables, since in this case the module can only be of rank <m>1</m> or <m>2</m>. We shall assume the theorem true for <m>n - 1</m> variables and prove it for <m>n</m> variables. We also assume that the members of the basis have been modified if necessary so that, when <m>(F_1, F_2, \ldots, F_r)</m> is of rank <m>r</m>, <m>(F_2, F_3, \ldots, F_r)</m> is of rank <m>r - 1</m> (<xref ref="ch3-art-47" text="custom">§ 47</xref>).
+        </p>
+
+        <p>
+            We prove first that a module <m>M = (F_1, F_2, \ldots, F_r)</m> of rank <m>r \lt n</m> cannot contain any relevant simple module by showing that <m>(x_n - c_n)F = 0 \bmod M</m> requires <m>F = 0 \bmod M</m> no matter what value, special or otherwise, <m>c_n</m> may have.
+        </p>
+
+        <p>
+            Let
+            <md>(x_n - c_n)F = X_1F_1 + X_2F_2 + \ldots + X_rF_r;</md>
+            then
+            <md>(X_1F_1 + X_2F_2 + \ldots + X_rF_r)_{x_n = c_n} = 0,</md>
+            and
+            <md>(X_1F_1)_{x_n = c_n} = 0 \bmod (F_2, F_3, \ldots, F_r)_{x_n = c_n}.</md>
+            But <m>(F_2, F_3, \ldots, F_r)_{x_n = c_n}</m> is a module of rank <m>r - 1</m> in <m>n - 1</m> variables, so that (by the assumption) all its relevant spreads are of rank <m>r - 1</m>, and <m>(F_1)_{x_n = c_n}</m> does not contain any of them. Hence
+            <md>(X_1)_{x_n = c_n} = 0 \bmod (F_2, F_3, \ldots, F_r)_{x_n = c_n},</md>
+            i.e.
+            <md>X_1 = X_{12}F_2 + X_{13}F_3 + \ldots + X_{1r}F_r + (x_n - c_n)Y_1.</md>
+        </p>
+
+        <!-- page 50 (PDF 70) -->
+        <p>
+            Substituting this value for <m>X_1</m> in the equation
+            <md>(X_1F_1 + X_2F_2 + \ldots + X_rF_r)_{x_n = c_n} = 0,</md>
+            we have
+            <md>\{(X_2 + X_{12}F_1)F_2 + \ldots + (X_r + X_{1r}F_1)F_r\}_{x_n = c_n} = 0.</md>
+            Hence, by the same reasoning as before,
+            <md>
+                <mrow>X_2 + X_{12}F_1 = X_{23}F_3 + \ldots + X_{2r}F_r + (x_n - c_n)Y_2,</mrow>
+                <mrow>X_3 + X_{13}F_1 + X_{23}F_2 = X_{34}F_4 + \ldots + X_{3r}F_r + (x_n - c_n)Y_3,</mrow>
+                <mrow>\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots</mrow>
+                <mrow>X_r + X_{1r}F_1 + X_{2r}F_2 + \ldots + X_{r-1,\,r}F_{r-1} = (x_n - c_n)Y_r.</mrow>
+            </md>
+            Multiplying these equations by <m>F_1, F_2, \ldots, F_r</m> and adding we have
+            <md>X_1F_1 + X_2F_2 + \ldots + X_rF_r = (x_n - c_n)(Y_1F_1 + Y_2F_2 + \ldots + Y_rF_r),</md>
+            all the terms <m>\sum X_{ij}F_iF_j</m> <m>(i \lt j)</m> cancelling from both sides. It follows that
+            <md>F = Y_1F_1 + Y_2F_2 + \ldots + Y_rF_r = 0 \bmod M,</md>
+            and that <m>(F_1, F_2, \ldots, F_r)</m> does not contain any relevant simple module.
+        </p>
+
+        <p>
+            Now if <m>(F_1, F_2, \ldots, F_r)</m> were mixed then for some value of <m>s \geqslant r + 2</m> the module <m>(F_1, \ldots, F_r, x_s - a_s, \ldots, x_n - a_n)</m> would contain a relevant simple module (<xref ref="ch3-art-44" text="custom">§ 44</xref>); but it does not, because it is of the principal class. Hence <m>(F_1, F_2, \ldots, F_r)</m> is unmixed.
+        </p>
+    </section>
+
+    <!-- Original: § 49 -->
+    <section xml:id="ch3-art-49">
+        <title>Deductions from the theorem</title>
+
+        <!-- Original: § 49, statement in italic -->
+        <theorem xml:id="ch3-theorem-h-basis-principal-class">
+            <statement>
+                <p>
+                    A basis <m>(F_1, F_2, \ldots, F_r)</m> of a module <m>M</m> of the principal class of rank <m>r</m> is an <m>H</m>-basis of <m>M</m> or not, and an <m>H</m>-basis of <m>M^{(r)}</m> or not, according as the <m>H</m>-module determined by the terms of highest degree in <m>F_1, F_2, \ldots, F_r</m> is of rank <m>r</m> or not.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Let <m>M_0</m> be the <m>H</m>-module in <m>x_1, x_2, \ldots, x_n, x_0</m> corresponding to the basis <m>(F_1, F_2, \ldots, F_r)</m>, so that <m>(M_0)_{x_0 = 0}</m> is the <m>H</m>-module mentioned in the enunciation. Let <m>(M_0)_{x_0 = 0}</m> be of rank <m>r</m>. Then it follows by the same reasoning as in the theorem that <m>x_0F_0 = 0 \bmod M_0</m> requires <m>F_0 = 0 \bmod M_0</m>. Hence <m>M_0</m> is equivalent to <m>M</m> (<xref ref="ch3-art-38" text="custom">§ 38</xref>), i.e. <m>(F_1, F_2, \ldots, F_r)</m> is an <m>H</m>-basis of <m>M</m>. It is also an <m>H</m>-basis of <m>M^{(r)}</m>. This follows in the same way by considering the <m>H</m>-module <m>M_0^{(r)}</m> in <m>x_1, x_2, \ldots, x_r, x_0</m> corresponding to <m>(F_1, F_2, \ldots, F_r)</m> regarded as a basis of <m>M^{(r)}</m>. The module <m>(M_0^{(r)})_{x_0 = 0}</m> is a simple <m>H</m>-module not involving <m>x_{r+1}, \ldots, x_n</m>.
+        </p>
+
+        <p>
+            If on the contrary <m>(M_0)_{x_0 = 0}</m> is not of rank <m>r</m> it is of rank <m>\lt r</m>, and <m>x_0</m> contains a relevant spread of <m>M_0</m> of rank <m>\leqslant r</m>, so that <m>M_0/(x_0) \neq M_0</m> and <m>M_0</m> is not equivalent to <m>M</m> (<xref ref="ch3-art-38" text="custom">§ 38</xref>). Hence <m>(F_1, F_2, \ldots, F_r)</m> is not an <m>H</m>-basis of <m>M</m> or of <m>M^{(r)}</m>.
+        </p>
+
+        <p>
+            If <m>(F_1, F_2, \ldots, F_k)</m> is an <m>H</m>-basis of a module of rank <m>r</m> the <m>H</m>-module determined by the terms of highest degree in <m>F_1, F_2, \ldots, F_k</m> is of rank <m>r</m>.
+            <!-- page 51 (PDF 71) -->
+            But the converse is not true in general when <m>k \gt r</m>; i.e. if the module determined by the terms of highest degree in <m>F_1, F_2, \ldots, F_k</m> is of the same rank <m>r</m> as the module <m>(F_1, F_2, \ldots, F_k)</m> the basis <m>(F_1, F_2, \ldots, F_k)</m> is not in general an <m>H</m>-basis when <m>k \gt r</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 50 -->
+    <section xml:id="ch3-art-50">
+        <title/>
+
+        <!-- Original: § 50, statement in italic -->
+        <theorem xml:id="ch3-theorem-power-unmixed">
+            <statement>
+                <p>
+                    Any power of a module of the principal class is unmixed.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Let the module be <m>M = (F_1, F_2, \ldots, F_r)</m> of rank <m>r</m>. The spread of <m>M^{\gamma}</m> is the same as the spread of <m>M</m>. Hence it will be sufficient to show that <m>AF = 0 \bmod M^{\gamma}</m> requires <m>F = 0 \bmod M^{\gamma}</m> provided <m>A</m> does not contain any relevant spread of <m>M</m>. When <m>\gamma = 2</m> we have
+            <md>AF = 0 \bmod M^2; \text{ hence } F = 0 \bmod M = A_1F_1 + \ldots + A_rF_r,</md>
+            and
+            <md>A(A_1F_1 + \ldots + A_rF_r) = 0 \bmod M^2 = F_1F^{(1)} \bmod (F_2, \ldots, F_r)^2,</md>
+            where
+            <md>F^{(1)} = 0 \bmod M.</md>
+            Hence
+            <md>
+                <mrow>(AA_1 - F^{(1)})F_1 = 0 \bmod (F_2, \ldots, F_r),</mrow>
+                <mrow>AA_1 - F^{(1)} = 0 \bmod (F_2, \ldots, F_r),</mrow>
+                <mrow>AA_1 = 0 \bmod M, \text{ and } A_1 = 0 \bmod M.</mrow>
+            </md>
+            Similarly <m>A_i = 0 \bmod M</m>, and <m>F = A_1F_1 + \ldots + A_rF_r = 0 \bmod M^2</m>.
+        </p>
+
+        <p>
+            Next suppose <m>\gamma = 3</m>. Then since
+            <md>
+                <mrow>AF = 0 \bmod M^3,</mrow>
+                <mrow>F = 0 \bmod M^2 = F_1F^{(1)} + \phi^{(2)},</mrow>
+            </md>
+            where
+            <md>F^{(1)} = A_1F_1 + \ldots + A_rF_r, \text{ and } \phi^{(2)} = 0 \bmod (F_2, \ldots, F_r)^2.</md>
+            Now
+            <md>A(F_1F^{(1)} + \phi^{(2)}) = 0 \bmod M^3 = F_1F^{(2)} \bmod (F_2, \ldots, F_r)^3,</md>
+            where
+            <md>F^{(2)} = 0 \bmod M^2;</md>
+            hence
+            <md>
+                <mrow>(AF^{(1)} - F^{(2)})F_1 = 0 \bmod (F_2, \ldots, F_r)^2,</mrow>
+                <mrow>AF^{(1)} - F^{(2)} = 0 \bmod (F_2, \ldots, F_r)^2,</mrow>
+                <mrow>F^{(1)} = 0 \bmod M^2.</mrow>
+            </md>
+            Thus every coefficient <m>A_i</m> in <m>F^{(1)}</m> <m>(= A_1F_1 + \ldots + A_rF_r)</m> is a member of <m>M</m> (as proved when <m>\gamma = 2</m>), i.e. every coefficient of the terms of <m>F = F_1F^{(1)} + \phi^{(2)}</m> furnished by <m>F_1F^{(1)}</m> is a member of <m>M</m>; and the same must therefore be true of the terms of <m>F</m> furnished by <m>\phi^{(2)}</m>. Hence
+            <md>F = 0 \bmod M^3.</md>
+        </p>
+
+        <p>
+            Similarly, if <m>AF = 0 \bmod M^{\gamma}</m>, and the theorem is assumed true for <m>M^{\gamma-1}</m> we have <m>F = 0 \bmod M^{\gamma-1} = F_1F^{(\gamma-2)} + \phi^{(\gamma-1)}</m>, and can prove that every coefficient in <m>F^{(\gamma-2)}</m> and <m>\phi^{(\gamma-1)}</m> is a member of <m>M</m>. Hence
+            <md>F = 0 \bmod M^{\gamma}.</md>
+        </p>
+    </section>
+
+    <!-- page 52 (PDF 72) -->
+    <!-- Original: § 51 -->
+    <section xml:id="ch3-art-51">
+        <title/>
+
+        <!-- Original: § 51, statement in italic -->
+        <theorem xml:id="ch3-theorem-gamma-point">
+            <statement>
+                <p>
+                    If <m>M</m> is a module of the principal class which resolves into prime modules the module whose members consist of all polynomials having a <m>\gamma</m>-point at every point of <m>M</m> is the module <m>M^{\gamma}</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The theorem is true when <m>\gamma = 1</m>. We shall prove it for <m>M^{\gamma}</m> assuming it for <m>M^{\gamma-1}</m>. Let <m>M = (F_1, F_2, \ldots, F_r)</m> be of rank <m>r</m> and let <m>F^{(\gamma)}</m> be any polynomial with a <m>\gamma</m>-point at every point of <m>M</m>.
+        </p>
+
+        <p>
+            Then
+            <md>F^{(\gamma)} = 0 \bmod M^{\gamma-1},</md>
+            i.e. <m>F^{(\gamma)} = \sum A_{p_1, p_2, \ldots, p_r}F_1^{p_1}F_2^{p_2} \ldots F_r^{p_r}</m>, where <m>p_1 + p_2 + \ldots + p_r = \gamma - 1</m>. Take <m>\xi_1, \xi_2, \ldots, \xi_n</m> for the variables instead of <m>x_1, x_2, \ldots, x_n</m>, and move the origin to any point <m>(x_1, x_2, \ldots, x_n)</m> of <m>M</m>. Then <m>F_1</m> becomes
+            <!-- Many of the signs \partial, and one dot of the last "...", are broken on this page; the readings are certain. -->
+            <md>F_1(\xi_1 + x_1, \ldots, \xi_n + x_n) = \xi_1\frac{\partial F_1}{\partial x_1} + \ldots + \xi_n\frac{\partial F_1}{\partial x_n} + \tfrac{1}{2}\xi_1^2\frac{\partial^2F_1}{\partial x_1^2} + \ldots,</md>
+            and the terms of lowest degree in <m>F^{(\gamma)}</m> are
+            <md>\sum A_{p_1, p_2, \ldots, p_r}\left(\xi_1\frac{\partial F_1}{\partial x_1} + \ldots + \xi_n\frac{\partial F_1}{\partial x_n}\right)^{p_1} \ldots \left(\xi_1\frac{\partial F_r}{\partial x_1} + \ldots + \xi_n\frac{\partial F_r}{\partial x_n}\right)^{p_r},</md>
+            where <m>A_{p_1, p_2, \ldots, p_r}</m> have their original values as functions of <m>x_1, x_2, \ldots, x_n</m>. This last expression is of degree <m>\gamma - 1</m> in <m>\xi_1, \xi_2, \ldots, \xi_n</m> and must vanish identically, since <m>F^{(\gamma)}</m> has a <m>\gamma</m>-point at every point of <m>M</m>. Now the <m>r</m> quantities <m>\xi_1\dfrac{\partial F_i}{\partial x_1} + \ldots + \xi_n\dfrac{\partial F_i}{\partial x_n}</m> <m>(i = 1, 2, \ldots, r)</m> are either capable of taking any <m>r</m> values (<m>\xi_1, \ldots, \xi_n</m> being undetermined quantities and <m>x_1, \ldots, x_n</m> fixed quantities) or they are not. If they are, every <m>A_{p_1, p_2, \ldots, p_r}</m> vanishes. If they are not, every determinant of the matrix
+            <md>
+                \begin{vmatrix}
+                \dfrac{\partial F_1}{\partial x_1} \amp \dfrac{\partial F_1}{\partial x_2} \amp \ldots \amp \dfrac{\partial F_1}{\partial x_n} \\[2ex]
+                \ldots \amp \ldots \amp \ldots \amp \ldots \\[1ex]
+                \dfrac{\partial F_r}{\partial x_1} \amp \dfrac{\partial F_r}{\partial x_2} \amp \ldots \amp \dfrac{\partial F_r}{\partial x_n}
+                \end{vmatrix}
+            </md>
+            vanishes, i.e. <m>(x_1, x_2, \ldots, x_n)</m> is a singular point of <m>M</m> (<xref ref="ch3-art-29" text="custom">§ 29</xref>). Hence every <m>A_{p_1, p_2, \ldots, p_r}</m> vanishes for every non-singular point of <m>M</m> and is therefore a member of <m>M</m> (§ 22<!-- XREF: ch2, § 22 -->). Hence <m>F^{(\gamma)} = 0 \bmod M^{\gamma}</m>, which proves the theorem.
+        </p>
+    </section>
+
+    <!-- Original: § 52 -->
+    <section xml:id="ch3-art-52">
+        <title/>
+
+        <!-- Original: unnumbered Definition, pages 52-53 -->
+        <definition xml:id="ch3-definition-matrix-module">
+            <statement>
+                <p>
+                    The module whose basis consists of all the determinants of the matrix
+                    <md>
+                        \begin{vmatrix}
+                        u_1, \amp u_2, \amp \ldots, \amp u_k \\
+                        v_1, \amp v_2, \amp \ldots, \amp v_k \\
+                        \ldots \amp \ldots \amp \ldots \amp \ldots
+                        \end{vmatrix},
+                    </md>
+                    <!-- page 53 (PDF 73) -->
+                    where the elements <m>u, v, w, \ldots</m> are polynomials, will be denoted by
+                    <md>
+                        \begin{pmatrix}
+                        u_1, \amp u_2, \amp \ldots, \amp u_k \\
+                        v_1, \amp v_2, \amp \ldots, \amp v_k \\
+                        \ldots \amp \ldots \amp \ldots \amp \ldots
+                        \end{pmatrix}.
+                    </md>
+                    This is only an extension of the notation <m>(F_1, F_2, \ldots, F_k)</m> for a module <m>M</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            If <m>M_1</m> is a prime module of rank <m>r</m>, and <m>F_1, F_2, \ldots, F_r</m> any <m>r</m> members of <m>M_1</m> such that <m>M = (F_1, F_2, \ldots, F_r)</m> resolves into <m>M_1</m> and a second prime module <m>M_1'</m> of rank <m>r</m>, then it may happen that <m>M_1'</m> must have a certain fixed spread in common with <m>M_1</m> irrespective of the choice of <m>F_1, F_2, \ldots, F_r</m>. Such a spread (if any exists) must be a singular spread of <m>M_1</m>; but it does not necessarily follow from <m>M_1</m> having a singular spread that <m>M_1'</m> must contain the spread; it depends on the nature of the singularity. <em>If <m>M_1'</m> does not cut <m>M_1</m> in a fixed spread then <m>M_1^{\gamma}</m> is unmixed, and is the module whose members consist of all polynomials having a <m>\gamma</m>-point at every point of <m>M_1</m>. In the contrary case some power <m>M_1^{\gamma}</m> of <m>M_1</m> will be mixed and will have the fixed spread in which <m>M_1'</m> cuts it as a relevant imbedded spread, while polynomials <m>F^{(\gamma)}</m> having a <m>\gamma</m>-point at every point of <m>M_1</m>, but not members of <m>M_1^{\gamma}</m>, will exist.</em>
+        </p>
+
+        <!-- Original: Example i, § 52, page 53 -->
+        <example xml:id="ch3-example-52-i">
+            <title>i</title>
+            <p>
+                The square of the prime module <m>M_1</m> determined by an irreducible curve in space of three dimensions having a triple<!-- Original: footnote *, page 53 (two paragraphs on the page) --><fn xml:id="ch3-fn-triple-point">A triple point is not a 3-point. The general member of <m>M_1</m> has only a 2-point at the triple point of the curve. It is evident that the module whose members consist of all polynomials having a <m>\gamma</m>-point at every point of a given irreducible spread is primary and unmixed.</fn> point,<!-- The comma has lost its tail on the page (PDF 73) and looks like a full stop. --> the tangents at which do not lie in one plane, is mixed; and there is consequently a surface having a 2-point at every point of the curve which is not a member of <m>M_1^2</m>.
+            </p>
+
+            <p>
+                Thus if
+                <md>
+                    M_1 = \begin{pmatrix}
+                    x_1, \amp x_2, \amp x_3 \\
+                    x_2, \amp x_3, \amp x_1^2
+                    \end{pmatrix}
+                    = (x_1x_3 - x_2^2, x_2x_3 - x_1^3, x_3^2 - x_1^2x_2),
+                </md>
+                the surface <m>(x_2x_3 - x_1^3)^2 - (x_2^2 - x_1x_3)(x_3^2 - x_1^2x_2)</m>, after removal of the factor <m>x_1</m>, will have a 2-point at every point of <m>M_1</m>, but is not a member of <m>M_1^2</m>; for the surface has only a 3-point at the origin, whereas every member of <m>M_1^2</m> has a 4-point.
+            </p>
+        </example>
+
+        <!-- Original: Example ii, § 52, pages 53-54 -->
+        <example xml:id="ch3-example-52-ii">
+            <title>ii</title>
+            <p>
+                If
+                <md>
+                    M_1 = \begin{pmatrix}
+                    u_1, \amp u_2, \amp u_3, \amp u_4 \\
+                    v_1, \amp v_2, \amp v_3, \amp v_4 \\
+                    w_1, \amp w_2, \amp w_3, \amp w_4
+                    \end{pmatrix}
+                    = (F_1, F_2, F_3, F_4),
+                </md>
+                <!-- page 54 (PDF 74) -->
+                where each <m>u, v, w</m> is a homogeneous linear function of <m>x_1, x_2, x_3, x_4</m>, <m>M_1</m> being a prime module of rank <m>2</m>, we have
+                <md>u_1F_1 + u_2F_2 + u_3F_3 + u_4F_4 = 0,</md>
+                and two other similar identities. From these we can find the continued ratio <m>x_1 : x_2 : x_3 : x_4</m> as the ratio of four members of <m>M_1^3</m> by expressing each <m>u, v, w</m> in full. The common factor of these four members is a polynomial of degree <m>8</m> having a 3-point at every point of <m>M_1</m>, but not a member of <m>M_1^3</m>. In this example <m>M_1^3</m> is mixed while <m>M_1^2</m> is unmixed.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 53 -->
+    <section xml:id="ch3-art-53">
+        <title/>
+
+        <!-- Original: unnumbered Theorem, § 53, page 54 -->
+        <theorem xml:id="ch3-theorem-matrix-module">
+            <statement>
+                <p>
+                    The module with a basis of <m>r</m> rows and <m>k</m> columns
+                    <md>
+                        M = \begin{pmatrix}
+                        u_1, \amp u_2, \amp \ldots, \amp u_k \\
+                        v_1, \amp v_2, \amp \ldots, \amp v_k \\
+                        w_1, \amp w_2, \amp \ldots, \amp w_k \\
+                        \ldots \amp \ldots \amp \ldots \amp \ldots
+                        \end{pmatrix}
+                    </md>
+                    is of rank <m>\leqslant k - r + 1</m> <m>(0 \lt k - r + 1 \leqslant n)</m>, and if of rank <m>k - r + 1</m> is unmixed.
+                </p>
+
+                <p>
+                    Also if <m>D_{p_1, p_2, \ldots, p_r}</m> denotes the determinant formed by the <m>p_1^{th}, p_2^{th}, \ldots, p_r^{th}</m> columns of the basis, the general solution of the equation
+                    <md>\sum D_{p_1, p_2, \ldots, p_r}X_{p_1, p_2, \ldots, p_r} = 0 \quad (p_1, p_2, \ldots, p_r = 1, 2, \ldots, k)</md>
+                    is
+                    <md>X_{p_1, p_2, \ldots, p_r} = \sum_{p=1}^{p=k}U_{p_1, \ldots, p_r, p}u_p + \sum_{p=1}^{p=k}V_{p_1, p_2, \ldots, p_r, p}v_p + \ldots,</md>
+                    where <m>U_{p_1, \ldots, p_r, p}, V_{p_1, \ldots, p_r, p}, \ldots</m> are arbitrary polynomials subject with the unknowns <m>X_{p_1, p_2, \ldots, p_r}</m> to the same law of signs as the determinants <m>D_{p_1, p_2, \ldots, p_r}</m>, viz. each <m>X_{p_1, p_2, \ldots, p_r}, U_{p_1, p_2, \ldots, p_r, p}, \ldots</m> changes in sign (but not in magnitude) for each interchange of any pair of suffixes <m>p_1, \ldots, p_r, p</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            These two theorems will be proved together by a double process of induction. Assuming both theorems for <m>r - 1</m> rows and <m>k - 1</m> columns, and also for <m>r</m> rows and <m>k - 1</m> columns, we prove both theorems for <m>r</m> rows and <m>k</m> columns. Both theorems have been proved for <m>r = 1</m> in <xref ref="ch3-art-48" text="custom">§ 48</xref>.
+        </p>
+
+        <p>
+            It is understood that <m>M</m> is a proper module, i.e. the determinants of its basis all vanish for some point whose coordinates are finite, but do not all vanish identically. After proving that <m>M</m> is of rank <m>\leqslant k - r + 1</m> we assume that if <m>M</m> is of rank <m>k - r + 1</m> the module
+            <md>
+                \begin{pmatrix}
+                u_2 + a_2u_1, \amp u_3 + a_3u_1, \amp \ldots, \amp u_k + a_ku_1 \\
+                v_2 + a_2v_1, \amp v_3 + a_3v_1, \amp \ldots, \amp v_k + a_kv_1 \\
+                \ldots \amp \ldots \amp \ldots \amp \ldots
+                \end{pmatrix},
+            </md>
+            where <m>a_2, a_3, \ldots, a_k</m> are suitably chosen constants or polynomials, is of rank <m>k - r</m>. This can be proved in a similar way to the corresponding property in <xref ref="ch3-art-47" text="custom">§ 47</xref>. We shall also suppose the matrix to have been so
+            <!-- page 55 (PDF 75) -->
+            modified beforehand that if the first <m>s \leqslant k - r</m> columns are removed the rank diminishes by <m>s</m>. It can be shown that the second part of the theorem is true before modification if it is true after. The same is true of the first part of the theorem, since the modification of the basis does not alter the module.
+        </p>
+
+        <p>
+            The general proof will be sufficiently indicated if we suppose <m>M</m> to have <m>3</m> rows and <m>5</m> columns. Then
+            <md>
+                M = \begin{pmatrix}
+                u_1 \amp u_2 \amp u_3 \amp u_4 \amp u_5 \\
+                v_1 \amp v_2 \amp v_3 \amp v_4 \amp v_5 \\
+                w_1 \amp w_2 \amp w_3 \amp w_4 \amp w_5
+                \end{pmatrix}
+            </md>
+            and we assume both parts of the theorem for the module
+            <md>
+                M_1 = \begin{pmatrix}
+                u_2 \amp u_3 \amp u_4 \amp u_5 \\
+                v_2 \amp v_3 \amp v_4 \amp v_5 \\
+                w_2 \amp w_3 \amp w_4 \amp w_5
+                \end{pmatrix}
+            </md>
+            and also for
+            <md>
+                M_1' = \begin{pmatrix}
+                u_2 \amp u_3 \amp u_4 \amp u_5 \\
+                v_2 \amp v_3 \amp v_4 \amp v_5
+                \end{pmatrix}.
+            </md>
+        </p>
+
+        <p>
+            If <m>A</m>, <m>B</m>, <m>C</m> are the determinants of the matrix formed by the last two columns of the basis of <m>M</m>, we have
+            <md>Au_i + Bv_i + Cw_i = D_{i45} \quad (i = 1, 2, 3, 4, 5).</md>
+            Giving to <m>i</m> the values <m>p_1, p_2, p_3</m> and solving for <m>C</m> (or <m>D_{45}</m>) we have
+            <md>D_{45}D_{p_1p_2p_3} = D_{p_2p_3}D_{p_145} + D_{p_3p_1}D_{p_245} + D_{p_1p_2}D_{p_345},</md>
+            where <m>D_{p_1p_2}</m> denotes the determinant <m>\begin{vmatrix} u_{p_1} \amp u_{p_2} \\ v_{p_1} \amp v_{p_2} \end{vmatrix}</m>. This shows that every determinant <m>D_{p_1p_2p_3}</m> when multiplied by <m>D_{45}</m> is of the form <m>X_1D_{145} + X_2D_{245} + X_3D_{345}</m>. Hence if there is a point of the module <m>M</m> for which <m>D_{45}</m> does not vanish the module must have a spread of rank <m>\leqslant 3</m> (or <m>k - r + 1</m>) through that point. If however <m>D_{45}</m> contains the whole of the spread of <m>M</m> we move the origin to a point of the spread and modify the last row of the basis by the other rows so as to make the constant terms in the elements of the last row all zero. After doing this we change <m>u_4, u_5, v_4, v_5</m> in the first two rows only to <m>u_4 + a, u_5 + b, v_4 + c, v_5 + d</m>, where <m>a, b, c, d</m> are constants. We thus get a new module containing the origin such that the new <m>D_{45}</m> does not contain the origin. This new module has a spread of rank <m>\leqslant 3</m> through the origin; and since this is true for general values of <m>a, b, c, d</m>, it is still true when we put <m>a = b = c = d = 0</m>; for no diminution in the dimensions of the spread through the origin, i.e. no increase in the rank, could be produced by giving special values to <m>a, b, c, d</m>. Hence <m>M</m> is of rank <m>\leqslant 3</m>; and we have to prove that <m>M</m> is unmixed if its rank is <m>3</m>.
+        </p>
+
+        <!-- page 56 (PDF 76) -->
+        <p>
+            Consider the equation <m>\sum D_{p_1p_2p_3}X_{p_1p_2p_3} = 0</m> in which we suppose <m>p_1 \lt p_2 \lt p_3</m>, so that each term occurs once and once only. Multiplying by <m>D_{45}</m> we have
+            <md>\sum(D_{p_2p_3}D_{p_145} + D_{p_3p_1}D_{p_245} + D_{p_1p_2}D_{p_345})X_{p_1p_2p_3} = 0.</md>
+            In this the terms containing <m>D_{145}</m> are obtained by putting <m>p_1 = 1</m> and giving <m>p_2</m>, <m>p_3</m> the values <m>(2, 3), (2, 4), (2, 5), (3, 4), (3, 5), (4, 5)</m>, viz. <m>D_{145}(D_{23}X_{123} + D_{24}X_{124} + D_{25}X_{125} + D_{34}X_{134} + D_{35}X_{135} + D_{45}X_{145})</m>, and this is a member of <m>(D_{245}, D_{345})</m> and therefore of <m>M_1</m>. But <m>M_1</m> is unmixed and of rank <m>2</m>, and <m>D_{145}</m> does not contain any of its relevant spreads; for if, after modification of the last two columns of <m>M_1</m> by the first two, <m>D_{145}</m> contains a relevant spread of <m>M_1</m> then every <m>D_{1p_2p_3}</m> contains the same spread, and consequently <m>M</m> contains the spread and is of rank <m>2</m>, which is contrary to the data. Hence
+            <md>
+                <mrow>\sum D_{p_2p_3}X_{1p_2p_3} \amp= 0 \bmod M_1</mrow>
+                <mrow>\amp= D_{234}W'_{234} + D_{235}W'_{235} + D_{245}W'_{245} + D_{345}W'_{345}</mrow>
+                <mrow>\amp= (D_{34}w_2 + D_{42}w_3 + D_{23}w_4)W'_{234} + \ldots</mrow>
+                <mrow>\amp= D_{23}(w_4W'_{234} + w_5W'_{235}) + \ldots</mrow>
+                <mrow>\amp= \sum D_{p_2p_3}(W'_{p_2p_32}w_2 + W'_{p_2p_33}w_3 + W'_{p_2p_34}w_4 + W'_{p_2p_35}w_5);</mrow>
+            </md>
+            or
+            <md>\sum D_{p_2p_3}X_{p_2p_3} = 0 \quad (p_2 \lt p_3 = 2, 3, 4, 5),</md>
+            where
+            <md>X_{p_2p_3} = X_{1p_2p_3} - \sum_pW'_{p_2p_3p}w_p \quad (p = 2, 3, 4, 5).</md>
+        </p>
+
+        <p>
+            The equation <m>\sum D_{p_2p_3}X_{p_2p_3} = 0</m> stands in the same relation to <m>M_1'</m> as <m>\sum D_{p_1p_2p_3}X_{p_1p_2p_3} = 0</m> to <m>M</m>, and the general solution is
+            <md>X_{p_2p_3} = \sum_pU'_{p_2p_3p}u_p + \sum_pV'_{p_2p_3p}v_p \quad (p = 2, 3, 4, 5)</md>
+            which gives
+            <md>X_{1p_2p_3} = \sum_pU'_{p_2p_3p}u_p + \sum_pV'_{p_2p_3p}v_p + \sum_pW'_{p_2p_3p}w_p \quad (p = 2, 3, 4, 5).</md>
+            Substituting these values for <m>X_{1p_2p_3}</m> in the equation
+            <md>\sum D_{p_1p_2p_3}X_{p_1p_2p_3} = 0</md>
+            it becomes, after simplifying,
+            <md>D_{234}(X_{234} + U'_{234}u_1 + V'_{234}v_1 + W'_{234}w_1) + \ldots = 0,</md>
+            an equation in reference to <m>M_1</m> of which the solution is
+            <!-- The page sets two dots, not three, after each of the last two plus signs. -->
+            <md>X_{234} = -U'_{234}u_1 - V'_{234}v_1 - W'_{234}w_1 + \sum_pU_{234p}u_p + \ldots + \ldots \quad (p = 2, 3, 4, 5)</md>
+            and similar expressions for <m>X_{235}, X_{245}, X_{345}</m>. If in these and the expressions found for <m>X_{1p_2p_3}</m> we put
+            <md>-U'_{p_2p_3p} = U_{p_2p_3p1}, \quad -V'_{p_2p_3p} = V_{p_2p_3p1}, \quad -W'_{p_2p_3p} = W_{p_2p_3p1},</md>
+            <!-- page 57 (PDF 77) -->
+            we have, for all values of <m>p_1, p_2, p_3 = 1, 2, 3, 4, 5</m>,
+            <md>X_{p_1p_2p_3} = \sum_pU_{p_1p_2p_3p}u_p + \sum_pV_{p_1p_2p_3p}v_p + \sum_pW_{p_1p_2p_3p}w_p \quad (p = 1, 2, 3, 4, 5),</md>
+            which proves the second part of the theorem for <m>M</m>.
+        </p>
+
+        <p>
+            To prove the first part, that <m>M</m> is unmixed, it has to be shown that neither <m>M</m> nor <m>(M, x_s - a_s, \ldots, x_n - a_n)</m> can contain a relevant simple module, where <m>s</m> is any number <m>\geqslant k - r + 3</m> (<xref ref="ch3-art-44" text="custom">§ 44</xref>). Let
+            <md>
+                <mrow>(x_1 - c_1)F \amp= 0 \bmod (M, x_s - a_s, \ldots, x_n - a_n)</mrow>
+                <mrow>\amp= \sum D_{p_1, p_2, \ldots, p_r}X_{p_1, p_2, \ldots, p_r} \bmod (x_s - a_s, \ldots, x_n - a_n).</mrow>
+            </md>
+            Then
+            <md>\left(\sum D_{p_1, p_2, \ldots, p_r}X_{p_1, p_2, \ldots, p_r}\right)_{x_1 - c_1 = x_s - a_s = \ldots = x_n - a_n = 0} = 0.</md>
+            In putting <m>x_1 - c_1 = x_s - a_s = \ldots = x_n - a_n = 0</m> in <m>M</m> the number of variables is diminished but the rank remains equal to <m>k - r + 1</m>. Hence
+            <!-- In the first subscript the sign after c_1 is worn to a single bar (PDF 77); read "=", as in the subscript on the right. -->
+            <md>(X_{p_1, p_2, \ldots, p_r})_{x_1 - c_1 = \ldots = 0} = \left(\sum_pU_{p_1, \ldots, p_r, p}u_p + \ldots\right)_{x_1 - c_1 = \ldots = 0};</md>
+            therefore
+            <md>
+                <mrow>\amp X_{p_1, p_2, \ldots, p_r}</mrow>
+                <mrow>\amp\quad = \sum_pU_{p_1, \ldots, p_r, p}u_p + \ldots + (x_1 - c_1)Y_{p_1, p_2, \ldots, p_r} \bmod (x_s - a_s, \ldots, x_n - a_n),</mrow>
+            </md>
+            and
+            <md>(x_1 - c_1)F = (x_1 - c_1)\sum D_{p_1, p_2, \ldots, p_r}Y_{p_1, p_2, \ldots, p_r} \bmod (x_s - a_s, \ldots, x_n - a_n).</md>
+            Hence, since <m>(x_s - a_s, \ldots, x_n - a_n)</m> is a module of the principal class, and <m>x_1 - c_1</m> does not contain its spread,
+            <md>F - \sum D_{p_1, p_2, \ldots, p_r}Y_{p_1, p_2, \ldots, p_r} = 0 \bmod (x_s - a_s, \ldots, x_n - a_n),</md>
+            and
+            <md>F = 0 \bmod (M, x_s - a_s, \ldots, x_n - a_n).</md>
+            Hence <m>(M, x_s - a_s, \ldots, x_n - a_n)</m> cannot contain any relevant simple module, which proves the theorem.
+        </p>
+    </section>
+
+    <!-- page 58 (PDF 78) -->
+    <!-- Original: § 54.  "Solution of Homogeneous Linear Equations" is a centred heading above the article, which has no title of its own. -->
+    <section xml:id="ch3-art-54">
+        <title>Solution of Homogeneous Linear Equations</title>
+
+        <!-- Original: italic run-in head, page 58 -->
+        <paragraphs xml:id="ch3-constant-coefficients">
+            <title>Homogeneous linear equations with constants for coefficients</title>
+
+            <p>
+                In a system of <m>r</m> independent equations with constant coefficients for <m>k</m> unknowns <m>X_1, X_2, \ldots, X_k</m> there are <m>r'</m> independent solutions, where <m>r + r' = k</m>, and the general solution is expressible in terms of the <m>r'</m> solutions. The array of the coefficients of the <m>r</m> equations and the array of the <m>r'</m> solutions together form a square array
+                <md>
+                    \left|\begin{array}{cccc}
+                    a_{11} \amp a_{12} \amp \ldots \amp a_{1k} \\
+                    \ldots \amp \ldots \amp \ldots \amp \ldots \\
+                    a_{r1} \amp a_{r2} \amp \ldots \amp a_{rk} \\
+                    \hline
+                    b_{11} \amp b_{12} \amp \ldots \amp b_{1k} \\
+                    \ldots \amp \ldots \amp \ldots \amp \ldots \\
+                    b_{r'1} \amp b_{r'2} \amp \ldots \amp b_{r'k}
+                    \end{array}\right|
+                </md>
+                and the general solution is <m>X_i = \mu_1b_{1i} + \mu_2b_{2i} + \ldots + \mu_{r'}b_{r'i}</m> <m>(i = 1, 2, \ldots, k)</m>, where <m>\mu_1, \mu_2, \ldots, \mu_{r'}</m> are arbitrary quantities.
+            </p>
+
+            <p>
+                The two arrays are called conjugate arrays; but we shall find it more convenient to call them <em>inverse</em> arrays. Their principal properties are:<mdash/>(i) the sum of the products of the elements in any row of one array with the elements in any row of the other array is zero; (ii) the determinants of one array are proportional to the complementary determinants of the other array with a rule as regards sign; (iii) the determinant of the combined arrays is not zero if the elements are real. We shall not have occasion to use either (ii) or (iii) explicitly.
+            </p>
+        </paragraphs>
+
+        <!-- Original: italic run-in head, page 58; "(H, p. 483)" follows it on the page, before the full stop -->
+        <paragraphs xml:id="ch3-polynomial-coefficients">
+            <title>Homogeneous linear equations with polynomials as coefficients</title>
+
+            <p>
+                (H<!-- XREF: references, (H) -->, p. 483). Let there be <m>r</m> independent equations, viz.
+                <md>
+                    <mrow>u_1X_1 + u_2X_2 + \ldots + u_kX_k \amp= 0,</mrow>
+                    <mrow>v_1X_1 + v_2X_2 + \ldots + v_kX_k \amp= 0, \text{ etc.}</mrow>
+                </md>
+                Then there is an array of solutions
+                <md>
+                    \begin{vmatrix}
+                    f_{11}, \amp f_{12}, \amp \ldots, \amp f_{1k} \\
+                    f_{21}, \amp f_{22}, \amp \ldots, \amp f_{2k} \\
+                    \ldots \amp \ldots \amp \ldots \amp \ldots \\
+                    f_{l1}, \amp f_{l2}, \amp \ldots, \amp f_{lk}
+                    \end{vmatrix}
+                </md>
+                <!-- page 59 (PDF 79) -->
+                whose elements are polynomials, such that the general solution is
+                <md>X_i = A_1f_{1i} + A_2f_{2i} + \ldots + A_lf_{li} \quad (i = 1, 2, \ldots, k)</md>
+                <!-- As printed: "A_1, A_2, ..., A_k"; it should be A_l, as in the display. -->
+                where <m>A_1, A_2, \ldots, A_k</m> are arbitrary polynomials. The rows of this array are not independent.
+            </p>
+
+            <p>
+                The general case of <m>r</m> equations can be reduced to that of solving a single equation. Consider first the single equation
+                <md>F_1X_1 + F_2X_2 + \ldots + F_kX_k = 0.</md>
+                The conditions imposed by this equation on <m>X_1</m> are merely that it must be a member of the module <m>(F_2, F_3, \ldots, F_k)/(F_1)</m>. Let <m>(f_{11}, f_{21}, \ldots, f_{l'1})</m> be a basis of this module. Then the general solution for <m>X_1</m> is
+                <md>X_1 = A_1f_{11} + A_2f_{21} + \ldots + A_{l'}f_{l'1}.</md>
+                To each separate solution <m>X_1 = f_{j1}</m> there corresponds a solution <m>f_{j2}, f_{j3}, \ldots, f_{jk}</m> for <m>X_2, X_3, \ldots, X_k</m>, giving a row <m>f_{j1}, f_{j2}, \ldots, f_{jk}</m> of the array of solutions. The remaining solutions are those for which <m>X_1 = 0</m>, when the equation reduces to
+                <md>X_2F_2 + \ldots + X_kF_k = 0.</md>
+                To each solution for <m>X_2 = f_{j'2}</m> <m>(j' = l' + 1, l' + 2, \ldots, l'')</m> there corresponds a row <m>0, f_{j'2}, f_{j'3}, \ldots, f_{j'k}</m> of the array of solutions in which the first element is zero. Similarly there are rows in which the first two elements are zero, and so on. The method may give more rows altogether than are necessary. Any row of the array which can be modified by the other rows so as to become a row of zeros should be omitted.
+            </p>
+
+            <p>
+                In the case of <m>r</m> equations we eliminate <m>X_1, X_2, \ldots, X_{r-1}</m>, obtaining <m>D_{1, 2, \ldots, r}X_r + D_{1, 2, \ldots, r-1, r+1}X_{r+1} + \ldots + D_{1, 2, \ldots, r-1, k}X_k = 0</m>, and find the complete solution of this equation by the method just described. To each solution there is a unique set of values for <m>X_1, X_2, \ldots, X_{r-1}</m> which are in general polynomials. In an exceptional case the unknowns <m>X_1, X_2, \ldots, X_k</m> may be subjected to a linear substitution beforehand.
+            </p>
+        </paragraphs>
+
+        <!-- Original: italic run-in head, page 59 -->
+        <paragraphs xml:id="ch3-principal-case">
+            <title>The principal case</title>
+
+            <p>
+                The principal case is that in which the module
+                <md>
+                    \begin{pmatrix}
+                    u_1 \amp u_2 \amp \ldots \amp u_k \\
+                    v_1 \amp v_2 \amp \ldots \amp v_k \\
+                    \ldots \amp \ldots \amp \ldots \amp \ldots
+                    \end{pmatrix}
+                </md>
+                is of rank <m>k - r + 1</m>. In this case it is seen from the equation in <m>X_r, X_{r+1}, \ldots, X_k</m> above that <m>X_k</m> is a member of the module
+                <md>
+                    \begin{pmatrix}
+                    u_1 \amp u_2 \amp \ldots \amp u_{k-1} \\
+                    v_1 \amp v_2 \amp \ldots \amp v_{k-1} \\
+                    \ldots \amp \ldots \amp \ldots \amp \ldots
+                    \end{pmatrix}
+                </md>
+                <!-- page 60 (PDF 80) -->
+                by <xref ref="ch3-art-53" text="custom">§ 53</xref>, and similarly for each unknown. The complete array of solutions is therefore obtained by putting any <m>k - r - 1</m> of the unknowns equal to zero and solving for the ratios of the remaining <m>r + 1</m> unknowns. The <m>\dfrac{k!}{(r + 1)!\,(k - r - 1)!}</m> solutions found in this way are of the type
+                <md>
+                    <mrow>X_{p_1} = D_{p_2, \ldots, p_{r+1}}, X_{p_2} = -D_{p_1, p_3, \ldots, p_{r+1}}, \ldots X_{p_{r+1}} = (-1)^rD_{p_1, p_2, \ldots, p_r},</mrow>
+                    <mrow>X_{p_{r+2}} = \ldots = X_{p_k} = 0,</mrow>
+                </md>
+                where <m>p_1, p_2, \ldots, p_k</m> is any permutation of <m>1, 2, \ldots, k</m>.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: § 55.  "Noether's Theorem" is a centred heading above the article (over §§ 55-56); the article has no title of its own. -->
+    <section xml:id="ch3-art-55">
+        <title>Noether's Theorem</title>
+
+        <p>
+            Noether's <q>fundamental theorem in algebraic functions</q> (N<!-- XREF: references, (N) -->) furnishes a remarkably direct method of testing whether a given polynomial is a member of a given module or not; but it only attains complete success in its application to a module of rank <m>n</m>. A variation of the method, depending on the same principle, can be applied successfully to any module known to be primary, when the equations to its spread in the form of § 21<!-- XREF: ch2, § 21 --> have been found (M<!-- XREF: references, (M) -->, p. 88).
+        </p>
+
+        <p>
+            Noether proved that if <m>f</m>, <m>\phi</m> were any two given polynomials in two variables <m>x_1</m>, <m>x_2</m>, without common factor, then the independent linear equations satisfied identically by the coefficients of the power products of <m>x_1</m>, <m>x_2</m>, in <m>A'f + B'\phi</m>, where <m>A'</m>, <m>B'</m> are ordinary power series with undetermined coefficients, were finite and determinate; and that any polynomial <m>F</m> whose coefficients satisfied all these identical equations, when the origin was taken successively at each point of <m>(f, \phi)</m>, was a member of <m>(f, \phi)</m>. Thus the conditions which <m>F</m> has to satisfy in order to be a member of <m>(f, \phi)</m> can be collected locally, so to speak, by going to each point of <m>(f, \phi)</m> to find them. On going to a point not in <m>(f, \phi)</m> we get no conditions, for at such a point every polynomial is of the form <m>A'f + B'\phi</m>. That the conditions are necessary is evident; for if <m>F = 0 \bmod (f, \phi)</m> then <m>F</m> is of the form <m>A'f + B'\phi</m> wherever the origin is taken.
+        </p>
+
+        <p>
+            König (K<!-- XREF: references, (K) -->, p. 385) proved the theorem for the case of a module <m>(f_1, f_2, \ldots, f_n)</m> of rank <m>n</m> in <m>n</m> variables; and Lasker generalized the theorem in the Lasker-Noether theorem given below.
+        </p>
+
+        <p>
+            That the theorem is true for any module of rank <m>n</m> (not merely for a module of the principal class of rank <m>n</m>, the case proved by König) follows from the Hilbert-Netto and Lasker theorems. For,
+            <!-- page 61 (PDF 81) -->
+            by Lasker's theorem, the module is the L.C.M. of a finite number of simple modules <m>Q_1, Q_2, \ldots, Q_l</m>; and if <m>\gamma</m> is the characteristic number of <m>Q_i = (f_1, f_2, \ldots, f_h)</m> and the origin is taken at the point of <m>Q_i</m>, we have
+            <md>
+                <mrow>F \amp= P_1f_1 + P_2f_2 + \ldots + P_hf_h \text{ (where } P_1, P_2, \ldots, P_h \text{ are power series)}</mrow>
+                <mrow>\amp= X_1f_1 + X_2f_2 + \ldots + X_hf_h \bmod O^{\gamma} = 0 \bmod Q_i.</mrow>
+            </md>
+            Thus <m>F</m> contains <m>[Q_1, Q_2, \ldots, Q_l]</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 56 -->
+    <section xml:id="ch3-art-56">
+        <title>The Lasker-Noether Theorem</title>
+
+        <!-- Original: § 56, statement in italic; "(L, p. 95)" is printed after the article's title -->
+        <theorem xml:id="ch3-theorem-lasker-noether">
+            <origins><xref ref="references" text="custom">L, p. 95</xref></origins>
+            <statement>
+                <p>
+                    If
+                    <md>M = (F_1, F_2, \ldots, F_k) \text{ and } F = P_1F_1 + P_2F_2 + \ldots + P_kF_k,</md>
+                    where <m>P_1, P_2, \ldots, P_k</m> are ordinary power series, there exists a polynomial <m>\phi</m> not containing the origin such that <m>F\phi = 0 \bmod M</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Let <m>Q_1, Q_2, \ldots, Q_l</m> be the relevant primary modules into which <m>M</m> resolves, and let <m>Q_1, Q_2, \ldots, Q_{l'}</m> be those which contain the origin, and <m>Q_{l'+1}, \ldots, Q_l</m> those which do not. Then, assuming the theorem to be true, it follows that
+            <md>F = 0 \bmod [Q_1, Q_2, \ldots, Q_{l'}],</md>
+            since <m>\phi</m> cannot contain the spread of any of the modules <m>Q_1, Q_2, \ldots, Q_{l'}</m>. Conversely if <m>F = 0 \bmod [Q_1, Q_2, \ldots, Q_{l'}]</m> and <m>\phi = 0 \bmod [Q_{l'+1}, \ldots, Q_l]</m>, where <m>\phi</m> does not contain the origin, then <m>F\phi = 0 \bmod M</m>. Hence the aggregate of all polynomials <m>F</m> which are of the form
+            <md>P_1F_1 + P_2F_2 + \ldots + P_kF_k</md>
+            constitutes the module <m>[Q_1, Q_2, \ldots, Q_{l'}]</m>.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 61 -->
+        <definition xml:id="ch3-definition-noetherian">
+            <statement>
+                <p>
+                    A module which resolves into primary modules all of which contain the origin, such as the module <m>[Q_1, Q_2, \ldots, Q_{l'}]</m> above, will be called a <em>Noetherian module</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Thus a Noetherian module, like an <m>H</m>-module, ceases to be such in general when the origin is changed. Moreover an <m>H</m>-module is a particular kind of Noetherian module; for all the primary modules into which an <m>H</m>-module resolves are <m>H</m>-modules and contain the origin.
+        </p>
+
+        <p>
+            In order that a polynomial <m>F</m> may be a member of a Noetherian module <m>(F_1, F_2, \ldots, F_h)</m> it is sufficient that <m>F</m> should be of the form <m>P_1F_1 + P_2F_2 + \ldots + P_hF_h</m>.
+        </p>
+
+        <!-- Original: "Proof of the theorem." (italic run-in head), pages 61-63 -->
+        <proof xml:id="ch3-proof-lasker-noether" ref="ch3-theorem-lasker-noether">
+            <p>
+                It is evident that the theorem is true for a module of rank <m>n</m> or dimensions <m>0</m> (<xref ref="ch3-art-55" text="custom">§ 55</xref>). We shall prove the theorem for a module of dimensions <m>n - r</m> assuming it true for a module of
+                <!-- page 62 (PDF 82) -->
+                dimensions <m>n - r - 1</m>. It will be sufficient to prove the theorem for a primary module <m>Q</m> which contains the origin; for it is clear that it will then be true in general.
+            </p>
+
+            <p>
+                Let
+                <md>Q = (f_1, f_2, \ldots, f_h), \text{ and } f = P_1f_1 + P_2f_2 + \ldots + P_hf_h,</md>
+                where <m>P_1, P_2, \ldots, P_h</m> are power series. Let <m>Q_O = (f_1', f_2', \ldots, f'_{h'})</m> be the module whose members consist of all polynomials of the form of <m>f</m>, and <m>Q_P</m> the like module obtained by moving the origin to <m>P</m> (and then back to <m>O</m>). Choose a point <m>P</m> so near to <m>O</m> as to come within the range of convergency of all the power series <m>P_1, P_2, \ldots, P_h</m> for each member <m>f_i'</m> of the basis of <m>Q_O</m> when expressed in the form of <m>f</m>. Then we have <m>f_i' = 0 \bmod Q_P</m>, i.e. <m>Q_O</m> contains <m>Q_P</m>. But it does not follow that <m>Q_P</m> contains <m>Q_O</m> however near <m>P</m> may be to <m>O</m>; for <m>O</m> might be a special point of the spread of <m>Q</m>. We assume for the present that <m>O</m> is not a special point of the spread; and we choose <m>P</m> to be another point of the spread so near to <m>O</m> that <m>Q_P</m> contains <m>Q_O</m>. Then <m>Q_O = Q_P</m>.
+            </p>
+
+            <p>
+                Let <m>u</m> be a fixed arbitrarily chosen linear homogeneous polynomial, and <m>f'</m> any member of <m>Q_O</m>. Then
+                <md>f' = 0 \bmod Q_O = 0 \bmod (Q, u)_O.</md>
+                But <m>(Q, u)</m> is of <m>n - r - 1</m> dimensions; hence, assuming the general theorem as regards <m>(Q, u)</m>, there exists a polynomial <m>\phi</m> not containing <m>O</m> such that
+                <md>f'\phi = 0 \bmod (Q, u) = pu \bmod Q,</md>
+                where <m>p</m> is a polynomial. Hence, since <m>f_1', f_2', \ldots, f'_{h'}</m> are members of <m>Q_O</m>,
+                <md>f_i'\phi_i = p_iu \bmod Q \quad (i = 1, 2, \ldots, h');</md>
+                hence
+                <md>p_iu = 0 \bmod Q_O = 0 \bmod Q_P;</md>
+                but <m>u</m> does not contain <m>P</m>, and <m>\dfrac{1}{u}</m> can be expanded as a power series when <m>P</m> is taken as origin; hence
+                <md>
+                    <mrow>p_i \amp= 0 \bmod Q_P = 0 \bmod Q_O</mrow>
+                    <mrow>\amp= p_{i1}f_1' + p_{i2}f_2' + \ldots + p_{ih'}f'_{h'}.</mrow>
+                </md>
+                Hence
+                <md>f_i'\phi_i = (p_{i1}f_1' + p_{i2}f_2' + \ldots + p_{ih'}f'_{h'})u \bmod Q \quad (i = 1, 2, \ldots, h').</md>
+                Solving these <m>h'</m> equations for <m>f_1', f_2', \ldots, f'_{h'}</m> we have
+                <md>Df_i' = 0 \bmod Q,</md>
+                <!-- page 63 (PDF 83) -->
+                where
+                <md>
+                    D = \begin{vmatrix}
+                    p_{11}u - \phi_1 \amp p_{12}u \amp \ldots \amp p_{1h'}u \\
+                    p_{21}u \amp p_{22}u - \phi_2 \amp \ldots \amp p_{2h'}u \\
+                    \ldots \amp \ldots \amp \ldots \amp \ldots \\
+                    p_{h'1}u \amp p_{h'2}u \amp \ldots \amp p_{h'h'}u - \phi_{h'}
+                    \end{vmatrix}
+                    = (-1)^{h'}\phi_1\phi_2 \ldots \phi_{h'} \bmod u.
+                </md>
+                Now <m>u</m> contains the origin, but <m>\phi_1, \phi_2, \ldots, \phi_{h'}</m> and consequently <m>D</m> do not; i.e. <m>D</m> does not contain the spread of <m>Q</m>. Hence <m>f_i' = 0 \bmod Q</m>. Hence <m>Q_O</m> contains <m>Q</m>, i.e., <m>Q_O = Q</m>.
+            </p>
+
+            <p>
+                This has been proved for a non-special point <m>O</m> of <m>Q</m>. If <m>O</m> is a special point, choose <m>P</m> a non-special point of <m>Q</m> so near to <m>O</m> that <m>Q_O</m> contains <m>Q_P</m>. Then since <m>Q_P = Q</m> we have again <m>Q_O = Q</m>.
+            </p>
+        </proof>
+
+        <p>
+            The above proof only differs from the proof given by Lasker in the part relating to <m>Q_O = Q_P</m>. In this part Lasker's proof seems to be faulty.
+        </p>
+    </section>
 </chapter>
