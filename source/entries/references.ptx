@@ -1,7 +1,162 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="references" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>List of References</title>
+    <!-- page [xiii] (PDF 19) -->
     <p>
-        Not yet transcribed (printed pages xiii-xiv).
+        References to the following in the text are given by their initial letters, e.g., (<xref ref="references-l" text="custom">L, p. 51</xref>).
+        <dl width="narrow">
+            <!-- Original: (BN) -->
+            <li xml:id="references-bn">
+                <title>(BN)</title>
+                <p>
+                    A. Brill and M. Noether, <q>Ueber die algebraischen Functionen und ihre Anwendung in der Geometrie</q> (<pubtitle>Math. Ann.</pubtitle> 7 (1874), p. 269).
+                </p>
+            </li>
+            <!-- Original: (D) -->
+            <li xml:id="references-d">
+                <title>(D)</title>
+                <!-- Broken type: between 278 and 288 only the foot of the stroke is printed; read 278/288, like the three page ranges after it. -->
+                <!-- A speck stands over the "al" of "algébriques"; it is not an accent. -->
+                <p>
+                    R. Dedekind, <q>Sur la Théorie des Nombres entiers algébriques</q> (<pubtitle>Bull. Sc. Math.</pubtitle> (1) 11 (1876), p. 278/288; (2) 1 (1877), p. 17/41, 69/92, 144/164, 207/248). Also in G. Lejeune Dirichlet's <pubtitle>Vorlesungen über Zahlentheorie</pubtitle> (Brunswick, 2nd edition (1871) and 4th edition (1894)).
+                </p>
+            </li>
+            <!-- Original: (DW) -->
+            <li xml:id="references-dw">
+                <title>(DW)</title>
+                <p>
+                    R. Dedekind and H. Weber, <q>Theorie der algebraischen Functionen einer Veränderlichen</q> (<pubtitle>J. reine angew. Math.</pubtitle> 92 (1882), p. 181).
+                </p>
+            </li>
+            <!-- Original: (E) -->
+            <li xml:id="references-e">
+                <title>(E)</title>
+                <p>
+                    E. B. Elliott, <pubtitle>Algebra of Quantics</pubtitle> (Clarendon Press, 2nd ed. 1913).
+                </p>
+            </li>
+            <!-- Original: (H) -->
+            <li xml:id="references-h">
+                <title>(H)</title>
+                <p>
+                    D. Hilbert, <q>Ueber die Theorie der algebraischen Formen</q> (<pubtitle>Math. Ann.</pubtitle> 36 (1890), p. 473).
+                </p>
+            </li>
+            <!-- Original: (H_1) -->
+            <li xml:id="references-h1">
+                <title>(<m>\mathrm{H}_1</m>)</title>
+                <p>
+                    D. Hilbert, <q>Ein allgemeines Theorem über algebraische Formen</q> (<pubtitle>Math. Ann.</pubtitle> 42 (1893), p. 320), § 3<!-- XREF: Hilbert's paper in Math. Ann. 42, not in this book --> of <q>Ueber die vollen Invariantensysteme.</q>
+                </p>
+            </li>
+            <!-- Original: (K) -->
+            <li xml:id="references-k">
+                <title>(K)</title>
+                <p>
+                    J. König, <pubtitle>Einleitung in die allgemeine Theorie der algebraischen Grössen</pubtitle> (B. G. Teubner, Leipzig, 1903).
+                </p>
+            </li>
+            <!-- Original: (Kr) -->
+            <li xml:id="references-kr">
+                <title>(Kr)</title>
+                <p xml:id="references-kr-i">
+                    L. Kronecker, (i) <q>Grundzüge einer arithmetischen Theorie der algebraischen Grössen</q> (<pubtitle>J. reine angew. Math.</pubtitle> 92 (1882), p. 1). Also expounded with additions in (<xref ref="references-k" text="custom">K</xref>) especially in Chap. IX<!-- XREF: König's Einleitung, not in this book -->.
+                </p>
+                <p xml:id="references-kr-ii">
+                    (ii) <q>Zur Theorie der Formen höherer Stufen</q> (<pubtitle>Sitz. Akad. d. Wiss. zu Berlin</pubtitle>, 37 (1883), p. 957).
+                </p>
+            </li>
+            <!-- Original: (L) -->
+            <li xml:id="references-l">
+                <title>(L)</title>
+                <!-- A blot joins the "u" and "r" of "Zur", and the bracket before 1905 is nearly worn away. -->
+                <p>
+                    E. Lasker, <q>Zur Theorie der Moduln und Ideale</q> (<pubtitle>Math. Ann.</pubtitle> 60 (1905), p. 20).
+                </p>
+            </li>
+            <!-- Original: (M) -->
+            <li xml:id="references-m">
+                <title>(M)</title>
+                <p>
+                    F. S. Macaulay, <q>On the Resolution of a given Modular System into Primary Systems</q> (<pubtitle>Math. Ann.</pubtitle> 74 (1913), p. 66).
+                </p>
+            </li>
+            <!-- Original: (M_1) -->
+            <li xml:id="references-m1">
+                <title>(<m>\mathrm{M}_1</m>)</title>
+                <p>
+                    F. S. Macaulay, <q>The Theorem of Residuation</q> (<pubtitle>Proc. Lond. Math. Soc.</pubtitle> (1) 31 (1900), p. 381).
+                </p>
+            </li>
+            <!-- Original: (M_2) -->
+            <li xml:id="references-m2">
+                <title>(<m>\mathrm{M}_2</m>)</title>
+                <p>
+                    F. S. Macaulay, <q>Some Formulae in Elimination</q> (<pubtitle>Proc. Lond. Math. Soc.</pubtitle> (1) 35 (1903), p. 3).
+                </p>
+            </li>
+            <!-- page xiv (PDF 20) -->
+            <!-- Original: (M_3) -->
+            <li xml:id="references-m3">
+                <title>(<m>\mathrm{M}_3</m>)</title>
+                <p>
+                    F. S. Macaulay, <q>On a Method of dealing with the Intersections of Plane Curves</q> (<pubtitle>Trans. Am. Math. Soc.</pubtitle> 5 (1904), p. 385).
+                </p>
+            </li>
+            <!-- Original: (Mo) -->
+            <li xml:id="references-mo">
+                <title>(Mo)</title>
+                <p>
+                    E. H. Moore, <q>The decomposition of modular systems of rank <m>n</m> in <m>n</m> variables</q> (<pubtitle>Bull. Am. Math. Soc.</pubtitle> (2) 3 (1897), p. 372).
+                </p>
+            </li>
+            <!-- Original: (N) -->
+            <li xml:id="references-n">
+                <title>(N)</title>
+                <p>
+                    M. Noether, <q>Ueber einen Satz aus der Theorie der algebraischen Functionen</q> (<pubtitle>Math. Ann.</pubtitle> 6 (1873), p. 351).
+                </p>
+            </li>
+            <!-- Original: (Ne) -->
+            <li xml:id="references-ne">
+                <title>(Ne)</title>
+                <p>
+                    E. Netto, <q>Zur Theorie der Elimination</q> (<pubtitle>Acta Math.</pubtitle> 7 (1886), p. 101).
+                </p>
+            </li>
+            <!-- Original: (S) -->
+            <li xml:id="references-s">
+                <title>(S)</title>
+                <p>
+                    C. A. Scott, <q>On a Method for dealing with the Intersections of Plane Curves</q> (<pubtitle>Trans. Am. Math. Soc.</pubtitle> 3 (1902), p. 216).
+                </p>
+            </li>
+            <!-- Original: (Sa) -->
+            <li xml:id="references-sa">
+                <title>(Sa)</title>
+                <!-- The closing quotation mark after "Equations" shows only one of its two commas; the opening mark is double. -->
+                <p>
+                    G. Salmon, <q>On the order of Restricted Systems of Equations</q> (<pubtitle>Modern Higher Algebra</pubtitle>, Dublin, 4th ed. (1885), Lesson XIX).
+                </p>
+            </li>
+            <!-- Original: (W_1) -->
+            <li xml:id="references-w1">
+                <title>(<m>\mathrm{W}_1</m>)</title>
+                <p>
+                    <pubtitle>Encyklopädie der Mathematischen Wissenschaften</pubtitle> (Teubner, Leipzig, Teil I, Bd. I, Heft 3 (1899), p. 283). G. Landsberg, <q>Algebraische Gebilde, etc.</q>
+                </p>
+            </li>
+            <!-- Original: (W_2) -->
+            <li xml:id="references-w2">
+                <title>(<m>\mathrm{W}_2</m>)</title>
+                <p>
+                    <pubtitle>Encyclopédie des Sciences Mathématiques</pubtitle> (Gauthier-Villars, Paris, Tome I, Vol. 2, Fasc. 2, 3 (1910, 11), p. 233). J. Hadamard and J. Kürschak, <q>Propriétés générales des corps, etc.</q>
+                </p>
+                <!-- As printed: "snbject", with a turned letter; it should be "subject". -->
+                <p>
+                    This account of the theory is founded upon that of G. Landsberg but is much fuller both in snbject matter and references.
+                </p>
+            </li>
+        </dl>
     </p>
 </preface>
