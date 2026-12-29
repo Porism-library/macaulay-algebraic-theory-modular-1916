@@ -1,0 +1,32 @@
+entry: ch4
+decisions:
+  - pdf_page: 86
+    where: "§ 58, paragraph 'The theorem can be applied to any module ...', '(F_1, F_2, ..., F_r) is an H-basis'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At 300 dpi the mark after F_1 is a comma whose tail has not printed (a battered comma in a list of separators), not a full stop; the comma stands."
+  - pdf_page: 88
+    where: "§ 58, paragraph 'This diagram or scheme ...', 'The ease with which it can be conceived mentally'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints 'The ease with which it can be conceived mentally'; 'ease' is the right word here, not OCR damage for 'case'."
+  - pdf_page: 89
+    where: "end of § 59, 'The system inverse to (x_1, x_2, ..., x_n) has only one member'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The same broken comma as on PDF 86 (already listed in notes.md as a broken comma); the comma stands."
+  - pdf_page: 105
+    where: "§ 76, 'so that μ − Σh ⩾ μ − α, Σh ⩽ α = α, and h = 1'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "The archive photograph (zooms p105-sumh-line, p105-sumh-close) settles what is printed: 'Σh ⩽ α = α', with nothing faint or broken. The relation sign opens to the right like a less-than sign. It is the mirror image of the ⩾ in 'μ − Σh ⩾ μ − α' on the same line (p105-geq-example) and in 'Q″ ⩾ μ − α' above it (p105-geq-alpha-q). Both letters after it are the same italic α as in 'μ − α' (p105-alpha-examples, p105-geq-alpha-q). The '=' has the same two bars as the one in 'h = 1' (p105-eq-example). So the transcription matches the page. That this is a slip, and which correction is meant, rests on the mathematics alone, not on the print. More than one correction fits ('Σh ⩽ α, Σh = α', 'Σh ⩽ α = Σ1', or just 'Σh = α'), so it is not corrected. The text stays as printed, with its comment. Someone must decide whether to correct it, and to what."
+    reading: 1
+    reader_note: 'The original prints $\sum h \leqslant \alpha = \alpha$, which is evidently a slip. The argument needs $\sum h \leqslant \alpha$ together with $\sum h \geqslant \alpha$, since each of the $\alpha$ numbers $h$ is at least $1$, so that $\sum h = \alpha$ and every $h = 1$.'
+summary: "Of four findings, three were rejected: 'ease' is the right word, and the two 'full stops' after F_1 and x_1 are broken commas. The slip 'Σh ⩽ α = α' on PDF 105 stays as printed, as a question with a reader note, because more than one correction would fit."
