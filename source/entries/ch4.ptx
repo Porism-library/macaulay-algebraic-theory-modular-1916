@@ -38,7 +38,7 @@
         <definition xml:id="ch4-definition-inverse-array">
             <statement>
                 <p>
-                    The array inverse (§ 54<!-- XREF: ch3, § 54 -->) to the dialytic array of <m>M</m> for degree <m>t</m> is called the <em>inverse array</em> of <m>M</m> for degree <m>t</m>.
+                    The array inverse (<xref ref="ch3-art-54" text="custom">§ 54</xref>) to the dialytic array of <m>M</m> for degree <m>t</m> is called the <em>inverse array</em> of <m>M</m> for degree <m>t</m>.
                 </p>
             </statement>
         </definition>
@@ -125,7 +125,7 @@
             <md>
                 N(r, t) = N(r - 1, t) + \rho,
             </md>
-            where <m>\rho</m> is the number of polynomials <m>\omega_1F_r, \omega_2F_r, \ldots, \omega_\rho F_r</m> of degree <m>t</m> of which no linear combination is a member of <m>(F_1, F_2, \ldots, F_{r-1})</m>, or the number of power products <m>\omega_1, \omega_2, \ldots, \omega_\rho</m> of degree <m>t - l_r</m> of which no linear combination is a member of <m>(F_1, F_2, \ldots, F_{r-1})</m>, § 48<!-- XREF: ch3, § 48 -->. Hence
+            where <m>\rho</m> is the number of polynomials <m>\omega_1F_r, \omega_2F_r, \ldots, \omega_\rho F_r</m> of degree <m>t</m> of which no linear combination is a member of <m>(F_1, F_2, \ldots, F_{r-1})</m>, or the number of power products <m>\omega_1, \omega_2, \ldots, \omega_\rho</m> of degree <m>t - l_r</m> of which no linear combination is a member of <m>(F_1, F_2, \ldots, F_{r-1})</m>, <xref ref="ch3-art-48" text="custom">§ 48</xref>. Hence
             <md>
                 <mrow>\rho + N(r - 1, t - l_r) \amp = \text{number of power products of degree } t - l_r</mrow>
                 <mrow>\amp = \text{coefficient of } x^t \text{ in } x^{l_r}(1 - x)^{-n};</mrow>
@@ -154,7 +154,7 @@
         </p>
 
         <p>
-            The theorem can be applied to any module <m>(F_1, F_2, \ldots, F_r)</m> of rank <m>r</m> if <m>(F_1, F_2, \ldots, F_r)</m> is an <m>H</m>-basis, i.e. if the <m>H</m>-module determined by the terms of highest degree in <m>F_1, F_2, \ldots, F_r</m> is of rank <m>r</m> (§ 49<!-- XREF: ch3, § 49 -->). In this case <em>the number of independent modular equations for degree <m>t</m> is the coefficient of <m>x^t</m> in</em> <m>(1 - x^{l_1}) \ldots (1 - x^{l_r})(1 - x)^{-n-1}</m>. An important particular case is the following:
+            The theorem can be applied to any module <m>(F_1, F_2, \ldots, F_r)</m> of rank <m>r</m> if <m>(F_1, F_2, \ldots, F_r)</m> is an <m>H</m>-basis, i.e. if the <m>H</m>-module determined by the terms of highest degree in <m>F_1, F_2, \ldots, F_r</m> is of rank <m>r</m> (<xref ref="ch3-art-49" text="custom">§ 49</xref>). In this case <em>the number of independent modular equations for degree <m>t</m> is the coefficient of <m>x^t</m> in</em> <m>(1 - x^{l_1}) \ldots (1 - x^{l_r})(1 - x)^{-n-1}</m>. An important particular case is the following:
         </p>
 
         <!-- Original: theorem without a heading, statement in italic, page 66 -->
@@ -545,7 +545,7 @@
         </p>
 
         <p>
-            The object of the diagram is merely to exhibit the whole system of Noetherian equations, which it evidently does. If <m>F</m> is a polynomial for which all the Noetherian equations for degree <m>t</m> are satisfied, then, up to and inclusive of its terms of degree <m>t</m>, <m>F</m> is a linear combination of members of the module of underdegree <m>\leqslant t</m>, i.e. <m>F</m> is expressible as far as degree <m>t</m> in the form <m>X_1F_1 + X_2F_2 + \ldots + X_kF_k</m>, where <m>X_1, X_2, \ldots, X_k</m> are polynomials, and <m>F = 0 \bmod (M, O^{t+1})</m>. Consequently if <m>F</m> satisfies the whole system of Noetherian equations it is of the form <m>P_1F_1 + P_2F_2 + \ldots + P_kF_k</m>, where <m>P_1, P_2, \ldots, P_k</m> are power series. Hence <m>FF_0 = 0 \bmod M</m>, where <m>F_0</m> has a non-vanishing constant term (§ 56<!-- XREF: ch3, § 56 -->); and, if <m>M</m> is a Noetherian module, <m>F = 0 \bmod M</m>.
+            The object of the diagram is merely to exhibit the whole system of Noetherian equations, which it evidently does. If <m>F</m> is a polynomial for which all the Noetherian equations for degree <m>t</m> are satisfied, then, up to and inclusive of its terms of degree <m>t</m>, <m>F</m> is a linear combination of members of the module of underdegree <m>\leqslant t</m>, i.e. <m>F</m> is expressible as far as degree <m>t</m> in the form <m>X_1F_1 + X_2F_2 + \ldots + X_kF_k</m>, where <m>X_1, X_2, \ldots, X_k</m> are polynomials, and <m>F = 0 \bmod (M, O^{t+1})</m>. Consequently if <m>F</m> satisfies the whole system of Noetherian equations it is of the form <m>P_1F_1 + P_2F_2 + \ldots + P_kF_k</m>, where <m>P_1, P_2, \ldots, P_k</m> are power series. Hence <m>FF_0 = 0 \bmod M</m>, where <m>F_0</m> has a non-vanishing constant term (<xref ref="ch3-art-56" text="custom">§ 56</xref>); and, if <m>M</m> is a Noetherian module, <m>F = 0 \bmod M</m>.
         </p>
 
         <!-- Original: theorem without a heading, statement in italic, page 75; it stands in the same paragraph as the text before it -->
@@ -637,7 +637,7 @@
             </p>
 
             <p>
-                Consider now the general case. Let <m>F_1', F_2', \ldots, F_n'</m> be <m>n</m> polynomials whose coefficients are arbitrary except that they satisfy the <m>N</m> equations of <m>Q</m>. Then <m>(F_1, F_2, \ldots, F_n)</m> and <m>(F_1', F_2', \ldots, F_n')</m> have the same simple module <m>Q</m> at the origin, and the same <m>N</m>. It can be proved also that they have the same <m>C</m>. By the Lasker-Noether theorem (§ 56<!-- XREF: ch3, § 56 -->), since <m>(F_1, F_2, \ldots, F_n)</m> and <m>(F_1', F_2', \ldots, F_n')</m> have the same Noetherian equations, there exist polynomials <m>\phi_1, \phi_2, \ldots, \phi_n</m> and <m>\phi_1', \phi_2', \ldots, \phi_n'</m>, none of which vanish at the origin, such that
+                Consider now the general case. Let <m>F_1', F_2', \ldots, F_n'</m> be <m>n</m> polynomials whose coefficients are arbitrary except that they satisfy the <m>N</m> equations of <m>Q</m>. Then <m>(F_1, F_2, \ldots, F_n)</m> and <m>(F_1', F_2', \ldots, F_n')</m> have the same simple module <m>Q</m> at the origin, and the same <m>N</m>. It can be proved also that they have the same <m>C</m>. By the Lasker-Noether theorem (<xref ref="ch3-art-56" text="custom">§ 56</xref>), since <m>(F_1, F_2, \ldots, F_n)</m> and <m>(F_1', F_2', \ldots, F_n')</m> have the same Noetherian equations, there exist polynomials <m>\phi_1, \phi_2, \ldots, \phi_n</m> and <m>\phi_1', \phi_2', \ldots, \phi_n'</m>, none of which vanish at the origin, such that
                 <md>
                     \phi_iF_i = 0 \bmod (F_1', F_2', \ldots, F_n') \quad \text{and} \quad \phi_i'F_i' = 0 \bmod (F_1, F_2, \ldots, F_n).
                 </md>
@@ -764,7 +764,7 @@
             </theorem>
 
             <p>
-                Take the origin at the point of <m>Q</m>. Then the modular equations of <m>Q</m> are Noetherian, and the characteristic number <m>\gamma</m> of <m>Q</m> is <m>1</m> more than the absolute degree of the highest modular equation. Also since <m>Q</m> is of the principal Noetherian class it is the whole Noetherian module contained in a certain module <m>M = (F_1, F_2, \ldots, F_n)</m> of rank <m>n</m>. By choosing the degrees <m>l_1, l_2, \ldots, l_n</m> of <m>F_1, F_2, \ldots, F_n</m> to be <m>\geqslant \gamma</m> we may assume <m>(F_1, F_2, \ldots, F_n)</m> to be an <m>H</m>-basis of <m>M</m> (§ 49<!-- XREF: ch3, § 49 -->).
+                Take the origin at the point of <m>Q</m>. Then the modular equations of <m>Q</m> are Noetherian, and the characteristic number <m>\gamma</m> of <m>Q</m> is <m>1</m> more than the absolute degree of the highest modular equation. Also since <m>Q</m> is of the principal Noetherian class it is the whole Noetherian module contained in a certain module <m>M = (F_1, F_2, \ldots, F_n)</m> of rank <m>n</m>. By choosing the degrees <m>l_1, l_2, \ldots, l_n</m> of <m>F_1, F_2, \ldots, F_n</m> to be <m>\geqslant \gamma</m> we may assume <m>(F_1, F_2, \ldots, F_n)</m> to be an <m>H</m>-basis of <m>M</m> (<xref ref="ch3-art-49" text="custom">§ 49</xref>).
             </p>
 
             <p>
@@ -819,7 +819,7 @@
             </p>
 
             <p>
-                Since <m>x_1 - a_i</m> contains the spread of <m>[E_i]</m>, <m>(x_1 - a_i)^{\gamma_i}</m> is a member of the module <m>[E_i]</m>, § 32<!-- XREF: ch3, § 32 -->, and <m>(x_1 - a_i)^{\gamma_i} \derivate E_i</m> vanishes identically (<xref ref="ch4-art-61" text="custom">§ 61</xref>). Hence from the equation <m>E_1 + E_2 + \ldots + E_\alpha = 0</m> we have
+                Since <m>x_1 - a_i</m> contains the spread of <m>[E_i]</m>, <m>(x_1 - a_i)^{\gamma_i}</m> is a member of the module <m>[E_i]</m>, <xref ref="ch3-art-32" text="custom">§ 32</xref>, and <m>(x_1 - a_i)^{\gamma_i} \derivate E_i</m> vanishes identically (<xref ref="ch4-art-61" text="custom">§ 61</xref>). Hence from the equation <m>E_1 + E_2 + \ldots + E_\alpha = 0</m> we have
                 <md>
                     (x_1 - a_2)^{\gamma_2}(x_1 - a_3)^{\gamma_3}\ldots(x_1 - a_\alpha)^{\gamma_\alpha} \derivate E_1 = 0.
                 </md>
@@ -879,7 +879,7 @@
             </p>
 
             <p>
-                It is true in general for unmixed modules of the same rank that if <m>M</m> is a principal system containing <m>M'</m>, and <m>M/M' = M''</m>, then <m>M', M''</m> are mutually residual with respect to <m>M</m> (cf. § 24, Ex. ii<!-- XREF: ch3, § 24, Ex. ii -->).
+                It is true in general for unmixed modules of the same rank that if <m>M</m> is a principal system containing <m>M'</m>, and <m>M/M' = M''</m>, then <m>M', M''</m> are mutually residual with respect to <m>M</m> (cf. <xref ref="ch3-art-24" text="custom">§ 24</xref>, Ex. ii).
             </p>
 
             <p>
@@ -1054,7 +1054,7 @@
 
             <!-- page 86 (PDF 106) -->
             <p>
-                By treating any <m>H</m>-module <m>M</m> of rank <m>r</m> (whether mixed or unmixed) as a module <m>M^{(r)}</m> in <m>r</m> variables <m>x_1, x_2, \ldots, x_r</m> it will resolve into simple modules and have only a finite number of modular equations, viz. a number <m>\mu</m> equal to the sum of the multiplicities of its simple modules. The unknowns in the modular equations will be represented by negative power products of <m>x_1, x_2, \ldots, x_r</m> while the coefficients will be whole functions of the parameters <m>x_{r+1}, \ldots, x_n</m>. The module determined by these modular equations will be unmixed, viz. the L.C.M. of all the primary modules of <m>M</m> of rank <m>r</m> (§ 43<!-- XREF: ch3, § 43 -->); and will be the module <m>M</m> itself if <m>M</m> is unmixed. We proceed to discuss these equations and shall call them the <em><m>r</m>-dimensional modular equations</em> of <m>M</m> (or the modular equations of <m>M^{(r)}</m>) since they are obtained by regarding the module <m>M</m> as a module <m>M^{(r)}</m> in space of <m>r</m> dimensions. <m>M^{(r)}</m> is not an <m>H</m>-module.
+                By treating any <m>H</m>-module <m>M</m> of rank <m>r</m> (whether mixed or unmixed) as a module <m>M^{(r)}</m> in <m>r</m> variables <m>x_1, x_2, \ldots, x_r</m> it will resolve into simple modules and have only a finite number of modular equations, viz. a number <m>\mu</m> equal to the sum of the multiplicities of its simple modules. The unknowns in the modular equations will be represented by negative power products of <m>x_1, x_2, \ldots, x_r</m> while the coefficients will be whole functions of the parameters <m>x_{r+1}, \ldots, x_n</m>. The module determined by these modular equations will be unmixed, viz. the L.C.M. of all the primary modules of <m>M</m> of rank <m>r</m> (<xref ref="ch3-art-43" text="custom">§ 43</xref>); and will be the module <m>M</m> itself if <m>M</m> is unmixed. We proceed to discuss these equations and shall call them the <em><m>r</m>-dimensional modular equations</em> of <m>M</m> (or the modular equations of <m>M^{(r)}</m>) since they are obtained by regarding the module <m>M</m> as a module <m>M^{(r)}</m> in space of <m>r</m> dimensions. <m>M^{(r)}</m> is not an <m>H</m>-module.
             </p>
 
             <!-- Original: bold run-in head "The dialytic array of M^(r).", page 86 -->
@@ -1228,7 +1228,7 @@
             </theorem>
 
             <p>
-                Since <m>M</m> is unmixed every whole member of <m>M^{(r)}</m> is a member of <m>M</m> (§ 43<!-- XREF: ch3, § 43 -->). Also, since <m>R = 1</m>, there is an inverse array of <m>M^{(r)}</m> each of whose compartments consists of independent rows in which all the elements are pure constants. Hence there is a corresponding dialytic array having the same property. From this it follows that <m>M</m> is perfect (<xref ref="ch4-art-77" text="custom">§ 77</xref>).
+                Since <m>M</m> is unmixed every whole member of <m>M^{(r)}</m> is a member of <m>M</m> (<xref ref="ch3-art-43" text="custom">§ 43</xref>). Also, since <m>R = 1</m>, there is an inverse array of <m>M^{(r)}</m> each of whose compartments consists of independent rows in which all the elements are pure constants. Hence there is a corresponding dialytic array having the same property. From this it follows that <m>M</m> is perfect (<xref ref="ch4-art-77" text="custom">§ 77</xref>).
             </p>
         </subsection>
 
@@ -1324,7 +1324,7 @@
             <title>Modular equations of an <m>H</m>-module of the principal class</title>
 
             <p>
-                In the case of an <m>H</m>-module <m>(F_1, F_2, \ldots, F_r)</m> of rank <m>r</m> <xref ref="ch4-eq-system-c" text="custom">(C)</xref> is a principal system (<xref ref="ch4-art-71" text="custom">§ 71</xref>); and <m>R = 1</m>, since <m>(F_1, F_2, \ldots, F_r)</m> is an <m>H</m>-basis of <m>M^{(r)}</m> (§ 49<!-- XREF: ch3, § 49 -->). Also, if <m>F_1, F_2, \ldots, F_r</m> are of degrees <m>l_1, l_2, \ldots, l_r</m>, a complete set of remainders for <m>M^{(r)}</m> consists of the <m>l_1l_2\ldots l_r</m> factors of <m>x_1^{l_1-1}x_2^{l_2-1}\ldots x_r^{l_r-1}</m>, since this is a complete set of remainders for <m>(x_1^{l_1}, x_2^{l_2}, \ldots, x_r^{l_r})</m>, cf. <xref ref="ch4-art-58" text="custom">§ 58</xref>. Hence the system <xref ref="ch4-eq-system-b" text="custom">(B)</xref> for <m>M</m> consists of the single equation
+                In the case of an <m>H</m>-module <m>(F_1, F_2, \ldots, F_r)</m> of rank <m>r</m> <xref ref="ch4-eq-system-c" text="custom">(C)</xref> is a principal system (<xref ref="ch4-art-71" text="custom">§ 71</xref>); and <m>R = 1</m>, since <m>(F_1, F_2, \ldots, F_r)</m> is an <m>H</m>-basis of <m>M^{(r)}</m> (<xref ref="ch3-art-49" text="custom">§ 49</xref>). Also, if <m>F_1, F_2, \ldots, F_r</m> are of degrees <m>l_1, l_2, \ldots, l_r</m>, a complete set of remainders for <m>M^{(r)}</m> consists of the <m>l_1l_2\ldots l_r</m> factors of <m>x_1^{l_1-1}x_2^{l_2-1}\ldots x_r^{l_r-1}</m>, since this is a complete set of remainders for <m>(x_1^{l_1}, x_2^{l_2}, \ldots, x_r^{l_r})</m>, cf. <xref ref="ch4-art-58" text="custom">§ 58</xref>. Hence the system <xref ref="ch4-eq-system-b" text="custom">(B)</xref> for <m>M</m> consists of the single equation
                 <!-- Original: (4), page 92 -->
                 <md number="yes" xml:id="ch4-eq-principal-class-r-dimensional">
                     (x_1^{l_1-1}\ldots x_r^{l_r-1})^{-1} = \sum^\infty R_{p_1,p_2,\ldots,p_r}(x_1^{p_1}x_2^{p_2}\ldots x_r^{p_r})^{-1}
@@ -1548,7 +1548,7 @@
             <theorem xml:id="ch4-theorem-principal-class-perfect">
                 <statement>
                     <p>
-                        An <m>H</m>-module of the principal class is perfect (§ 49<!-- XREF: ch3, § 49 -->).
+                        An <m>H</m>-module of the principal class is perfect (<xref ref="ch3-art-49" text="custom">§ 49</xref>).
                     </p>
                 </statement>
             </theorem>
@@ -1563,7 +1563,7 @@
             </theorem>
 
             <p>
-                For example, the module <m>(x_1^2, x_2 + x_1x_3)</m> whose <m>H</m>-basis is <m>(x_1^2, x_1x_2, x_2^2, x_2 + x_1x_3)</m>, § 38<!-- XREF: ch3, § 38 -->, is not perfect since <m>x_2 + x_1x_3</m> is of less degree in <m>x_1, x_2</m> than in <m>x_1, x_2, x_3</m>.
+                For example, the module <m>(x_1^2, x_2 + x_1x_3)</m> whose <m>H</m>-basis is <m>(x_1^2, x_1x_2, x_2^2, x_2 + x_1x_3)</m>, <xref ref="ch3-art-38" text="custom">§ 38</xref>, is not perfect since <m>x_2 + x_1x_3</m> is of less degree in <m>x_1, x_2</m> than in <m>x_1, x_2, x_3</m>.
             </p>
 
             <!-- Original: theorem without a heading, statement in italic, page 98; the text runs on in the same paragraph -->

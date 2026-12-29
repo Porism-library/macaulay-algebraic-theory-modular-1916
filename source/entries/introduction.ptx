@@ -57,7 +57,7 @@
     <theorem xml:id="introduction-theorem-finite-basis">
         <statement>
             <p>
-                Every module of polynomials has a basis consisting of a finite number of members (Hilbert's theorem, § 37<!-- XREF: ch3, § 37 -->).
+                Every module of polynomials has a basis consisting of a finite number of members (Hilbert's theorem, <xref ref="ch3-art-37" text="custom">§ 37</xref>).
             </p>
         </statement>
     </theorem>

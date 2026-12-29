@@ -295,7 +295,7 @@
         <p>
             That this module is prime follows from the fact that no product of two
             <!-- page 34 (PDF 54) -->
-            polynomials can contain the spread without one of them containing it (§ 22<!-- XREF: ch2, § 22 -->) and the module; and the same is true if for polynomials we write modules.
+            polynomials can contain the spread without one of them containing it (<xref ref="ch2-art-22" text="custom">§ 22</xref>) and the module; and the same is true if for polynomials we write modules.
         </p>
 
         <p>
@@ -349,7 +349,7 @@
 
         <!-- page 35 (PDF 55) -->
         <p>
-            Let <m>M = (F_1, F_2, \ldots, F_k)</m> be any prime module of rank <m>r</m>. It will be sufficient to prove that every polynomial which contains the spread of <m>M</m> contains the module <m>M</m>. The first complete partial <m>u</m>-resolvent of <m>M</m> other than <m>1</m> will be a power <m>R_u^m</m> of an irreducible polynomial <m>R_u</m> in <m>x, x_{r+1}, \ldots, x_n</m>. Also the complete <m>u</m>-resolvent is a member of <m>(f_1, f_2, \ldots, f_k)</m>, § 18<!-- XREF: ch2, § 18 -->, which is prime; and every factor except <m>R_u^m</m> is of too high rank to contain the spread of <m>(f_1, f_2, \ldots, f_k)</m>. Hence <m>R_u^m</m>, and therefore <m>R_u</m> itself, is a member of <m>(f_1, f_2, \ldots, f_k)</m>. Hence <m>(R_u)_{x = u_1x_1 + \ldots + u_nx_n}</m> is a member of <m>M</m>, and also the whole coefficient of any power product of <m>u_1, u_2, \ldots, u_n</m> in <m>(R_u)_{x = u_1x_1 + \ldots + u_nx_n}</m>. We have proved (§ 21<!-- XREF: ch2, § 21 -->) that
+            Let <m>M = (F_1, F_2, \ldots, F_k)</m> be any prime module of rank <m>r</m>. It will be sufficient to prove that every polynomial which contains the spread of <m>M</m> contains the module <m>M</m>. The first complete partial <m>u</m>-resolvent of <m>M</m> other than <m>1</m> will be a power <m>R_u^m</m> of an irreducible polynomial <m>R_u</m> in <m>x, x_{r+1}, \ldots, x_n</m>. Also the complete <m>u</m>-resolvent is a member of <m>(f_1, f_2, \ldots, f_k)</m>, <xref ref="ch2-art-18" text="custom">§ 18</xref>, which is prime; and every factor except <m>R_u^m</m> is of too high rank to contain the spread of <m>(f_1, f_2, \ldots, f_k)</m>. Hence <m>R_u^m</m>, and therefore <m>R_u</m> itself, is a member of <m>(f_1, f_2, \ldots, f_k)</m>. Hence <m>(R_u)_{x = u_1x_1 + \ldots + u_nx_n}</m> is a member of <m>M</m>, and also the whole coefficient of any power product of <m>u_1, u_2, \ldots, u_n</m> in <m>(R_u)_{x = u_1x_1 + \ldots + u_nx_n}</m>. We have proved (<xref ref="ch2-art-21" text="custom">§ 21</xref>) that
             <md>(R_u)_{x = u_1x_1 + \ldots + u_nx_n} = \ldots + u_r^{d-1}(u_1\psi_1 + \ldots + u_{r-1}\psi_{r-1}) + u_r^d\phi,</md>
             where <m>\psi_1 = x_1\phi' - \phi_1, \ldots, \psi_{r-1} = x_{r-1}\phi' - \phi_{r-1}</m>. Hence <m>\psi_1, \ldots, \psi_{r-1}, \phi</m> are all members of <m>M</m>.
         </p>
@@ -660,7 +660,7 @@
         <p>
             Again, since <m>FF' = 0 \bmod M</m>, <m>F</m> contains <m>C_i</m>, and <m>M_i</m> contains <m>C_i</m>. Now, if <m>F_u</m> is the complete <m>u</m>-resolvent of <m>M</m>,
             <md>(F_u)_{x = u_1x_1 + \ldots + u_nx_n} = 0 \bmod M,</md>
-            while <m>(R_i^{m_i})_{x = u_1x_1 + \ldots + u_nx_n}</m> is the only factor of <m>(F_u)_{x = u_1x_1 + \ldots + u_nx_n}</m> which contains <m>C_i</m>. Hence <m>(R_i^{m_i})_{x = u_1x_1 + \ldots + u_nx_n} = 0 \bmod M_i</m>. But the polynomial <m>(R_i)_{x = u_1x_1 + \ldots + u_nx_n}</m> does not vanish identically (i.e. irrespective of <m>u_1, u_2, \ldots, u_n</m>) for any point outside <m>C_i</m> (§ 21<!-- XREF: ch2, § 21 -->); hence <m>M_i</m> contains no point outside <m>C_i</m>, i.e. <m>C_i</m> is the spread of <m>M_i</m>.
+            while <m>(R_i^{m_i})_{x = u_1x_1 + \ldots + u_nx_n}</m> is the only factor of <m>(F_u)_{x = u_1x_1 + \ldots + u_nx_n}</m> which contains <m>C_i</m>. Hence <m>(R_i^{m_i})_{x = u_1x_1 + \ldots + u_nx_n} = 0 \bmod M_i</m>. But the polynomial <m>(R_i)_{x = u_1x_1 + \ldots + u_nx_n}</m> does not vanish identically (i.e. irrespective of <m>u_1, u_2, \ldots, u_n</m>) for any point outside <m>C_i</m> (<xref ref="ch2-art-21" text="custom">§ 21</xref>); hence <m>M_i</m> contains no point outside <m>C_i</m>, i.e. <m>C_i</m> is the spread of <m>M_i</m>.
         </p>
 
         <p>
@@ -748,7 +748,7 @@
             </p>
 
             <p>
-                A primary module <m>Q</m> has a certain <em>multiplicity</em> (§ 68<!-- XREF: ch4, § 68 -->). To a given primary module <m>Q^{(\mu)}</m> of multiplicity <m>\mu</m> corresponds a series of primary modules <m>Q^{(1)}, Q^{(2)}, \ldots, Q^{(\mu)}</m> of multiplicities <m>1, 2, \ldots, \mu</m> all having the same spread as <m>Q^{(\mu)}</m> and such that <m>Q^{(p)}</m> contains <m>Q^{(p-1)}</m> and is contained in <m>Q^{(p+1)}</m>. <m>Q^{(1)}</m> is the prime module determined by the spread of <m>Q^{(\mu)}</m> and is unique; but the intermediate modules <m>Q^{(2)}, Q^{(3)}, \ldots, Q^{(\mu-1)}</m> are to a great extent indeterminate (M<!-- XREF: references, (M) -->, p. 89). Thus <m>Q^{(1)}, Q^{(2)}, \ldots, Q^{(\mu)}</m> may be regarded as successive stages in constructing <m>Q^{(\mu)}</m>. <em>Two primary modules with the same spread and the same multiplicity such that one contains the other must be the same module.</em>
+                A primary module <m>Q</m> has a certain <em>multiplicity</em> (<xref ref="ch4-art-68" text="custom">§ 68</xref>). To a given primary module <m>Q^{(\mu)}</m> of multiplicity <m>\mu</m> corresponds a series of primary modules <m>Q^{(1)}, Q^{(2)}, \ldots, Q^{(\mu)}</m> of multiplicities <m>1, 2, \ldots, \mu</m> all having the same spread as <m>Q^{(\mu)}</m> and such that <m>Q^{(p)}</m> contains <m>Q^{(p-1)}</m> and is contained in <m>Q^{(p+1)}</m>. <m>Q^{(1)}</m> is the prime module determined by the spread of <m>Q^{(\mu)}</m> and is unique; but the intermediate modules <m>Q^{(2)}, Q^{(3)}, \ldots, Q^{(\mu-1)}</m> are to a great extent indeterminate (M<!-- XREF: references, (M) -->, p. 89). Thus <m>Q^{(1)}, Q^{(2)}, \ldots, Q^{(\mu)}</m> may be regarded as successive stages in constructing <m>Q^{(\mu)}</m>. <em>Two primary modules with the same spread and the same multiplicity such that one contains the other must be the same module.</em>
             </p>
         </paragraphs>
     </section>
@@ -787,7 +787,7 @@
         <!-- Original: unnumbered Example, page 44 -->
         <example xml:id="ch3-example-42">
             <p>
-                The module <m>M = (x_1^3, x_2^3, \overline{x_1^2 + x_2^2}\,x_4 + x_1x_2x_3)</m> has a relevant simple module at the origin; for <m>x_ix_1^2x_2^2</m> is a member of <m>M</m> <m>(i = 1, 2, 3, 4)</m>, but <m>x_1^2x_2^2</m> is not. The simplest corresponding imbedded primary module, not contained in the L.C.M. of all the other relevant primary modules of <m>M</m>, is <m>(x_1^3, x_2^3, x_3, x_4)</m>; cf. Ex. iii, § 17<!-- XREF: ch2, § 17, Ex. iii -->. This example shows that <em>it is possible for a mixed module <m>M</m> to contain a relevant primary module of higher rank than the number of members in a basis of <m>M</m>.</em> For the rank of <m>(x_1^3, x_2^3, x_3, x_4)</m> is <m>4</m>.
+                The module <m>M = (x_1^3, x_2^3, \overline{x_1^2 + x_2^2}\,x_4 + x_1x_2x_3)</m> has a relevant simple module at the origin; for <m>x_ix_1^2x_2^2</m> is a member of <m>M</m> <m>(i = 1, 2, 3, 4)</m>, but <m>x_1^2x_2^2</m> is not. The simplest corresponding imbedded primary module, not contained in the L.C.M. of all the other relevant primary modules of <m>M</m>, is <m>(x_1^3, x_2^3, x_3, x_4)</m>; cf. Ex. iii, <xref ref="ch2-art-17" text="custom">§ 17</xref>. This example shows that <em>it is possible for a mixed module <m>M</m> to contain a relevant primary module of higher rank than the number of members in a basis of <m>M</m>.</em> For the rank of <m>(x_1^3, x_2^3, x_3, x_4)</m> is <m>4</m>.
             </p>
         </example>
 
@@ -924,7 +924,7 @@
                 <md>M = (u_0u_4 - u_1u_3, u_1^3 - u_0^2u_3, u_3^3 - u_1u_4^2, u_1^2u_4 - u_0u_3^2)</md>
                 is prime and of rank <m>2</m> (its spread being given by <m>\dfrac{u_0}{\lambda^0} = \dfrac{u_1}{\lambda^1} = \dfrac{u_3}{\lambda^3} = \dfrac{u_4}{\lambda^4}</m>) while the module <m>(M, c_4u_0 + c_3u_1 + c_1u_3 + c_0u_4)</m> is of rank <m>3</m> and mixed. For the latter has <m>u_0F, u_1F, u_3F, u_4F</m> as members, where
                 <md>F = c_4u_1^2 + c_3u_0u_3 + c_1u_1u_4 + c_0u_3^2 \neq 0 \bmod (M, c_4u_0 + c_3u_1 + c_1u_3 + c_0u_4).</md>
-                Hence if <m>u_0, u_1, u_3, u_4</m> are linear functions of <m>x_1, x_2, x_3, x_4</m> and <m>(a_1, a_2, a_3, a_4)</m> their common point, the module <m>(M, x_4 - a_4)</m> is mixed notwithstanding that <m>M</m> is unmixed (cf. § 89<!-- XREF: ch4, § 89, end -->, end).
+                Hence if <m>u_0, u_1, u_3, u_4</m> are linear functions of <m>x_1, x_2, x_3, x_4</m> and <m>(a_1, a_2, a_3, a_4)</m> their common point, the module <m>(M, x_4 - a_4)</m> is mixed notwithstanding that <m>M</m> is unmixed (cf. <xref ref="ch4-art-89" text="custom">§ 89</xref>, end).
             </p>
         </example>
     </section>
@@ -1001,7 +1001,7 @@
         </definition>
 
         <p>
-            It is possible for the resultant of a module of the principal class to vanish identically. An example is given at the end of § 12<!-- XREF: ch1, § 12, example at the end -->.
+            It is possible for the resultant of a module of the principal class to vanish identically. An example is given at the end of <xref ref="ch1-art-12" text="custom">§ 12</xref>.
         </p>
 
         <p>
@@ -1219,7 +1219,7 @@
                 \dfrac{\partial F_r}{\partial x_1} \amp \dfrac{\partial F_r}{\partial x_2} \amp \ldots \amp \dfrac{\partial F_r}{\partial x_n}
                 \end{vmatrix}
             </md>
-            vanishes, i.e. <m>(x_1, x_2, \ldots, x_n)</m> is a singular point of <m>M</m> (<xref ref="ch3-art-29" text="custom">§ 29</xref>). Hence every <m>A_{p_1, p_2, \ldots, p_r}</m> vanishes for every non-singular point of <m>M</m> and is therefore a member of <m>M</m> (§ 22<!-- XREF: ch2, § 22 -->). Hence <m>F^{(\gamma)} = 0 \bmod M^{\gamma}</m>, which proves the theorem.
+            vanishes, i.e. <m>(x_1, x_2, \ldots, x_n)</m> is a singular point of <m>M</m> (<xref ref="ch3-art-29" text="custom">§ 29</xref>). Hence every <m>A_{p_1, p_2, \ldots, p_r}</m> vanishes for every non-singular point of <m>M</m> and is therefore a member of <m>M</m> (<xref ref="ch2-art-22" text="custom">§ 22</xref>). Hence <m>F^{(\gamma)} = 0 \bmod M^{\gamma}</m>, which proves the theorem.
         </p>
     </section>
 
@@ -1551,7 +1551,7 @@
         <title>Noether's Theorem</title>
 
         <p>
-            Noether's <q>fundamental theorem in algebraic functions</q> (N<!-- XREF: references, (N) -->) furnishes a remarkably direct method of testing whether a given polynomial is a member of a given module or not; but it only attains complete success in its application to a module of rank <m>n</m>. A variation of the method, depending on the same principle, can be applied successfully to any module known to be primary, when the equations to its spread in the form of § 21<!-- XREF: ch2, § 21 --> have been found (M<!-- XREF: references, (M) -->, p. 88).
+            Noether's <q>fundamental theorem in algebraic functions</q> (N<!-- XREF: references, (N) -->) furnishes a remarkably direct method of testing whether a given polynomial is a member of a given module or not; but it only attains complete success in its application to a module of rank <m>n</m>. A variation of the method, depending on the same principle, can be applied successfully to any module known to be primary, when the equations to its spread in the form of <xref ref="ch2-art-21" text="custom">§ 21</xref> have been found (M<!-- XREF: references, (M) -->, p. 88).
         </p>
 
         <p>
