@@ -1,7 +1,355 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="definitions" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Definitions</title>
-    <p>
-        Not yet transcribed (printed pages xi-xii).
-    </p>
+
+    <!-- A list of the defined terms, set like a table of contents: article number, term, dotted leaders, page number. -->
+    <!-- One table for the whole list; it may break across pages.  The leaders are left out. -->
+    <!-- The page numbers are those of the original; each leads to the place it names. -->
+
+    <!-- page xi (PDF 17) -->
+        <tabular break="yes">
+            <col halign="right"/>
+            <col halign="left"/>
+            <col halign="right"/>
+            <row header="yes">
+                <cell>Art.</cell>
+                <cell/>
+                <cell>Page</cell>
+            </row>
+            <!-- The first three terms have no article number: they are defined in the Introduction. -->
+            <row>
+                <cell/>
+                <cell>Modular system or module</cell>
+                <cell><xref ref="introduction-definition-modular-system" text="custom">1</xref></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell>Member of a module</cell>
+                <cell><xref ref="introduction-definition-module" text="custom">2</xref></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell>Basis of a module</cell>
+                <cell><xref ref="introduction-definition-module" text="custom">2</xref></cell>
+            </row>
+            <row>
+                <cell><xref ref="ch1-art-1" text="custom">1</xref>.</cell>
+                <cell>Elementary member of <m>(F_1, F_2, \ldots, F_k)</m></cell>
+                <cell><xref ref="ch1-definition-elementary-member" text="custom">3</xref></cell>
+            </row>
+            <row>
+                <cell><xref ref="ch1-art-1" text="custom">1</xref>.</cell>
+                <cell>Resultant of <m>(F_1, F_2, \ldots, F_n)</m></cell>
+                <cell><xref ref="ch1-definition-resultant" text="custom">4</xref></cell>
+            </row>
+            <row>
+                <cell><xref ref="ch1-art-6" text="custom">6</xref>.</cell>
+                <cell>Reduced polynomial</cell>
+                <cell><xref ref="ch1-art-6" text="custom">7</xref></cell>
+            </row>
+            <row>
+                <cell><xref ref="ch1-art-7" text="custom">7</xref>.</cell>
+                <cell>Extraneous factor</cell>
+                <cell><xref ref="ch1-art-7" text="custom">10</xref></cell>
+            </row>
+            <row>
+                <cell><xref ref="ch1-art-8" text="custom">8</xref>.</cell>
+                <cell>Leading term of resultant</cell>
+                <cell><xref ref="ch1-art-8" text="custom">10</xref></cell>
+            </row>
+            <row>
+                <cell><xref ref="ch1-art-8" text="custom">8</xref>.</cell>
+                <cell>Weight of a coefficient</cell>
+                <cell><xref ref="ch1-art-8" text="custom">11</xref></cell>
+            </row>
+            <row>
+                <cell><xref ref="ch1-art-8" text="custom">8</xref>.</cell>
+                <cell>Isobaric function</cell>
+                <cell><xref ref="ch1-art-8" text="custom">11</xref></cell>
+            </row>
+            <row>
+                <cell><xref ref="ch1-art-12" text="custom">12</xref>.</cell>
+                <!-- The superscript u is worn in the print (PDF 17); page 16 prints the same symbol clearly. -->
+                <cell>The <m>u</m>-resultant <m>F_0^{(u)}</m></cell>
+                <cell><xref ref="ch1-definition-u-resultant" text="custom">16</xref></cell>
+            </row>
+            <row>
+                <cell><xref ref="ch1-art-12" text="custom">12</xref>.</cell>
+                <cell>Multiplicity of a solution</cell>
+                <cell><xref ref="ch1-definition-multiplicity" text="custom">17</xref></cell>
+            </row>
+            <row>
+                <cell>13<!-- XREF: ch2, § 13 -->.</cell>
+                <cell>Rank and dimensions</cell>
+                <cell>18<!-- XREF: ch2, § 13, page 18 (PDF 38), definition of rank and dimensions --></cell>
+            </row>
+            <row>
+                <cell>13<!-- XREF: ch2, § 13 -->.</cell>
+                <cell>Spread of points or solutions</cell>
+                <cell>18<!-- XREF: ch2, § 13, page 18 (PDF 38), definition of spread --></cell>
+            </row>
+            <row>
+                <cell>14<!-- XREF: ch2, § 14 -->.</cell>
+                <cell>Reducible and irreducible polynomials</cell>
+                <cell>19<!-- XREF: ch2, § 14, page 19 (PDF 39), definition of reducible and irreducible polynomials --></cell>
+            </row>
+            <row>
+                <cell>14<!-- XREF: ch2, § 14 -->.</cell>
+                <cell>Complete resolvent</cell>
+                <cell>20<!-- XREF: ch2, § 14, page 20 (PDF 40), definition of complete resolvent --></cell>
+            </row>
+            <row>
+                <cell>14<!-- XREF: ch2, § 14 -->.</cell>
+                <cell>Partial resolvent</cell>
+                <cell>20<!-- XREF: ch2, § 14, page 20 (PDF 40), definition of partial resolvent --></cell>
+            </row>
+            <row>
+                <cell>16<!-- XREF: ch2, § 16 -->.</cell>
+                <cell>Imbedded solutions</cell>
+                <cell>21<!-- XREF: ch2, § 16, page 21 (PDF 41), definition of imbedded solutions --></cell>
+            </row>
+            <row>
+                <cell>18<!-- XREF: ch2, § 18 -->.</cell>
+                <cell>Complete <m>u</m>-resolvent <m>F_u</m></cell>
+                <cell>24<!-- XREF: ch2, § 18, page 24 (PDF 44), definition of complete u-resolvent --></cell>
+            </row>
+            <row>
+                <cell>19<!-- XREF: ch2, § 19 -->.</cell>
+                <cell>True linear factor of <m>u</m>-resolvent</cell>
+                <cell>25<!-- XREF: ch2, § 19, page 25 (PDF 45), definition of true linear factor --></cell>
+            </row>
+            <row>
+                <cell>21<!-- XREF: ch2, § 21 -->.</cell>
+                <cell>Irreducible spread</cell>
+                <cell>27<!-- XREF: ch2, § 21, page 27 (PDF 47), definition of irreducible spread --></cell>
+            </row>
+            <row>
+                <cell>21<!-- XREF: ch2, § 21 -->.</cell>
+                <cell>Order of irreducible spread</cell>
+                <cell>27<!-- XREF: ch2, § 21, page 27 (PDF 47), definition of order of irreducible spread --></cell>
+            </row>
+            <row>
+                <cell>21<!-- XREF: ch2, § 21 -->.</cell>
+                <cell>Equations of irreducible spread</cell>
+                <cell>28<!-- XREF: ch2, § 21, page 28 (PDF 48), equations of irreducible spread --></cell>
+            </row>
+            <row>
+                <cell>23<!-- XREF: ch3, § 23 -->.</cell>
+                <cell>Contained module</cell>
+                <cell>29<!-- XREF: ch3, § 23, page 29 (PDF 49), definition of contained module --></cell>
+            </row>
+            <row>
+                <cell>23<!-- XREF: ch3, § 23 -->.</cell>
+                <cell>Least and greatest modules</cell>
+                <cell>29<!-- XREF: ch3, § 23, page 29 (PDF 49), definition of least and greatest modules --></cell>
+            </row>
+            <row>
+                <cell>23<!-- XREF: ch3, § 23 -->.</cell>
+                <cell>Unit module</cell>
+                <cell>29<!-- XREF: ch3, § 23, page 29 (PDF 49), definition of unit module --></cell>
+            </row>
+            <row>
+                <cell>23<!-- XREF: ch3, § 23 -->.</cell>
+                <cell>G.C.M. of <m>M_1, M_2, \ldots, M_k</m></cell>
+                <cell>29<!-- XREF: ch3, § 23, page 29 (PDF 49), definition of G.C.M. --></cell>
+            </row>
+            <row>
+                <cell>23<!-- XREF: ch3, § 23 -->.</cell>
+                <cell>L.C.M. of <m>M_1, M_2, \ldots, M_k</m></cell>
+                <cell>30<!-- XREF: ch3, § 23, page 30 (PDF 50), definition of L.C.M. --></cell>
+            </row>
+            <row>
+                <cell>23<!-- XREF: ch3, § 23 -->.</cell>
+                <cell>Product of <m>M_1, M_2, \ldots, M_k</m></cell>
+                <cell>30<!-- XREF: ch3, § 23, page 30 (PDF 50), definition of product --></cell>
+            </row>
+            <row>
+                <cell>23<!-- XREF: ch3, § 23 -->.</cell>
+                <cell><m>P^\gamma</m>, <m>O^\gamma</m>, <m>\gamma</m>-point</cell>
+                <cell>30<!-- XREF: ch3, § 23, page 30 (PDF 50), definition of gamma-point --></cell>
+            </row>
+            <row>
+                <cell>23<!-- XREF: ch3, § 23 -->.</cell>
+                <cell>Residual module</cell>
+                <cell>30<!-- XREF: ch3, § 23, page 30 (PDF 50), definition of residual module --></cell>
+            </row>
+            <row>
+                <cell>29<!-- XREF: ch3, § 29 -->.</cell>
+                <cell>Prime module</cell>
+                <cell>33<!-- XREF: ch3, § 29, page 33 (PDF 53), definition of prime module --></cell>
+            </row>
+            <!-- page xii (PDF 18) -->
+            <!-- This page prints the column heads "Art." and "Page" again. -->
+            <row>
+                <cell>29<!-- XREF: ch3, § 29 -->.</cell>
+                <cell>Primary module</cell>
+                <cell>33<!-- XREF: ch3, § 29, page 33 (PDF 53), definition of primary module --></cell>
+            </row>
+            <row>
+                <cell>29<!-- XREF: ch3, § 29 -->.</cell>
+                <cell>Singular point and spread</cell>
+                <cell>34<!-- XREF: ch3, § 29, page 34 (PDF 54), definition of singular point and spread --></cell>
+            </row>
+            <row>
+                <cell>33<!-- XREF: ch3, § 33 -->.</cell>
+                <cell>Characteristic number</cell>
+                <cell>36<!-- XREF: ch3, § 33, page 36 (PDF 56), definition of characteristic number --></cell>
+            </row>
+            <row>
+                <cell>33<!-- XREF: ch3, § 33 -->.</cell>
+                <cell>Simple module</cell>
+                <cell>36<!-- XREF: ch3, § 33, page 36 (PDF 56), definition of simple module --></cell>
+            </row>
+            <row>
+                <cell>33<!-- XREF: ch3, § 33 -->.</cell>
+                <cell><m>H</m>-module</cell>
+                <cell>36<!-- XREF: ch3, § 33, page 36 (PDF 56), definition of H-module --></cell>
+            </row>
+            <row>
+                <cell>38<!-- XREF: ch3, § 38 -->.</cell>
+                <cell>Equivalent <m>H</m>-module</cell>
+                <cell>39<!-- XREF: ch3, § 38, page 39 (PDF 59), definition of equivalent H-module --></cell>
+            </row>
+            <row>
+                <cell>38<!-- XREF: ch3, § 38 -->.</cell>
+                <cell><m>H</m>-basis of a module</cell>
+                <cell>39<!-- XREF: ch3, § 38, page 39 (PDF 59), definition of H-basis --></cell>
+            </row>
+            <row>
+                <cell>40<!-- XREF: ch3, § 40 -->.</cell>
+                <cell>Relevant primary modules of <m>M</m></cell>
+                <cell>42<!-- XREF: ch3, § 40, page 42 (PDF 62), definition of relevant primary modules --></cell>
+            </row>
+            <row>
+                <cell>40<!-- XREF: ch3, § 40 -->.</cell>
+                <cell>Relevant spreads of <m>M</m></cell>
+                <cell>42<!-- XREF: ch3, § 40, page 42 (PDF 62), definition of relevant spreads --></cell>
+            </row>
+            <row>
+                <cell>40<!-- XREF: ch3, § 40 -->.</cell>
+                <cell>Isolated and imbedded spreads and modules</cell>
+                <cell>42<!-- XREF: ch3, § 40, page 42 (PDF 62), definition of isolated and imbedded spreads and modules --></cell>
+            </row>
+            <row>
+                <cell>41<!-- XREF: ch3, § 41 -->.</cell>
+                <cell>Mixed and unmixed modules</cell>
+                <cell>43<!-- XREF: ch3, § 41, page 43 (PDF 63), definition of mixed and unmixed modules --></cell>
+            </row>
+            <row>
+                <cell>43<!-- XREF: ch3, § 43 -->.</cell>
+                <cell>The modules <m>M^{(r)}</m>, <m>M^{(s)}</m></cell>
+                <cell>45<!-- XREF: ch3, § 43, page 45 (PDF 65), definition of the modules M^(r), M^(s) --></cell>
+            </row>
+            <row>
+                <cell>47<!-- XREF: ch3, § 47 -->.</cell>
+                <cell>Module of principal class</cell>
+                <cell>48<!-- XREF: ch3, § 47, page 48 (PDF 68), definition of module of principal class --></cell>
+            </row>
+            <row>
+                <!-- As printed: 51.  The definition is in § 52, which begins at the foot of page 52 (PDF 72), so the number should be 52. -->
+                <cell>51<!-- XREF: ch3, § 52 -->.</cell>
+                <cell>Basis consisting of the determinants of a matrix</cell>
+                <cell>52<!-- XREF: ch3, § 52, page 52 (PDF 72), definition of the module whose basis consists of the determinants of a matrix --></cell>
+            </row>
+            <row>
+                <cell>54<!-- XREF: ch3, § 54 -->.</cell>
+                <cell>Inverse arrays</cell>
+                <cell>58<!-- XREF: ch3, § 54, page 58 (PDF 78), definition of inverse arrays --></cell>
+            </row>
+            <row>
+                <cell>56<!-- XREF: ch3, § 56 -->.</cell>
+                <cell>Noetherian module</cell>
+                <cell>61<!-- XREF: ch3, § 56, page 61 (PDF 81), definition of Noetherian module --></cell>
+            </row>
+            <row>
+                <cell>57<!-- XREF: ch4, § 57 -->.</cell>
+                <cell>Dialytic array and equations</cell>
+                <cell>64<!-- XREF: ch4, § 57, page 64 (PDF 84), definition of dialytic array and equations --></cell>
+            </row>
+            <row>
+                <cell>57<!-- XREF: ch4, § 57 -->.</cell>
+                <cell>Inverse array, inverse function</cell>
+                <cell>64<!-- XREF: ch4, § 57, page 64 (PDF 84), definition of inverse array and inverse function --></cell>
+            </row>
+            <row>
+                <cell>57<!-- XREF: ch4, § 57 -->.</cell>
+                <cell>Modular equations</cell>
+                <cell>64<!-- XREF: ch4, § 57, page 64 (PDF 84), definition of modular equations --></cell>
+            </row>
+            <row>
+                <cell>59<!-- XREF: ch4, § 59 -->.</cell>
+                <cell>Inverse system</cell>
+                <cell>68<!-- XREF: ch4, § 59, page 68 (PDF 88), definition of inverse system --></cell>
+            </row>
+            <row>
+                <cell>60<!-- XREF: ch4, § 60 -->.</cell>
+                <cell><m>A</m>-derivate of <m>E</m></cell>
+                <cell>69<!-- XREF: ch4, § 60, page 69 (PDF 89), definition of A-derivate --></cell>
+            </row>
+            <row>
+                <cell>60<!-- XREF: ch4, § 60 -->.</cell>
+                <cell>Principal system</cell>
+                <cell>70<!-- XREF: ch4, § 60, page 70 (PDF 90), definition of principal system --></cell>
+            </row>
+            <row>
+                <cell>65<!-- XREF: ch4, § 65 -->.</cell>
+                <cell>Noetherian equations</cell>
+                <cell>73<!-- XREF: ch4, § 65, page 73 (PDF 93), definition of Noetherian equations --></cell>
+            </row>
+            <row>
+                <cell>65<!-- XREF: ch4, § 65 -->.</cell>
+                <cell>Underdegree of a polynomial</cell>
+                <cell>74<!-- XREF: ch4, § 65, page 74 (PDF 94), definition of underdegree --></cell>
+            </row>
+            <row>
+                <cell>68<!-- XREF: ch4, § 68 -->.</cell>
+                <cell>Multiplicity of a simple module</cell>
+                <cell>78<!-- XREF: ch4, § 68, page 78 (PDF 98), definition of multiplicity of a simple module --></cell>
+            </row>
+            <row>
+                <cell>68<!-- XREF: ch4, § 68 -->.</cell>
+                <cell>Multiplicity of a primary module</cell>
+                <cell>78<!-- XREF: ch4, § 68, page 78 (PDF 98), definition of multiplicity of a primary module --></cell>
+            </row>
+            <row>
+                <cell>68<!-- XREF: ch4, § 68 -->.</cell>
+                <cell>Primary module of principal Noetherian class</cell>
+                <cell>78<!-- XREF: ch4, § 68, page 78 (PDF 98), definition of primary module of principal Noetherian class --></cell>
+            </row>
+            <row>
+                <cell>68<!-- XREF: ch4, § 68 -->.</cell>
+                <cell>Complete set of remainders</cell>
+                <cell>79<!-- XREF: ch4, § 68, page 79 (PDF 99), definition of complete set of remainders --></cell>
+            </row>
+            <row>
+                <cell>68<!-- XREF: ch4, § 68 -->.</cell>
+                <cell>Simple complete set of remainders</cell>
+                <cell>79<!-- XREF: ch4, § 68, page 79 (PDF 99), definition of simple complete set of remainders --></cell>
+            </row>
+            <row>
+                <cell>77<!-- XREF: ch4, § 77 -->.</cell>
+                <cell><m>r</m>-dimensional modular equations</cell>
+                <cell>86<!-- XREF: ch4, § 77, page 86 (PDF 106), definition of r-dimensional modular equations --></cell>
+            </row>
+            <row>
+                <cell>77<!-- XREF: ch4, § 77 -->.</cell>
+                <cell>Regular and extra rows of dialytic array of <m>M^{(r)}</m></cell>
+                <cell>87<!-- XREF: ch4, § 77, page 87 (PDF 107), definition of regular and extra rows --></cell>
+            </row>
+            <row>
+                <cell>77<!-- XREF: ch4, § 77 -->.</cell>
+                <cell>Regular form of dialytic array of <m>M^{(r)}</m></cell>
+                <cell>87<!-- XREF: ch4, § 77, page 87 (PDF 107), definition of regular form --></cell>
+            </row>
+            <row>
+                <cell>77<!-- XREF: ch4, § 77 -->, 88<!-- XREF: ch4, § 88 -->.</cell>
+                <cell>Perfect module</cell>
+                <cell>87<!-- XREF: ch4, § 77, page 87 (PDF 107), definition of perfect module --></cell>
+            </row>
+            <row>
+                <cell>85<!-- XREF: ch4, § 85 -->.</cell>
+                <cell>Whole basis of system inverse to <m>M^{(r)}</m></cell>
+                <cell>93<!-- XREF: ch4, § 85, page 93 (PDF 113), definition of whole basis of the inverse system --></cell>
+            </row>
+        </tabular>
 </preface>
