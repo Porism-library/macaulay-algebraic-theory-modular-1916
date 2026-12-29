@@ -1,0 +1,21 @@
+figure: ch4-figure-1
+findings:
+  - kind: place
+    severity: minor
+    where: "first dash after omega sub minus three under the bottom rule, near x = 205, y = 36"
+    scan_shows: "The subscript minus three hangs well below the omega, near y = 22, and the row of dashes runs clearly higher, near y = 36, level with the omega."
+    redraw_shows: "The subscript sits higher, near y = 28, so the first dash starts almost against the upper right of the 3 and reads a little like a continuation of the subscript."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "upper array, compartment l + 3, second row from the top, near x = 950, y = 805"
+    scan_shows: "The dashes of the row pass just above the 3 of the label, clear of the 3."
+    redraw_shows: "The larger 3 reaches up to the row, and a dash near x = 950 to 963 touches or nearly touches the top right of the 3."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "annotations of the inverse array and of the rows of every compartment in the inverse array"
+    scan_shows: "The dashed rows stop near x = 1150 (the lowest row of compartment 2 near x = 1135), short of the right ends of the three rules, near x = 1181 to 1188."
+    redraw_shows: "The drawing agrees with the scan, but the annotations say the rows run on to the right edge."
+    confidence: medium
+summary: "Every rule, compartment, dashed row and label of the scan was found in the redraw, with the same corner contacts, row counts (3, 3, 4, 5 above; 1, 3, 3, 4, 4, 4, 4 below) and row ends; the short lowest row of the upper compartment l + 2 is kept. Only minor differences in label spacing and one loose phrase in the annotations remain. The isolated speck in the scan near (46, 1110) was taken as dirt, and its absence from the redraw is not counted as a finding."

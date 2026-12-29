@@ -1,0 +1,66 @@
+# The figures of this book: redrawn in PreFigure, or still the scan's crop.
+# Written by porism-worker's figures job; the catalog reads it.  A figure is settled
+# when it is redrawn, or after 2 jobs without a redraw that passed its review.
+count: 3
+settled: 3
+figures:
+  ch4-figure-1:
+    entry: ch4
+    original: unnumbered diagram without a caption, page 67; the page sets it in the middle of the paragraph above, after "we obtain a power"
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.521+gbeac223
+      agent: Claude Code 2.1.358
+      model: claude-opus-5-6
+      agent_runs: 2
+      cost_usd: 1.53
+    review:
+      findings: 3
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.242
+      redraw_ink_matched: 0.923
+      renderer: rsvg-convert
+    note: Every rule, compartment, dashed row and label of the scan was found in the redraw, with the same corner contacts, row counts (3, 3, 4, 5 above; 1, 3, 3, 4, 4, 4, 4 below) and row ends; the short lowest row of the upper compartment l + 2 is kept. Only minor differences in label spacing and one loose phrase in the annotations remain. The isolated speck in the scan near (46, 1110) was taken as dirt, and its absence from the redraw is not counted as a finding.
+  ch4-figure-2:
+    entry: ch4
+    original: unnumbered diagram without a caption, page 74; the page sets it in the middle of the paragraph above, after "as regards their terms of degree l_1,"
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.521+gbeac223
+      agent: Claude Code 2.1.358
+      model: claude-opus-5-6
+      agent_runs: 2
+      cost_usd: 1.56
+    review:
+      findings: 4
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.289
+      redraw_ink_matched: 0.959
+      renderer: rsvg-convert
+    note: 'All three rules, eleven compartments, eleven labels and every dashed row of the scan are present in the right place, with the same corner contacts and row counts, and nothing is added apart from one doubtful dash. The remaining differences are small: a few dashes run into the subscripts, and the annotations could say more about which compartments are inverse.'
+  ch4-figure-3:
+    entry: ch4
+    original: unnumbered diagram without a caption, page 96, set at the right of the paragraph above
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.521+gbeac223
+      agent: Claude Code 2.1.358
+      model: claude-opus-5-6
+      agent_runs: 2
+      cost_usd: 0.67
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.157
+      redraw_ink_matched: 0.99
+      renderer: rsvg-convert
+    note: 'The redraw is faithful: three full sides and a dashed top side of 14 dashes, with side ends and corner gaps where the scan has them, all nine labels correct and in place, and annotations that state every side, corner and incidence correctly. The overlay in compare.png is unusable (the grey background of the scan was read as ink, so nearly the whole panel is red), so side positions and labels were checked against the grid and enlarged views of the crop instead.'
