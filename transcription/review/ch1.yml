@@ -1,0 +1,17 @@
+entry: ch1
+decisions:
+  - pdf_page: 29
+    where: "§ 7, sentence after the array of D' (\"in which α_1, α_2, ..., α_n are the (arbitrarily chosen) coefficients\")"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '<m>\alpha_1, \alpha_2, \ldots, \alpha_n</m>'
+    corrected: '<m>\alpha_1, \alpha_2, \ldots, \alpha_\mu</m>'
+    prints: '$\alpha_1, \alpha_2, \ldots, \alpha_n$'
+    means: '$\alpha_1, \alpha_2, \ldots, \alpha_\mu$'
+    reason: 'The array of $D^\prime$ just above has the $\mu$ rows $\alpha_1, \ldots, \alpha_\mu$, and the next paragraph speaks of linear functions of $\alpha_1, \alpha_2, \ldots, \alpha_\mu$.'
+    note: "the 300-dpi zoom shows a clear n. D' has μ rows bordered α_1 ... α_μ, and the following paragraph solves for the λ as linear functions of α_1 ... α_μ, so μ is the only subscript that works. The 'As printed' comment was replaced by <!-- CORRECTED 1 -->."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "The one finding is a real slip in the original (α_n for α_μ, PDF 29). It is marked for correction with <!-- CORRECTED 1 -->, and the old 'as printed' comment is gone. No transcription errors were reported or found. The worker's note that D is said to be 'of degree > L_i' (PDF 29), which for n = 2 holds only with equality, was not made a question: it is a loose statement that nothing later depends on."
