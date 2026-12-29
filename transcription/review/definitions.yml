@@ -1,0 +1,15 @@
+entry: definitions
+decisions:
+  - pdf_page: 18
+    where: "page xii, row 'Basis consisting of the determinants of a matrix', Art. column"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: '51<!-- XREF: ch3, § 52 -->'
+    corrected: '52<!-- XREF: ch3, § 52 -->'
+    prints: '"51"'
+    means: '"52"'
+    reason: 'The definition of the module whose basis consists of the determinants of a matrix is § 52 on page 52; § 51 there is a theorem on polynomials with a γ-point at every point of a module.'
+    note: "The page plainly prints 51 (PDF 18). On PDF 72 (page 52) § 51 is the theorem on γ-points and the definition opens '52. Definition. The module whose basis consists of all the determinants of the matrix'; the page column (52) agrees. Only 52 works. The old 'As printed' comment was removed and <!-- CORRECTED 1 --> put in the table cell after the number (the entry has no running p; a table cell is the only place). Left as printed: the correction changes markup, not only what is printed."
+summary: "The single finding, the book's misprint '51' for '52' in the Art. column on page xii, was confirmed on PDF 18 and PDF 72 and marked for correction with <!-- CORRECTED 1 -->. Page xii otherwise matches the transcription on a full-page check."

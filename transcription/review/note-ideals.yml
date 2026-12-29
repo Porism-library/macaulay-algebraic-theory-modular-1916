@@ -1,0 +1,38 @@
+entry: note-ideals
+decisions:
+  - pdf_page: 122
+    pdf_pages: [122, 124, 128, 131]
+    where: "every \\sim in the entry (first at 'denoted by α ~ β')"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the 300-dpi zoom shows a plain tilde between α and β; \\sim is the natural LaTeX form of that sign. The conventions do not list it yet; the notes propose adding it under 'Conventions to add'."
+  - pdf_page: 125
+    where: "first paragraph, 'if A_0 involves x_{r+1}, ..., x_n only'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Settled from the full-size photograph, not from the mathematics. The zooms p125-xr1-photo-c and p125-xr1-plus-max show a cross: a thin but clear upright runs above and below the bar. It matches the plus signs in 'a_1 + a_2' lower on the same page (p125-plus-ex1, p125-plus-ex2), only lighter. The minus signs in '√−5' on PDF 124 (p124-minus-strip) are bare bars. The page prints x_{r+1}, as transcribed. The entry's comment saying the sign looked like a minus now says what the photograph shows."
+  - pdf_page: 125
+    where: "first paragraph, 'Moreover z is whole relatively to x_1, x_2, ..., x_r'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "the page prints z, as transcribed. It reads as the author loosely using the unknown z of the defining equation for its root α. That is not a certain slip, and the meaning stays the same either way, so it gets no correction; the existing source comment stays."
+  - pdf_page: 131
+    where: "display after 'Multiplying by α_u, and putting F_i = Dφ_i, we have'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '\alpha_i''(\phi_0 + \phi_1u + \ldots + \phi_ku^l)'
+    corrected: '\alpha_i''(\phi_0 + \phi_1u + \ldots + \phi_ku^k)'
+    prints: '$\phi_k u^l$'
+    means: '$\phi_k u^k$'
+    reason: 'Since $F_i = D\phi_i$ and $\operatorname{norm}\alpha_u = F_0 + F_1u + \ldots + F_ku^k$, the series ends in $\phi_k u^k$, which also matches the degree $k$ of the right-hand side.'
+    note: "the 300-dpi zoom clearly shows exponent l. Multiplying the preceding identity by α_u turns the β-series into norm α_u / D = φ_0 + ... + φ_k u^k, and the right side has degree (k - l) + l = k, so the exponent must be k. The old 'As printed' comment was replaced by <!-- CORRECTED 1 -->."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "All four findings were checked on the scan. The ~ sign is right as \\sim and z on PDF 125 is kept as printed (both rejected). φ_k u^l on PDF 131 is a certain misprint, sent for correction as CORRECTED 1. The full-size photograph shows that the worn sign in x_{r+1} on PDF 125 is a plus, so the entry was right (rejected)."

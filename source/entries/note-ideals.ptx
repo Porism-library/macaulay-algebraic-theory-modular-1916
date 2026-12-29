@@ -1,7 +1,429 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="note-ideals" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Note on the Theory of Ideals</title>
+
+    <!-- page 101 (PDF 121) -->
+    <!-- Throughout this Note the heavier, upright letter of the page is \alpha and the thin, slanted one is a. -->
     <p>
-        Not yet transcribed (printed pages 101-112).
+        The following is a brief explanation of the theory of ideals of algebraic numbers<!-- Original: footnote *, page 101, in five paragraphs --><fn xml:id="note-ideals-fn-general-accounts">The following are notable general accounts of the theory of algebraic numbers: D. Hilbert. <q>Bericht über die Theorie der algebraischen Zahlkörper</q> (<pubtitle>Jahresb. d. deutschen Math.-Verein.</pubtitle>, Berlin (1897), Bd. IV). H. Weber. <pubtitle>Lehrbuch der Algebra</pubtitle> (Brunswick, 2nd ed. (1899), Bd. II, p. 553). G. B. Mathews. <q>Number</q> (<pubtitle>Ency. Brit.</pubtitle>, Cambridge, 11th ed. (1911), Vol. 19, p. 847). For other references to the arithmetic theory of algebraic numbers and functions see (D<!-- XREF: references, (D) -->), (DW<!-- XREF: references, (DW) -->), (K<!-- XREF: references, (K) -->), and (Kr<!-- XREF: references, (Kr) -->), <xref ref="references" text="custom">p. xiii</xref>.</fn> and functions and the relation in which the theory given in the preceding pages stands with respect to it.
     </p>
+
+    <p>
+        Gauss (<pubtitle>Disquisitiones Arithmeticae</pubtitle> (1801)) was the first to consider the laws of factorisation in a domain of whole numbers other than that of rational whole numbers <m>0, \pm 1, \pm 2, \ldots</m>. He proved that two given complex whole numbers <m>a + b\sqrt{-1}, c + d\sqrt{-1}</m> (<m>a, b, c, d</m> rational integers) have always an H.C.F. and that any such number is a unique product of prime factors. Kummer (<pubtitle>J. reine angew. Math.</pubtitle> 35 (1847), 40 (1850), 53 (1857)) in extending the research to a larger class of whole numbers found that these properties were no longer absolutely true. Nevertheless he succeeded in making such numbers amenable to all the simpler laws of rational integers by introducing certain <em>ideal numbers</em> not existing in the domain considered; and thus laid the foundation of the theory of factorisation of whole algebraic numbers. Finally Dedekind (D<!-- XREF: references, (D) -->), by using <em>ideals</em> instead of ideal numbers, extended the theory to the whole numbers of any algebraic corpus and to whole algebraic functions of one variable (DW<!-- XREF: references, (DW) -->); while Kronecker (Kr<!-- XREF: references, (Kr) -->) extended the same theory of factorisation to algebraic functions in general. Kronecker went still further; he gave the first steps of a <em>general</em> theory of ideals of algebraic functions (Kr<!-- XREF: references, (Kr) -->, p. 77) under the name of <em>modular systems</em>. In this general theory factorisation plays only a subsidiary part, since an ideal which is not prime is not in general a product of prime ideals.
+    </p>
+
+    <p>
+        Modules of whole rational functions (as defined pp. <xref ref="introduction-definition-modular-system" text="custom">1</xref>, <xref ref="introduction-definition-module" text="custom">2</xref> above) are ideals and modules in the sense of Dedekind; and the theory of such modules is the necessary starting point of the general theory of ideals.
+    </p>
+
+    <!-- The original leaves a wider space here. -->
+    <p>
+        An <em>algebraic number</em> is any root <m>\alpha</m> of an algebraic equation
+        <md>
+            a_0x^m + a_1x^{m-1} + \ldots + a_m = 0
+        </md>
+        <!-- page 102 (PDF 122) -->
+        in which the coefficients <m>a_0, a_1, \ldots, a_m</m> are rational integers. We may suppose that <m>a_0</m> is positive, and that <m>a_0, a_1, \ldots, a_m</m> have no common factor other than <m>1</m>, and that the equation is irreducible in the rational domain. There is only one set of values of <m>a_0, a_1, \ldots, a_m</m> satisfying these conditions for an assigned <m>\alpha</m>.
+    </p>
+
+    <p>
+        <m>\alpha</m> is called a <em>whole</em> (algebraic) number if <m>a_0 = 1</m>, and is called a <em>fractional</em> number if <m>a_0 \neq 1</m>. Thus an algebraic (as well as a rational) number is integral or fractional, but cannot be both. In any case <m>a_0\alpha</m> is a whole number <m>\beta</m>, and <m>\alpha = \beta/a_0</m>, i.e. the denominator of any fractional algebraic number <m>\alpha</m> can be rationalized, while the numerator remains a whole algebraic number <m>\beta</m>.
+    </p>
+
+    <p>
+        All roots of any equation <m>x^n + c_1x^{n-1} + \ldots + c_n = 0</m> (whether reducible or not) in which <m>c_1, c_2, \ldots, c_n</m> are rational integers are whole algebraic numbers. For all irreducible factors of the left-hand side are of the type
+        <md>
+            x^m + a_1x^{m-1} + \ldots + a_m.
+        </md>
+        We omit the proof of this as of most other properties to be stated. Hence any number is whole if it satisfies any equation of this type.
+    </p>
+
+    <p>
+        If <m>\alpha, \beta, \gamma, \ldots</m> are whole numbers <m>\alpha \pm \beta</m> and <m>\alpha\beta</m> are also whole numbers (D<!-- XREF: references, (D) -->, p. 145); and so also is any whole rational function of <m>\alpha, \beta, \gamma, \ldots</m> with rational integral coefficients.
+    </p>
+
+    <p>
+        A whole number <m>\alpha</m> is said to have another <m>\beta</m> as a factor, or to be divisible by <m>\beta</m>, if <m>\alpha = \beta\gamma</m>, where <m>\gamma</m> is a whole number.
+    </p>
+
+    <p>
+        A whole number <m>\epsilon</m> is called a <em>unit</em> if it is a factor of <m>1</m>; or <m>\epsilon</m> is a unit if <m>\epsilon</m> and <m>1/\epsilon</m> are both whole numbers. Thus if in the above equation <m>a_0 = \pm a_m = 1</m> all its roots are units.
+    </p>
+
+    <p>
+        Two whole numbers <m>\alpha, \beta</m> are said to be <em>equivalent</em> (as regards divisibility) if <m>\alpha = \epsilon\beta</m> where <m>\epsilon</m> is a unit; for then any whole number which divides either <m>\alpha</m> or <m>\beta</m> divides the other. Such equivalence of <m>\alpha, \beta</m> is denoted by <m>\alpha \sim \beta</m>.
+    </p>
+
+    <p>
+        A <em>corpus</em> of algebraic numbers is the aggregate of all rational functions (with rational coefficients) of any finite set of given algebraic numbers <m>\alpha_1, \alpha_2, \ldots, \alpha_k</m>. All numbers of the corpus are rational functions of a single element
+        <md>
+            \alpha = c_1\alpha_1 + c_2\alpha_2 + \ldots + c_k\alpha_k,
+        </md>
+        where <m>c_1, c_2, \ldots, c_k</m> are rational integers so chosen as not to be connected by special relations.
+    </p>
+
+    <p>
+        The corpus generated by <m>\alpha</m> is denoted by <m>\Omega(\alpha)</m> and the aggregate of algebraic integers included in the corpus by <m>\omega(\alpha)</m>. The <em>order</em> of the corpus and of <m>\alpha</m> is the degree of the irreducible equation of which <m>\alpha</m> is a root.
+    </p>
+
+    <p>
+        Thus <m>\Omega(1)</m> is the corpus of rational numbers and <m>\omega(1)</m> the aggregate of rational integers.
+    </p>
+
+    <p>
+        Any rational function of any finite number of elements of <m>\Omega(\alpha)</m> is an element of <m>\Omega(\alpha)</m>, and any whole rational function with rational integral coefficients of any finite number of elements of <m>\omega(\alpha)</m> is an element of <m>\omega(\alpha)</m>.
+    </p>
+
+    <p>
+        Any corpus <m>\Omega(\alpha)</m> includes <m>\Omega(1)</m>, for <m>\alpha/\alpha = 1</m>.
+    </p>
+
+    <p>
+        If <m>a_0x^m + a_1x^{m-1} + \ldots + a_m = 0</m> is the irreducible equation of which the element <m>\alpha</m> of the corpus <m>\Omega(\alpha)</m> is a root, the other roots <m>\alpha', \alpha'', \ldots, \alpha^{(m-1)}</m> are <!-- page 103 (PDF 123) -->called the <em>conjugates</em> of <m>\alpha</m>, and <m>\Omega(\alpha'), \ldots, \Omega(\alpha^{(m-1)})</m> the conjugates of <m>\Omega(\alpha)</m>. If <m>\alpha'</m> is an element of <m>\Omega(\alpha)</m> then <m>\Omega(\alpha')</m> is the same as <m>\Omega(\alpha)</m>, and if not, not. The corpus generated by <m>\alpha, \alpha', \ldots, \alpha^{(m-1)}</m> is called the Galoisian domain corresponding to <m>\Omega(\alpha)</m>. The conjugates of any number <m>\beta = f(\alpha)</m> of <m>\Omega(\alpha)</m> are
+        <md>
+            \beta' = f(\alpha'), \ldots, \beta^{(m-1)} = f(\alpha^{(m-1)}).
+        </md>
+        The product <m>\beta\beta'\ldots\beta^{(m-1)}</m> is a rational number (being a symmetric function of <m>\alpha, \alpha', \ldots, \alpha^{(m-1)}</m>) and is called the <em>norm</em> of <m>\beta</m> and written <m>\norm\beta</m>.
+    </p>
+
+    <p>
+        Since <m>\beta</m> and <m>\norm\beta</m> are both numbers in <m>\Omega(\alpha)</m>, <m>\norm\beta/\beta</m> is a number in <m>\Omega(\alpha)</m>. Moreover if <m>\beta</m> is a number in <m>\omega(\alpha)</m>, then <m>\beta', \ldots, \beta^{(m-1)}</m> are whole algebraic numbers, and <m>\norm\beta/\beta</m> is a number in <m>\omega(\alpha)</m>. If <m>\beta</m> is a unit, <m>\beta', \beta'', \ldots, \beta^{(m-1)}</m> are all algebraic units, and <m>\norm\beta = \pm 1</m>. Conversely, if <m>\beta</m> is a number in <m>\omega(\alpha)</m> such that <m>\norm\beta = \pm 1</m>, <m>\beta</m> is a unit in <m>\omega(\alpha)</m>. Norm <m>(\alpha u + \beta v + \ldots)</m> is defined as <m>\prod_{i=0}^{m-1}(\alpha^{(i)}u + \beta^{(i)}v + \ldots)</m>, <m>u, v, \ldots</m> being indeterminates.
+    </p>
+
+    <p>
+        <m>\Omega(\alpha)</m> is a domain of rationality. <m>\omega(\alpha)</m> is called a <em>proper holoid</em> domain (König), that is, a domain in which every sum, difference and product, but not every quotient, of two elements is an element of the domain. A proper holoid domain in which every pair of elements <m>\alpha, \beta</m> have an H.C.F. in the domain (defined as a factor <m>\delta</m> of <m>\alpha</m> and of <m>\beta</m> such that every common factor of <m>\alpha, \beta</m> is a factor of <m>\delta</m>) is called a <em>complete</em> holoid domain. <m>\omega(\alpha)</m> is not necessarily <em>complete</em>.
+    </p>
+
+    <p>
+        The simplest example of this last statement is the domain <m>\omega(\sqrt{-5})</m> which is fully discussed by Dedekind (D<!-- XREF: references, (D) -->, p. 73). If <m>x = a + b\sqrt{-5}</m> (<m>a, b</m> rational) then <m>(x - a)^2 + 5b^2 = 0</m>, and in order that <m>x</m> may be whole <m>2a</m> and <m>a^2 + 5b^2</m> must be rational integers, i.e. <m>a</m> and <m>b</m> must be integers. Consider the two whole numbers <m>9, 3(1 + \sqrt{-5})</m>. If these have an H.C.F. in <m>\omega(\sqrt{-5})</m> it must be <m>3\delta</m>, where <m>\delta</m> is a whole number in <m>\omega(\sqrt{-5})</m> which divides <m>3</m> and <m>1 + \sqrt{-5}</m>. But <m>3</m> and <m>1 + \sqrt{-5}</m> are non-factorisable in <m>\omega(\sqrt{-5})</m>; hence <m>\delta = 1</m>. Hence the H.C.F. (if any) of <m>9, 3(1 + \sqrt{-5})</m> is <m>3</m>; but <m>2 - \sqrt{-5}</m> is a factor of <m>9</m> and <m>3(1 + \sqrt{-5})</m> and is not a factor of <m>3</m>. Hence there is no H.C.F., and <m>\omega(\sqrt{-5})</m> is not <em>complete</em>. That <m>3</m> is not factorisable in <m>\omega(\sqrt{-5})</m> is shown by putting <m>3 = (a + b\sqrt{-5})(c + d\sqrt{-5})</m> from which it follows that
+        <md>
+            9 = (a^2 + 5b^2)(c^2 + 5d^2)
+        </md>
+        and that one of <m>a^2 + 5b^2, c^2 + 5d^2</m> is <m>9</m> and the other <m>1</m>, since neither can be <m>3</m>. Also if <m>a^2 + 5b^2 = 9</m> the only solutions are <m>a = \pm 3, b = 0</m> and <m>a = \pm 2, b = \pm 1</m> of which the latter must be rejected since <m>\pm 2 \pm \sqrt{-5}</m> does not divide <m>3</m>. Similarly for <m>1 + \sqrt{-5}</m>. The numbers <m>3, 1 + \sqrt{-5}</m> have however a common factor <m>(1 + \sqrt{-5})/\sqrt{2}</m> or <m>\sqrt{-2 + \sqrt{-5}}</m> not in <m>\omega(\sqrt{-5})</m>.
+    </p>
+
+    <p>
+        Another point requiring notice is the distinction between a non-factorisable number and a prime number. A non-factorisable number in <m>\omega(\alpha)</m> is one which has no other factors in <m>\omega(\alpha)</m> than such as are equivalent to <!-- page 104 (PDF 124) -->itself or <m>1</m>. A prime number is one which cannot be a factor of a product <m>\beta\gamma</m> without being a factor of <m>\beta</m> or of <m>\gamma</m>. Thus <m>3</m> and <m>1 + \sqrt{-5}</m> are both non-factorisable in <m>\omega(\sqrt{-5})</m>, but neither of them is prime; <m>3</m> is a factor of <m>(1 + \sqrt{-5})(1 - \sqrt{-5})</m> but not a factor of <m>1 + \sqrt{-5}</m> or <m>1 - \sqrt{-5}</m>; and <m>1 + \sqrt{-5}</m> is a factor of <m>6</m> but not a factor of <m>2</m> or <m>3</m>.
+    </p>
+
+    <!-- Original: theorem without a heading, statement in italic, page 104 -->
+    <theorem xml:id="note-ideals-theorem-non-factorisable-prime">
+        <statement>
+            <p>
+                In a complete holoid domain every non-factorisable element is prime and every prime element is non-factorisable (K<!-- XREF: references, (K) -->, p. 15).
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        <!-- A speck makes the last stop of the fourth "H.C.F." below look like a colon (PDF 124). -->
+        Let <m>\pi</m> be any element of the domain which is non-factorisable, and let <m>\alpha\beta</m> be divisible by <m>\pi</m> and <m>\beta</m> not divisible by <m>\pi</m>. Then the H.C.F. of <m>\beta, \pi \sim 1</m>; H.C.F. of <m>\alpha\beta, \alpha\pi \sim \alpha</m>; H.C.F. of <m>\alpha\beta, \pi \sim {}</m>H.C.F. of <m>\alpha\beta, \alpha\pi, \pi \sim {}</m>H.C.F. of <m>\alpha, \pi</m>; i.e. H.C.F. of <m>\alpha, \pi \sim \pi</m>, or <m>\alpha</m> is divisible by <m>\pi</m>; hence <m>\pi</m> is prime. Again if <m>\pi</m> is prime and equal to <m>\pi_1\pi_2</m>, one of <m>\pi_1, \pi_2</m> is divisible by <m>\pi</m> and the other is a unit; hence <m>\pi</m> is non-factorisable.
+    </p>
+
+    <p>
+        It is to be noticed that the proof depends only on the notions of product, quotient, and H.C.F., and is therefore applicable to any domain in which each pair of elements <m>\alpha, \beta</m> has a product <m>\alpha\beta</m>, and an H.C.F. <m>\delta</m> (defined as above), and may or may not have a quotient <m>\gamma</m>, defined by <m>\alpha = \beta\gamma</m>.
+    </p>
+
+    <!-- Original: theorem without a heading, statement in italic, page 104 -->
+    <theorem xml:id="note-ideals-theorem-unique-factorisation">
+        <statement>
+            <p>
+                In a complete holoid domain any element which is not an infinite product of factors (not counting unit factors) is a unique product of prime factors if equivalent factors are regarded as the same factor.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        For any element which is not prime is a product of two factors neither of which is a unit; each of these again if not prime is a product of two factors, and so on. Hence any element which is not an infinite product is a product of prime factors <m>p_1^{l_1}p_2^{l_2}\ldots p_r^{l_r}</m>. This resolution into factors is unique in the sense of equivalence; for if <m>p_1^{l_1}\ldots p_r^{l_r} \sim q_1^{m_1}\ldots q_s^{m_s}</m>, where <m>q_1, q_2, \ldots, q_s</m> are primes and none of them units, <m>p_1</m> must be a factor of <m>q_1</m> or <m>q_2 \ldots</m> or <m>q_s</m>, and if a factor of <m>q_1</m>, then <m>p_1 \sim q_1</m>; from which the rest follows.
+    </p>
+
+    <p>
+        <!-- The radical is printed without an overline. -->
+        The domain of all algebraic integers is a complete holoid domain (D<!-- XREF: references, (D) -->, p. 247) but contains no prime numbers, since any number <m>\alpha</m> has an infinite number of factors, e.g. <m>\sqrt[n]{\alpha}</m>. This property of completeness is peculiar to numbers; it does not hold for functions, not even for relatively whole algebraic functions of a single variable.
+    </p>
+
+    <p>
+        No number in <m>\omega(\alpha)</m> can be an infinite product, for otherwise its norm, which is a rational integer, would be an infinite product of rational integers. Hence if <m>\omega(\alpha)</m> is complete each number in it is a unique product of prime factors.
+    </p>
+
+    <p>
+        All the above remarks concerning algebraic numbers (with the exception noted) apply <em>mutatis mutandis</em> to algebraic functions. The only difference is that there are two kinds of whole algebraic functions, relative and absolute.
+    </p>
+
+    <p>
+        An <em>algebraic function</em> is any quantity <m>\alpha</m> which satisfies an algebraic equation
+        <md>
+            A_0z^m + A_1z^{m-1} + \ldots + A_m = 0
+        </md>
+        in which the coefficients <m>A_0, A_1, \ldots, A_m</m> are whole rational functions of <m>n</m> variables <m>x_1, x_2, \ldots, x_n</m>.
+    </p>
+
+    <!-- page 105 (PDF 125) -->
+    <p>
+        <!-- The first \alpha is broken in the print; the reading is certain. -->
+        <m>\alpha</m> is called a <em>relatively whole</em> (algebraic) function if <m>A_0</m> does not involve the variables. In this case the numerical coefficients of <m>A_1, A_2, \ldots, A_m</m> may be any real or complex numbers, whether algebraic or not. Moreover <m>z</m><!-- As printed: z, the unknown of the equation, where \alpha, the function defined, is expected. --> is whole relatively to <m>x_1, x_2, \ldots, x_r</m> if <m>A_0</m> involves <m>x_{r+1}, \ldots, x_n</m><!-- The subscript sign is worn but the full-size photograph of PDF 125 shows a plus, with a thin upright above and below the bar. --> only.
+    </p>
+
+    <p>
+        <m>\alpha</m> is called an <em>absolutely whole</em> (algebraic) function if <m>A_0 = 1</m> and the numerical coefficients of <m>A_1, A_2, \ldots, A_m</m> are rational integers.
+    </p>
+
+    <p>
+        In the case of functions <m>\Omega(1)</m> is the corpus of rational functions, and <m>\omega(1)</m> the aggregate of whole rational functions.
+    </p>
+
+    <p>
+        In still continuing to speak of algebraic numbers it will be understood that what is said applies equally to algebraic functions. In considering the properties of algebraic numbers we naturally regard the numbers of a corpus <m>\Omega(\alpha)</m> and the domain <m>\omega(\alpha)</m> included in it as the principal subject of investigation, since these answer the most nearly to the numbers of <m>\Omega(1)</m> and <m>\omega(1)</m>.
+    </p>
+
+    <p>
+        <m>\Omega(\alpha)</m> and more especially <m>\omega(\alpha)</m> are further subdivided. Dedekind defines a <em>module</em> in <m>\Omega(\alpha)</m> to be the aggregate of all numbers (or functions)
+        <md>
+            a_1\alpha_1 + a_2\alpha_2 + a_3\alpha_3 + \ldots,
+        </md>
+        where <m>\alpha_1, \alpha_2, \ldots</m> are fixed elements of <m>\Omega(\alpha)</m> and <m>a_1, a_2, \ldots</m> any elements of <m>\omega(1)</m>, that is, rational integers in the case of number modules and whole rational functions (relative or absolute) in the case of function modules. If <m>\alpha_1, \alpha_2, \ldots</m> are whole numbers, that is, elements of <m>\omega(\alpha)</m> instead of <m>\Omega(\alpha)</m>, the module is a module of whole numbers. Any module of whole numbers (or functions) has a finite basis <m>(\mu_1, \mu_2, \ldots, \mu_k)</m>; and any module of fractions with a finite basis <m>(\alpha_1, \alpha_2, \ldots, \alpha_k)</m> is practically the same thing as a module of whole numbers, since <m>\alpha_1, \alpha_2, \ldots, \alpha_k</m> can be multiplied by a rational integer <m>a</m> so as to become whole numbers <m>\mu_1, \mu_2, \ldots, \mu_k</m>, and then any element of the module <m>(\alpha_1, \alpha_2, \ldots, \alpha_k)</m> is equal to the corresponding element of the module <m>(\mu_1, \mu_2, \ldots, \mu_k)</m> divided by <m>a</m>. There are modules of fractions with infinite bases; but they seem to be unimportant, and it would be simpler to restrict the meaning of the term module to a module of whole numbers or functions. A <em>module</em> would then be defined as any aggregate of elements of <m>\omega(\alpha)</m> such that if <m>\alpha_1, \alpha_2</m> are any two elements of the module, <m>\alpha_1 + \alpha_2</m> and <m>a\alpha_1</m> are also elements of the module, where <m>a</m> is any element of <m>\omega(1)</m>.
+    </p>
+
+    <p>
+        An <em>involution</em> of whole functions is any aggregate of elements of <m>\omega(\alpha)</m> such that if <m>\alpha_1, \alpha_2</m> are any two elements of the involution, <m>\alpha_1 + \alpha_2</m> and <m>c\alpha_1</m> are also elements of the involution, where <m>c</m> is any constant. In the absolute theory the elements of <m>\omega(\alpha)</m> are absolutely whole functions and <m>c</m> a rational integer.
+    </p>
+
+    <p>
+        Dedekind's definition of an <em>ideal</em> is similar but still more fundamental. An ideal is any aggregate of elements of <m>\omega(\alpha)</m> such that if <m>\alpha_1, \alpha_2</m> are any two elements of the ideal, <m>\alpha_1 + \alpha_2</m> and <m>\mu\alpha_1</m> are also elements of the ideal, where <m>\mu</m> is any element of <m>\omega(\alpha)</m>. Every ideal has a finite basis <m>(\alpha_1, \alpha_2, \ldots, \alpha_k)</m> and is a finite module <m>(\alpha_1, \alpha_2, \ldots, \alpha_l)</m>; but not every module of whole numbers or functions is an ideal. In the domain of whole rational functions an ideal and a module are identical.
+    </p>
+
+    <!-- page 106 (PDF 126) -->
+    <p>
+        Kummer had found that the integers of a corpus did not necessarily satisfy all the simple laws of rational integers, or in other words they need not form a complete holoid domain. It occurred to Dedekind (and apparently independently to Kronecker) to consider in this case not the individual integers of a corpus only but sets of integers. For this purpose Dedekind made use of the ideals already defined. We shall in the first place consider ideals from a rather abstract point of view. The remarks apply also to some extent to modules and involutions.
+    </p>
+
+    <p>
+        The aggregate of elements of an ideal <m>(\alpha_1, \alpha_2, \ldots, \alpha_k)</m> constitutes an image of the properties possessed in common by all the elements of the aggregate, and especially of properties of divisibility (if any) common to <m>\alpha_1, \alpha_2, \ldots, \alpha_k</m>. The term <em>ideal</em> should strictly be applied to these properties common to all the elements, whatever they may be; but it is more convenient and concise to define the ideal as the aggregate of elements itself. This point of view, viz. that the ideal is a set of properties rather than a set of numbers or functions, is the justification for saying that each element of the ideal contains or is divisible by the ideal, since it possesses all the properties in question. Kronecker makes use of another image, in some respects simpler, viz., <m>\alpha_1u_1 + \alpha_2u_2 + \ldots + \alpha_ku_k</m> or <m>\alpha_1 + \alpha_2u + \ldots + \alpha_ku^{k-1}</m>, where <m>u, u_1, u_2, \ldots, u_k</m> are indeterminates. This is not called an <em>ideal</em> because the term had already been appropriated by Dedekind with a different meaning, but it takes the place of Dedekind's ideal.
+    </p>
+
+    <p>
+        Thus at the outset we can form a natural conception of what should be meant by saying that an ideal <m>(\alpha_1, \alpha_2, \ldots, \alpha_k)</m> contains or is divisible by another <m>(\beta_1, \beta_2, \ldots, \beta_l)</m>. The conditions should be that each of <m>\alpha_1, \alpha_2, \ldots, \alpha_k</m> is an element of <m>(\beta_1, \beta_2, \ldots, \beta_l)</m>; for all elements of <m>(\alpha_1, \alpha_2, \ldots, \alpha_k)</m> will then possess all the properties possessed in common by all the elements of <m>(\beta_1, \beta_2, \ldots, \beta_l)</m>, and this apart from the fact that we may be unable to state explicitly what these properties are.
+    </p>
+
+    <p>
+        Again we can give a natural meaning to the G.C.M. and the L.C.M. of two ideals. The G.C.M. or H.C.F. of <m>(\alpha_1, \alpha_2, \ldots, \alpha_k)</m> and <m>(\beta_1, \beta_2, \ldots, \beta_l)</m> should be an ideal <m>(\gamma_1, \gamma_2, \ldots)</m> contained in both such that every ideal contained in both is contained in <m>(\gamma_1, \gamma_2, \ldots)</m>. There is one and only one such ideal, viz. the ideal <m>(\alpha_1, \alpha_2, \ldots, \alpha_k, \beta_1, \beta_2, \ldots, \beta_l)</m>, cf. § 23<!-- XREF: ch3, § 23 -->. The L.C.M. should be an ideal <m>(\gamma_1, \gamma_2, \ldots)</m> which contains both and such that every ideal which contains both contains <m>(\gamma_1, \gamma_2, \ldots)</m>. Again there is one and only one such ideal, viz. the ideal whose elements consist of all elements of <m>\omega(\alpha)</m> containing both <m>(\alpha_1, \alpha_2, \ldots, \alpha_k)</m> and <m>(\beta_1, \beta_2, \ldots, \beta_l)</m>. These elements constitute an ideal by definition.
+    </p>
+
+    <p>
+        But the crux lies in the difficulty of attaching a natural meaning to the term <em>product</em>. The product of two ideals should be an ideal whose properties consist of the product of the properties of the two ideals, and to this <em>product of properties</em> we cannot attach a meaning <em>a priori</em> from the definition of an ideal. Moreover the aggregate of the products of any element of <m>(\alpha_1, \alpha_2, \ldots, \alpha_k)</m> and any element of <m>(\beta_1, \beta_2, \ldots, \beta_l)</m> does not constitute an ideal. The best that can be done is therefore to define the product of these two ideals to be the <!-- page 107 (PDF 127) -->ideal <m>(\ldots, \alpha_i\beta_j, \ldots)</m>, <m>i = 1, 2, \ldots, k</m>, <m>j = 1, 2, \ldots, l</m>. This ideal includes all products <m>\alpha\beta</m> of elements of the two ideals, and in addition all sums of such products. It could not be told beforehand to what a theory based on so tentative a definition might lead.
+    </p>
+
+    <p>
+        We may say that the fact of an ideal containing another is a case of true divisibility if it always follows as a necessary consequence that the first is the product of the second and a third ideal (the converse being true by definition). This is exactly what Dedekind proved to be the case for all ideals of algebraic numbers and relatively whole algebraic functions of one variable, but only by means of a long series of subsidiary theorems. It followed that any such ideal could be uniquely expressed as a product of prime ideals. We know however that this is not true for ideals of functions of more than one variable, since it is not true for modules of rational functions. Also it is not true for ideals of absolutely whole algebraic functions of one variable; e.g. <m>(x)</m> contains <m>(x, 2)</m><!-- Original: footnote *, page 107 --><fn xml:id="note-ideals-fn-relative-absolute">In the relative theory <m>(x, 2) = (1)</m>, but not in the absolute theory. In the absolute theory a module in <m>n</m> variables can be of rank <m>n + 1</m> (cf. § 47<!-- XREF: ch3, § 47 -->); such in fact is any module which has some rational integer (but not unity) as a member, or any module which has no spread and is not <m>(1)</m>. In both the absolute and relative theories the non-proper module <m>(1)</m> is without rank.</fn> but is not the product of <m>(x, 2)</m> and a third ideal; for the residual <m>(x)/(x, 2)</m> is <m>(x)</m>, and <m>(x)</m> is not the product of <m>(x, 2)</m> and <m>(x)</m>.
+    </p>
+
+    <!-- The original leaves a wider space here. -->
+    <p>
+        Kronecker's theory (Kr<!-- XREF: references, (Kr) -->) concerns whole algebraic functions in general, and one of its remarkable features is that it applies to absolutely whole as well as to relatively whole functions. The absolute theory is based on the following fundamental theorem, which is proved by König (K<!-- XREF: references, (K) -->, p. 78):
+    </p>
+
+    <!-- Original: theorem without a heading (called the fundamental theorem), statement in italic, page 107 -->
+    <theorem xml:id="note-ideals-theorem-fundamental">
+        <statement>
+            <p>
+                If <m>f_1, f_2, \ldots, f_k</m> are any <m>k</m> polynomials in <m>u_1, u_2, \ldots</m>, <m>\Pi</m> any product of coefficients of <m>f_1, f_2, \ldots, f_k</m> taken one from each, and <m>\Pi_1, \Pi_2, \ldots</m> the coefficients of the polynomial <m>f_1f_2\ldots f_k</m>; then <m>\Pi</m> satisfies identically an equation of the type
+                <md>
+                    \Pi^\rho + \Pi^{(1)}\Pi^{\rho-1} + \Pi^{(2)}\Pi^{\rho-2} + \ldots + \Pi^{(\rho)} = 0,
+                </md>
+                where <m>\Pi^{(i)}</m> is a homogeneous polynomial of degree <m>i</m> <m>(i = 1, 2, \ldots, \rho)</m> in <m>\Pi_1, \Pi_2, \ldots</m> with rational integral coefficients.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Kronecker gives the theorem in the second of the two memoirs referred to in (Kr<!-- XREF: references, (Kr) -->), having discovered it after the first memoir was written. He states it for two polynomials <m>f_1, f_2</m> in a single letter <m>u</m> or <m>x</m>. König gives the theorem in the more general form above. It is not generally necessary to introduce more than one letter or indeterminate <m>u</m>. If we suppose <m>f_1, f_2, \ldots, f_k</m> to be polynomials of degrees <m>l_1, l_2, \ldots, l_k</m> in a single letter <m>u</m> the number of the quantities <m>\Pi</m> is <m>(l_1 + 1)(l_2 + 1)\ldots(l_k + 1)</m>, while the number of the quantities <m>\Pi_1, \Pi_2, \ldots</m> (which are sums of the quantities <m>\Pi</m>) is only <m>l_1 + l_2 + \ldots + l_k + 1</m>; and<!-- Original: footnote †, page 107, continued on page 108 --><fn xml:id="note-ideals-fn-value-of-rho">The value found for <m>\rho</m> by König for the case <m>k = 2</m> is <m>(l_1 + l_2 + 1)!/l_1!(l_2 + 1)!</m>, which is not symmetrical in <m>l_1, l_2</m>. It can be proved that <m>\rho</m> need not be greater <!-- the footnote continues on page 108 (PDF 128) -->than the smaller value given above, while for some of the products <m>\Pi</m> the value of <m>\rho</m> is less. In the cases of the first and last product <m>\Pi</m> it is evident that <m>\rho = 1</m>. If <m>l_1 = l_2 = 2</m>, <m>\rho</m> is <m>3</m> for the middle product <m>\Pi</m>, and <m>6</m> for the others, except the first and last.</fn>
+        <md>
+            \rho = \frac{(l_1 + l_2 + \ldots + l_k)!}{l_1!\,l_2!\ldots l_k!}.
+        </md>
+    </p>
+
+    <!-- page 108 (PDF 128) -->
+    <p>
+        Let the coefficients of <m>f_1, f_2, \ldots, f_k</m> be absolutely or relatively whole algebraic functions of <m>n</m> variables <m>x_1, x_2, \ldots, x_n</m>. These all belong to and determine a corpus of functions. Let <m>M_1, M_2, \ldots, M_k</m> be the ideals determined by the coefficients of <m>f_1, f_2, \ldots, f_k</m> respectively, and <m>M</m> the ideal <m>(\Pi_1, \Pi_2, \ldots)</m> determined by the coefficients of <m>f_1f_2\ldots f_k</m>. Then <m>\Pi</m> is any element of the basis of the ideal <m>M_1M_2\ldots M_k</m>, and <m>\Pi^{(i)}</m> is an element of the ideal <m>M^i</m> (and of the involution <m>M^i</m>).
+    </p>
+
+    <p>
+        Kronecker says that a quantity <m>\Pi</m> which identically satisfies an equation of the above type (where <m>\Pi^{(i)}</m> is any element of the <m>i^{\mathrm{th}}</m> power of a given ideal <m>M</m>) <em>contains <m>M</m> in the wider sense</em> of the word. <m>\Pi</m> contains <m>M</m> <em>in the strict sense</em> if it is an element of <m>M</m>, i.e. if it satisfies a <em>linear</em> identity of the above type. One ideal contains another (in the wider sense) if each element of (the basis of) the first contains the second (in the wider sense); and if each of two ideals <m>M, M'</m> contains the other (in the wider sense) <m>M, M'</m> are said to be equivalent in the wider sense. We denote such equivalence by <m>M \sim M'</m>, having already denoted strict equivalence by <m>M = M'</m>. Kronecker also remarks that (in the wider sense) if <m>M</m> contains <m>M'</m> and <m>M'</m> contains <m>M''</m> then <m>M</m> contains <m>M''</m>. Consequently if <m>M \sim M'</m> and <m>M \sim M''</m> then <m>M' \sim M''</m>.
+    </p>
+
+    <!-- Original: theorem without a heading, statement in italic, closing the paragraph above, page 108 -->
+    <theorem xml:id="note-ideals-theorem-product-equivalent">
+        <statement>
+            <p>
+                If <m>M, M_1, M_2, \ldots, M_k</m> have the meanings given to them above we have <m>M \sim M_1M_2\ldots M_k</m>.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        This conception of wider equivalence is of considerable importance, and is specially applicable to Kronecker's theory. To any ideal <m>M</m> of a given corpus of functions there corresponds a unique <em>closed</em> equivalent ideal <m>M_0</m> within the corpus. The elements of <m>M_0</m> consist of all whole functions <m>\Pi</m> of the corpus which satisfy identically an equation of the type
+        <md>
+            \Pi^\rho + \Pi^{(1)}\Pi^{\rho-1} + \Pi^{(2)}\Pi^{\rho-2} + \ldots + \Pi^{(\rho)} = 0,
+        </md>
+        where <m>\Pi^{(i)}</m> is an element of <m>M^i</m>. Any <m>\Pi</m> which satisfies identically an equation
+        <md>
+            \Pi^\sigma + \Pi_0^{(1)}\Pi^{\sigma-1} + \Pi_0^{(2)}\Pi^{\sigma-2} + \ldots + \Pi_0^{(\sigma)} = 0,
+        </md>
+        where <m>\Pi_0^{(i)}</m> is an element of <m>M_0^i</m>, satisfies a linear identity of the same type and is an element of <m>M_0</m>. All ideals in the corpus equivalent to <m>M</m> are equivalent to <m>M_0</m>. A closed ideal may have relevant imbedded spreads; the closed module <m>(x_1^2, x_1x_2)</m> is an example.
+    </p>
+
+    <!-- Original: theorem without a heading, statement in italic, page 108 -->
+    <theorem xml:id="note-ideals-theorem-wider-cancellation">
+        <statement>
+            <p>
+                If (speaking in the wider sense) <m>M'</m> contains <m>M''</m> then <m>MM'</m> contains <m>MM''</m>, and conversely if <m>MM'</m> contains <m>MM''</m> then <m>M'</m> contains <m>M''</m>; consequently if <m>MM' \sim MM''</m> then <m>M' \sim M''</m>.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        This theorem is not true for strict (or linear) equivalence, i.e. if <m>MM' = MM''</m> it does not follow that <m>M' = M''</m> (see § 24, Ex. i<!-- XREF: ch3, § 24, Ex. i -->) unless <m>M</m> is an unmixed ideal of rank <m>1</m> (defined below).
+    </p>
+
+    <!-- page 109 (PDF 129) -->
+    <p>
+        Let
+        <md>
+            M = (\alpha_1, \alpha_2, \ldots, \alpha_k), \quad M' = (\alpha_1', \alpha_2', \ldots, \alpha'_{k'}), \quad M'' = (\alpha_1'', \alpha_2'', \ldots, \alpha''_{k''}).
+        </md>
+        Then if <m>M'</m> contains <m>M''</m> each element <m>\alpha'</m> of the basis of <m>M'</m> satisfies an identity
+        <md>
+            \alpha'^\rho + \alpha^{(1)}\alpha'^{\rho-1} + \alpha^{(2)}\alpha'^{\rho-2} + \ldots + \alpha^{(\rho)} = 0,
+        </md>
+        where <m>\alpha^{(i)}</m> is an element of <m>M''^i</m>, i.e. a homogeneous polynomial in <m>\alpha_1'', \alpha_2'', \ldots, \alpha''_{k''}</m> of degree <m>i</m> with whole functions of the corpus for coefficients. Putting <m>\alpha'\alpha_j = \alpha</m> we have
+        <md>
+            \alpha^\rho + \alpha^{(1)}\alpha_j\alpha^{\rho-1} + \alpha^{(2)}\alpha_j^2\alpha^{\rho-2} + \ldots + \alpha^{(\rho)}\alpha_j^\rho = 0,
+        </md>
+        where <m>\alpha^{(i)}\alpha_j^i</m> is an element of <m>(MM'')^i</m>; hence <m>\alpha</m> contains <m>MM''</m>, i.e. <m>MM'</m> contains <m>MM''</m>. Conversely, given that <m>MM'</m> contains <m>MM''</m>, <m>\alpha'\alpha_j</m> contains <m>MM''</m> where <m>\alpha'</m> is any element of <m>M'</m>, i.e. we have an identity
+        <md>
+            (\alpha'\alpha_j)^{\rho_j} + \beta_j^{(1)}(\alpha'\alpha_j)^{\rho_j-1} + \beta_j^{(2)}(\alpha'\alpha_j)^{\rho_j-2} + \ldots + \beta_j^{(\rho_j)} = 0,
+        </md>
+        where <m>\beta_j^{(i)}</m> is an element of <m>(MM'')^i = (\alpha_1, \alpha_2, \ldots, \alpha_k)^i(\alpha_1'', \alpha_2'', \ldots, \alpha''_{k''})^i</m>. Hence this identity is homogeneous and of degree <m>\rho_j</m> in <m>\alpha_1, \alpha_2, \ldots, \alpha_k</m>, and arranging it in power products of these, each coefficient is homogeneous and of degree <m>\rho_j</m> in <m>\alpha', \alpha_1'', \alpha_2'', \ldots, \alpha''_{k''}</m>. There are <m>k</m> such equations for the same <m>\alpha'</m>, viz. when <m>j = 1, 2, \ldots, k</m>. The resultant of the <m>k</m> equations with respect to <m>\alpha_1, \alpha_2, \ldots, \alpha_k</m> is a homogeneous equation in <m>\alpha', \alpha_1'', \alpha_2'', \ldots, \alpha''_{k''}</m> of degree <m>k\rho_1\rho_2\ldots\rho_k</m>, since it is homogeneous and of degree <m>\rho_1\rho_2\ldots\rho_k/\rho_j</m> in the coefficients of the <m>j^{\mathrm{th}}</m> equation. Also since the resultant is homogeneous in <m>\alpha', \alpha_1'', \alpha_2'', \ldots, \alpha''_{k''}</m>, and is found by a purely algebraical process, we can find the coefficient of <m>\alpha'^{k\rho_1\rho_2\ldots\rho_k}</m> in it by supposing all of <m>\alpha_1'', \alpha_2'', \ldots, \alpha''_{k''}</m> to be zeros. The resultant then becomes the resultant of <m>(\alpha'\alpha_1)^{\rho_1}, (\alpha'\alpha_2)^{\rho_2}, \ldots, (\alpha'\alpha_k)^{\rho_k}</m>, viz. <m>\alpha'^{k\rho_1\rho_2\ldots\rho_k}</m>. The coefficient of this term is therefore <m>1</m>. Hence <m>\alpha'</m> contains <m>M''</m>, i.e. <m>M'</m> contains <m>M''</m>.
+    </p>
+
+    <p>
+        The above properties are true not only for ideals but also for modules and for involutions whether of absolutely whole or relatively whole algebraic functions.
+    </p>
+
+    <p>
+        Kronecker's way of considering a set of whole algebraic quantities <m>\alpha_0, \alpha_1, \ldots, \alpha_l</m> (numbers or functions) is more direct than Dedekind's. He sets them in a frame or form<!-- Original: footnote *, page 109, in two paragraphs --><fn xml:id="note-ideals-fn-form">We use the term <em>form</em> here and later as meaning a <em>representation</em> which is not a function but is subject to algebraic laws and operations. The form becomes a function of <m>u</m> if <m>u</m> is regarded as a variable or parameter. The notation <m>\alpha_u</m> for a form is copied from König; and the notation for an ideal <m>M = (\alpha_0, \alpha_1, \ldots, \alpha_l)</m> is the same as that used in the text for a module. Kronecker's notation is quite different; e.g. he uses <m>M</m> for an element which is denoted above by <m>\alpha</m>, and the term modular system as equivalent to divisor system or basis.</fn>
+        <md>
+            \alpha_u = \alpha_0 + \alpha_1u + \alpha_2u^2 + \ldots + \alpha_lu^l,
+        </md>
+        where <m>u</m> is an indeterminate. Instead of power products of one indeterminate <m>u</m> we could use <m>l</m> indeterminates <m>u_1, u_2, \ldots, u_l</m> or power products of any less <!-- page 110 (PDF 130) -->number. The indeterminates serve merely to separate the quantities <m>\alpha_0, \alpha_1, \ldots, \alpha_l</m>. Kronecker then expands <m>\norm\alpha_u</m> in powers of <m>u</m>, viz.
+        <md>
+            <mrow>\norm\alpha_u \amp = (\alpha_0 + \alpha_1u + \ldots + \alpha_lu^l)(\alpha_0' + \alpha_1'u + \ldots + \alpha_l'u^l)\ldots</mrow>
+            <mrow>\amp \qquad\qquad \ldots(\alpha_0^{(m-1)} + \alpha_1^{(m-1)}u + \ldots + \alpha_l^{(m-1)}u^l)</mrow>
+            <mrow>\amp = F_0 + F_1u + F_2u^2 + \ldots + F_ku^k \qquad (k = lm),</mrow>
+        </md>
+        where <m>F_0, F_1, \ldots, F_k</m> are whole rational functions of <m>x_1, x_2, \ldots, x_n</m>.
+    </p>
+
+    <p>
+        If <m>F_0, F_1, \ldots, F_k</m> have an H.C.F. <m>D</m>, which may be a rational integer only, or a whole rational function of <m>x_1, x_2, \ldots, x_n</m>, then, having regard to the fact that <m>\norm\alpha_u</m> is the product of the above factors, we may say that <m>\alpha_0, \alpha_1, \ldots, \alpha_l</m> have something in common of the nature of a factor, which may be called their ideal common factor, and may be represented by the form <m>\alpha_u</m>. So long as this factor <m>D</m>, which is the complete partial resolvent of rank <m>1</m> of the module <m>(F_0, F_1, \ldots, F_k)</m>, is only taken into account, while the partial resolvents of higher rank are neglected, Kronecker's theory is a theory of factorisation only.
+    </p>
+
+    <p>
+        Dedekind had established a theory of factorisation of whole algebraic numbers, which he subsequently extended to relatively whole algebraic functions of one variable. Considering that the factorisation of whole rational functions is exactly parallel to that of whole rational numbers the question naturally arises whether the factorisation of whole algebraic functions is parallel to that of whole algebraic numbers. Kronecker proved that it was absolutely parallel.
+    </p>
+
+    <p>
+        Kronecker says that <m>\alpha_u</m> and <m>\norm\alpha_u</m> are <em>primitive</em> or <em>unit</em> forms if <m>D = 1</m>. This is legitimate in a theory of factorisation. Later he says that they are properly primitive only if the module<!-- Original: footnote *, page 110 --><fn xml:id="note-ideals-fn-module-and-ideal">The module <m>(F_0, F_1, \ldots, F_k)</m> is the aggregate of all whole rational functions <m>A_0F_0 + A_1F_1 + \ldots + A_kF_k</m>, and the ideal <m>(F_0, F_1, \ldots, F_k)</m> in the domain <m>\omega(\alpha)</m> is the aggregate of all functions <m>\beta_0F_0 + \beta_1F_1 + \ldots + \beta_kF_k</m>, where <m>\beta_0, \beta_1, \ldots, \beta_k</m> are elements of <m>\omega(\alpha)</m>.</fn> <m>(F_0, F_1, \ldots, F_k) = (1)</m>. If <m>D \neq 1</m> then <m>\norm\alpha_u/D</m> is a unit form. Kronecker names <m>\alpha_u/(\norm\alpha_u/D)</m> an <q>algebraic modulus or divisor,</q> which may be interpreted, an <q>equivalent of <m>\alpha_u</m></q> in respect to divisibility and factorisation. König names <m>\alpha_u/\epsilon_u</m>, where <m>\epsilon_u</m> is any unit form in <m>\omega(\alpha)</m>, an <em>ideal whole quantity</em> of <m>\omega(\alpha)</m>; and accepts the rather absurd paradox that the sum of two such quantities is their H.C.F. It would be preferable to name <m>\alpha_u/\epsilon_u</m> an <em>ideal whole form</em>. He proves that such ideal forms can be uniquely resolved (in the sense of equivalence) into products of prime ideal forms, and shows how for a given form the prime factors can be actually found.
+    </p>
+
+    <p>
+        To compare two forms <m>\alpha_u</m> and <m>\alpha_u'</m> Kronecker considers the fraction <m>\alpha_u'/\alpha_u</m> and rationalizes the denominator by multiplying numerator and denominator by <m>\norm\alpha_u/\alpha_u</m>, which is a (strictly) whole form in <m>\omega(\alpha)</m>. If the new numerator <m>\alpha_u'\norm\alpha_u/\alpha_u</m> is divisible by the <m>D</m> of the new denominator <m>\norm\alpha_u</m> then the form <m>\alpha_u'</m> is said to be divisible by the form <m>\alpha_u</m>. If further the quotient of <!-- page 111 (PDF 131) --><m>\alpha_u'\norm\alpha_u/\alpha_u</m> by <m>D</m> is a unit form, then <m>\alpha_u'/\alpha_u = \epsilon_u'/\epsilon_u</m>, where <m>\epsilon_u, \epsilon_u'</m> are both unit forms, and the ideal forms <m>\alpha_u, \alpha_u'</m> are equivalent as regards divisibility. The divisibility of <m>\alpha_u'</m> by <m>\alpha_u</m> is the same thing as the divisibility of the ideal <m>(\alpha_0', \alpha_1', \ldots, \alpha'_{l'})</m> by the ideal <m>(\alpha_0, \alpha_1, \ldots, \alpha_l)</m> in the case of algebraic numbers and relatively whole algebraic functions of one variable; but not in other cases. This, as we show below, is a consequence of the fact that in these two cases <m>(F_0, F_1, \ldots, F_k) = (D)</m>.
+    </p>
+
+    <p>
+        Let <m>M</m> be the ideal <m>(\alpha_0, \alpha_1, \ldots, \alpha_l)</m>, and, as before, let
+        <md>
+            \norm\alpha_u = F_0 + F_1u + \ldots + F_ku^k \qquad (k = lm).
+        </md>
+        Then, in the Galoisian domain <m>\Omega(\alpha, \alpha', \ldots, \alpha^{(m-1)})</m>, the ideal <m>(F_0, F_1, \ldots, F_k)</m> is equivalent to the product of <m>M</m> and its conjugates <m>M', M'', \ldots, M^{(m-1)}</m>, by the fundamental theorem; and another ideal <m>(F_0', F_1', \ldots, F'_{k'})</m> obtained in a similar way from any other basis of <m>M</m> is equivalent to <m>(F_0, F_1, \ldots, F_k)</m>, i.e. a homogeneous equation of degree <m>\rho</m> exists between <m>F_i', F_0, F_1, \ldots, F_k</m>, in which the coefficient of <m>F_i'^\rho</m> is <m>1</m>, and the other coefficients are whole elements of the Galoisian domain. By rationalizing the equation it follows that the <em>modules</em> <m>(F_0, F_1, \ldots, F_k)</m>, <m>(F_0', F_1', \ldots, F'_{k'})</m> are equivalent. Hence we may define the rank of the ideal <m>M</m> and of the form <m>\alpha_u</m> to be the rank of the module <m>(F_0, F_1, \ldots, F_k)</m>. We may also say that the ideal <m>M</m> is unmixed in the wider sense if the closed module equivalent to <m>(F_0, F_1, \ldots, F_k)</m> is unmixed.
+    </p>
+
+    <p>
+        A <em>principal ideal</em> is an ideal <m>(\beta)</m> having a basis consisting of a single element <m>\beta</m>.
+    </p>
+
+    <p>
+        It can be proved without difficulty that <em>the only ideal in a given corpus <m>\Omega(\alpha)</m> equivalent to a principal ideal <m>(\beta)</m> is the ideal <m>(\beta)</m> itself.</em>
+    </p>
+
+    <p>
+        The ideal <m>M</m> above is called an <em>unmixed ideal of rank <m>1</m></em> if <m>(F_0, F_1, \ldots, F_k)</m> is a principal ideal, i.e. if <m>(F_0, F_1, \ldots, F_k) = (D) \neq (1)</m>.
+    </p>
+
+    <p>
+        Suppose now that <m>M = (\alpha_0, \alpha_1, \ldots, \alpha_l)</m> is an unmixed ideal of rank <m>1</m>, and that the form <m>\alpha_u'</m> is divisible by <m>\alpha_u</m> in the sense defined above. Then, putting
+        <md>
+            \frac{\norm\alpha_u}{\alpha_u} = \beta_0 + \beta_1u + \ldots + \beta_{k-l}u^{k-l},
+        </md>
+        we are given that <m>(\alpha_0' + \alpha_1'u + \ldots + \alpha'_{l'}u^{l'})(\beta_0 + \beta_1u + \ldots + \beta_{k-l}u^{k-l})</m> is divisible by <m>D</m>. Hence <m>\alpha_i'\beta_j</m> is divisible by <m>D</m>, i.e. <m>\alpha_i'\beta_j = D\beta_{ij}</m>. Hence
+        <md>
+            \alpha_i'(\beta_0 + \beta_1u + \ldots + \beta_{k-l}u^{k-l}) = D(\beta_{i0} + \beta_{i1}u + \ldots + \beta_{i,\,k-l}u^{k-l}).
+        </md>
+        Multiplying by <m>\alpha_u</m>, and putting <m>F_i = D\phi_i</m>, we have<fn xml:id="note-ideals-corrected-1">The original prints <m>\phi_k u^l</m>, an apparent misprint. Since <m>F_i = D\phi_i</m> and <m>\operatorname{norm}\alpha_u = F_0 + F_1u + \ldots + F_ku^k</m>, the series ends in <m>\phi_k u^k</m>, which also matches the degree <m>k</m> of the right-hand side.</fn>
+        <md>
+            \alpha_i'(\phi_0 + \phi_1u + \ldots + \phi_ku^k) = (\beta_{i0} + \beta_{i1}u + \ldots + \beta_{i,\,k-l}u^{k-l})(\alpha_0 + \alpha_1u + \ldots + \alpha_lu^l).
+        </md>
+        Hence
+        <md>
+            (\beta_{i0}, \beta_{i1}, \ldots, \beta_{i,\,k-l})(\alpha_0, \alpha_1, \ldots, \alpha_l) \sim (\alpha_i')(\phi_0, \phi_1, \ldots, \phi_k) = (\alpha_i'),
+        </md>
+        since <m>(\phi_0, \phi_1, \ldots, \phi_k) = (1)</m>, and <m>(\alpha_i')</m> is a principal ideal. Hence
+        <md>
+            (\alpha_0', \alpha_1', \ldots, \alpha'_{l'}) = (\ldots, \beta_{ij}, \ldots)(\alpha_0, \alpha_1, \ldots, \alpha_l) \quad (i = 0, 1, \ldots, l', \; j = 0, 1, \ldots, k - l).
+        </md>
+    </p>
+
+    <p>
+        Conversely, if an ideal <m>(\alpha_0', \alpha_1', \ldots, \alpha'_{l'})</m> contains an ideal <m>(\alpha_0, \alpha_1, \ldots, \alpha_l)</m> the form <m>\alpha_u'</m> is divisible by the form <m>\alpha_u</m>, since <m>\alpha_i\norm\alpha_u/\alpha_u</m>, and therefore also <m>\alpha_j'\norm\alpha_u/\alpha_u</m>, is divisible by <m>D</m>.
+    </p>
+
+    <!-- page 112 (PDF 132) -->
+    <!-- Original: theorem without a heading, statement in italic, opening the paragraph below, page 112 -->
+    <theorem xml:id="note-ideals-theorem-true-factor">
+        <statement>
+            <p>
+                Hence an ideal <m>(\alpha_0', \alpha_1', \ldots, \alpha'_{l'})</m> which contains an unmixed ideal <m>(\alpha_0, \alpha_1, \ldots, \alpha_l)</m> of rank <m>1</m> is the product of <m>(\alpha_0, \alpha_1, \ldots, \alpha_l)</m> and a third ideal <m>(\ldots, \beta_{ij}, \ldots)</m>, i.e. it has <m>(\alpha_0, \alpha_1, \ldots, \alpha_l)</m> as a true factor.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        This includes Dedekind's principal result, since all ideals considered by him are unmixed ideals of rank <m>1</m>. If the ideal <m>(\alpha_0', \alpha_1', \ldots, \alpha'_{l'})</m> is also unmixed the quotient <m>(\ldots, \beta_{ij}, \ldots)</m> is also unmixed. Hence there exists a theory of factorisation for the whole aggregate of unmixed ideals of rank <m>1</m> in a corpus <m>\Omega(\alpha)</m>.
+    </p>
+
+    <!-- Original: theorem without a heading, statement in italic, page 112 -->
+    <theorem xml:id="note-ideals-theorem-multiplied-to-principal">
+        <statement>
+            <p>
+                It follows that an unmixed ideal <m>(\alpha_0, \alpha_1, \ldots, \alpha_l)</m> of rank <m>1</m> can be multiplied by a second unmixed ideal of rank <m>1</m> so as to become the principal ideal <m>(\beta)</m>, where <m>\beta</m> is any element of <m>(\alpha_0, \alpha_1, \ldots, \alpha_l)</m>.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        <em>If it be true</em> that any ideal of rank <m>1</m> must contain an unmixed ideal of rank <m>1</m>, which is obvious in the two cases considered by Dedekind, but has not been proved in general so far as I know, then <em>any unmixed ideal of rank <m>1</m> is a unique product of unmixed prime ideals of rank <m>1</m>.</em> For, assuming the truth of the hypothesis, it can be shown that any two given unmixed ideals <m>M, M'</m> of rank <m>1</m> which have a common factor must have an H.C.F., viz. the unmixed ideal <m>M''</m> of rank <m>1</m> such that <m>(M, M') = M''M'''</m>, where <m>M'''</m> is either <m>(1)</m> or of rank <m>\gt 1</m>. It can be easily proved that the ideals <m>M'', M'''</m> thus defined are unique, and that any unmixed ideal of rank <m>1</m> which is a factor of <m>M</m> and of <m>M'</m> is a factor of <m>M''</m>; hence <m>M''</m> is the H.C.F. of <m>M</m> and <m>M'</m>. In the cases considered by Dedekind <m>(M, M')</m> is itself an unmixed ideal of rank <m>1</m>, and <m>M'' = (M, M')</m>. I cannot say whether this resolution into prime factors is exactly what is meant by Kronecker in his statement XIII, p. 89<!-- XREF: Kronecker's memoir, not in this book -->; and I cannot attach any true meaning to the parallel statement <m>\mathrm{XIII}^\circ</m>, p. 92<!-- XREF: Kronecker's memoir, not in this book -->, regarded as an extension of XIII.
+    </p>
+
+    <p>
+        Kronecker also considers another kind of divisibility of a form <m>\alpha_u'</m> by a form <m>\alpha_u</m>, which is more adaptable to the <em>general</em> theory of ideals. A form <m>\alpha_u'</m> might be defined as divisible by <m>\alpha_u</m> if the ideal <m>M' = (\alpha_0', \alpha_1', \ldots, \alpha'_{l'})</m> contains the ideal <m>M = (\alpha_0, \alpha_1, \ldots, \alpha_l)</m> in the strict sense. This definition is open to the objection that <m>\alpha_u'\beta_u</m> could be divisible by <m>\alpha_u\beta_u</m> without <m>\alpha_u'</m> being divisible by <m>\alpha_u</m>. The objection disappears when a wider definition is taken, viz. that <m>\alpha_u'</m> is divisible by <m>\alpha_u</m> if <m>M'</m> contains <m>M</m> in the wider sense.
+    </p>
+
+    <p>
+        The necessary and sufficient condition that any given ideal
+        <md>
+            M' = (\alpha_0', \alpha_1', \ldots, \alpha'_{l'})
+        </md>
+        may contain any other given ideal <m>M = (\alpha_0, \alpha_1, \ldots, \alpha_l)</m> in the wider sense is that the ideal corresponding to <m>\alpha_u'\norm\alpha_u/\alpha_u</m> contains the ideal <m>(F_0, F_1, \ldots, F_k)</m> corresponding to <m>\norm\alpha_u</m> in the wider sense, <em>which is the same thing</em> as containing the module <m>(F_0, F_1, \ldots, F_k)</m> in the wider sense. In other words, it is necessary and sufficient that each of the <m>k - l + l' + 1</m> coefficients <m>\alpha''</m> of the form <m>\alpha_u'\norm\alpha_u/\alpha_u</m> should satisfy identically an equation of some degree <m>\rho</m> which is homogeneous in <m>\alpha'', F_0, F_1, \ldots, F_k</m>, the coefficient of <m>\alpha''^\rho</m> being <m>1</m>, and the other coefficients whole rational functions.
+    </p>
+    <!-- Below a rule at the foot of page 112 stands the printer's imprint of the volume, "Cambridge: printed by J. B. Peace, M.A. at the University Press", which is not part of the Note. -->
 </appendix>
