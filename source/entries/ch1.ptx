@@ -2,7 +2,714 @@
 <!-- Original: I. The Resultant -->
 <chapter xml:id="ch1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The Resultant</title>
-    <p>
-        Not yet transcribed (printed pages 3-17).
-    </p>
+
+    <!-- page 3 (PDF 23) -->
+    <!-- Original: § 1 -->
+    <section xml:id="ch1-art-1">
+        <title/>
+
+        <p>
+            The Resultant is defined in the first instance with respect to <m>n</m> <em>homogeneous</em> polynomials <m>F_1, F_2, \ldots, F_n</m> in <m>n</m> variables, of degrees <m>l_1, l_2, \ldots, l_n</m>, each polynomial being complete in all its terms with literal coefficients, all different. The resultant of any <m>n</m> given homogeneous polynomials in <m>n</m> variables is the value which the resultant in the general case assumes for the given case. The resultant of <m>n</m> given non-homogeneous polynomials in <m>n - 1</m> variables is the resultant of the corresponding homogeneous polynomials of the same degrees obtained by introducing a variable <m>x_0</m> of homogeneity.
+        </p>
+
+        <!-- Original: unnumbered "Definitions." (plural run-in head), page 3 -->
+        <definition xml:id="ch1-definition-elementary-member">
+            <statement>
+                <p>
+                    An <em>elementary member</em> of the module <m>(F_1, F_2, \ldots, F_n)</m> is any member of the type <m>\omega F_i</m> <m>(i = 1, 2, \ldots, n)</m>, where <m>\omega</m> is any power product of <m>x_1, x_2, \ldots, x_n</m>. What is and what is not an elementary member depends on the basis chosen for the module.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            The total number of elementary members of an assigned degree is evidently finite.
+        </p>
+
+        <p>
+            <!-- The original's factorials are the old form, a bar under and to the left of the number. -->
+            <!-- In this array and the three later ones, the original's rules enclose only the body, not the borders of labels. -->
+            The diagram below represents the array of the coefficients of all elementary members of <m>(F_1, F_2, \ldots, F_n)</m> of degree <m>t</m>, arranged under the power products <m>\omega_1^{(t)}, \omega_2^{(t)}, \ldots, \omega_\mu^{(t)}</m> of degree <m>t</m> <m>\left(\mu = \dfrac{(t+n-1)!}{t!\,(n-1)!}\right)</m>:
+            <md xml:id="ch1-eq-array-degree-t">
+                \begin{array}{r|cccc|}
+                \amp \omega_1^{(t)} \amp \omega_2^{(t)} \amp \ldots \amp \omega_\mu^{(t)} \\ \hline
+                \lambda_1 \amp a_1 \amp b_1 \amp \ldots \amp k_1 \\
+                \lambda_2 \amp a_2 \amp b_2 \amp \ldots \amp k_2 \\
+                \amp \ldots \amp \ldots \amp \ldots \amp \ldots \\
+                \lambda_\rho \amp a_\rho \amp b_\rho \amp \ldots \amp k_\rho
+                \end{array}
+            </md>
+            Each row of the array, in association with <m>\omega_1^{(t)}, \omega_2^{(t)}, \ldots, \omega_\mu^{(t)}</m>, represents an elementary member of degree <m>t</m>; and the rows of the array corresponding to <m>F_i</m> all consist of the same elements (the coefficients of <m>F_i</m> and zeros) but in different columns.
+        </p>
+
+        <p>
+            Any member <m>F = X_1F_1 + X_2F_2 + \ldots + X_nF_n</m> of degree <m>t</m> is evidently a linear combination <m>\lambda_1\omega_1F_1 + \lambda_2\omega_2F_1 + \ldots + \lambda_p\omega_pF_i + \ldots + \lambda_\rho\omega_\rho F_n</m> of elementary members of degree <m>t</m>, and is represented by the above array when bordered by <m>\lambda_1, \lambda_2, \ldots, \lambda_\rho</m> on the left, where <m>\lambda_1, \lambda_2, \ldots, \lambda_\rho</m> are the coefficients of <m>X_1, X_2, \ldots, X_n</m>, some of which may be zeros.
+        </p>
+
+        <p>
+            This bordered array also shows in a convenient way the whole coefficients of the terms of <m>F</m>, viz. <m>\sum\lambda a, \sum\lambda b, \ldots, \sum\lambda k</m>.
+        </p>
+
+        <!-- page 4 (PDF 24) -->
+        <p>
+            These remarks and definitions are equally applicable to any module <m>(F_1, F_2, \ldots, F_k)</m> of homogeneous or non-homogeneous polynomials; but the following definition applies only to the particular module <m>(F_1, F_2, \ldots, F_n)</m>.
+        </p>
+
+        <!-- Original: unnumbered definition, with no head of its own (under the plural head "Definitions." of page 3), page 4 -->
+        <definition xml:id="ch1-definition-resultant">
+            <statement>
+                <p>
+                    The <em>resultant</em> <m>R</m> of <m>F_1, F_2, \ldots, F_n</m> is the H.C.F. of the determinants of the above array for degree <m>t = l + 1</m>, where <m>l = l_1 + l_2 + \ldots + l_n - n</m>. It will be shown (<xref ref="ch1-art-7" text="custom">§ 7</xref>) that <m>R</m> is homogeneous and of degree <m>l_1l_2\ldots l_n/l_i</m> in the coefficients of <m>F_i</m> <m>(i = 1, 2, \ldots, n)</m>.
+                </p>
+            </statement>
+        </definition>
+    </section>
+
+    <!-- Original: § 2 -->
+    <section xml:id="ch1-art-2">
+        <title>Resultant of two homogeneous polynomials in two variables</title>
+
+        <p>
+            Let
+            <md>
+                <mrow>F_1 \amp = a_1x_1^{l_1} + b_1x_1^{l_1-1}x_2 + \ldots + k_1x_2^{l_1},</mrow>
+                <mrow>F_2 \amp = k_2x_1^{l_2} + \ldots + a_2x_2^{l_2},</mrow>
+                <mrow>l \amp = l_1 + l_2 - 2.</mrow>
+            </md>
+            The array of the coefficients of all elementary members of <m>(F_1, F_2)</m> of degree <m>l + 1</m>, viz. <m>x_1^{l_2-1}F_1, x_1^{l_2-2}x_2F_1, \ldots\ x_2^{l_2-1}F_1, x_1^{l_1-1}F_2, \ldots, x_2^{l_1-1}F_2</m>, has <m>l_2</m> rows corresponding to <m>F_1</m> and <m>l_1</m> rows corresponding to <m>F_2</m>, and the same number <m>l_1 + l_2</m> of rows in all as columns. The resultant <m>R</m> is therefore the determinant of this array. The array is
+            <!-- The single dots stand for zeros; the gaps after the second and fifth rows are the original's, for rows left out.  The fifth row has no label at the left. -->
+            <md xml:id="ch1-eq-array-two-variables">
+                \begin{array}{r|ccccccc|l}
+                \amp \omega_1^{(l+1)} \amp \omega_2^{(l+1)} \amp \ldots \amp \omega_{l_1+1}^{(l+1)} \amp \ldots \amp \ldots \amp \omega_{l+2}^{(l+1)} \amp \\ \hline
+                \lambda_1 \amp a_1 \amp b_1 \amp \ldots \amp k_1 \amp . \amp . \amp . \amp = x_1^{l_2-1}F_1 \\
+                \lambda_2 \amp . \amp a_1 \amp b_1 \amp \ldots \amp k_1 \amp . \amp . \amp = x_1^{l_2-2}x_2F_1 \\[3ex]
+                \lambda_{l_2} \amp . \amp . \amp a_1 \amp b_1 \amp \ldots \amp \ldots \amp k_1 \amp = x_2^{l_2-1}F_1 \\
+                \lambda_{l_2+1} \amp k_2 \amp \ldots \amp \ldots \amp a_2 \amp . \amp . \amp . \amp = x_1^{l_1-1}F_2 \\
+                \amp . \amp k_2 \amp \ldots \amp \ldots \amp a_2 \amp . \amp . \amp = x_1^{l_1-2}x_2F_2 \\[3ex]
+                \lambda_{l+2} \amp . \amp . \amp k_2 \amp \ldots \amp \ldots \amp \ldots \amp a_2 \amp = x_2^{l_1-1}F_2
+                \end{array}
+            </md>
+            On the right are written the elementary members which the rows represent. Thus, neglecting the left hand border, we may regard the diagram as a set of <m>l + 2</m> identical equations for
+            <md>
+                \omega_1^{(l+1)}, \quad \omega_2^{(l+1)}, \ldots, \omega_{l+2}^{(l+1)}.
+            </md>
+            Solving them we have
+            <md>
+                R\omega_i^{(l+1)} = A_{i1}F_1 + A_{i2}F_2 \quad (i = 1, 2, \ldots, l + 2),
+            </md>
+            where <m>A_{i1}, A_{i2}</m> are polynomials whose coefficients are whole functions of the coefficients of <m>F_1, F_2</m>. Hence
+            <md>
+                R\omega^{(l+1)} \equiv 0 \bmod (F_1, F_2),
+            </md>
+            <!-- page 5 (PDF 25) -->
+            where <m>\omega^{(l+1)}</m> is any power product of <m>x_1, x_2</m> of degree <m>l + 1</m>. This expresses the first important property of <m>R</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 3 -->
+    <section xml:id="ch1-art-3">
+        <title>Irreducibility of <m>R</m></title>
+
+        <p>
+            The general expression for the resultant <m>R</m> is irreducible in the sense that it cannot be resolved into two factors each of which is a whole function of the coefficients of <m>F_1, F_2</m>. When this has been proved it follows that any whole function of the coefficients of <m>F_1, F_2</m> which vanishes as a consequence of <m>R</m> vanishing must be divisible by <m>R</m>.
+        </p>
+
+        <p>
+            <m>R</m> has a term <m>a_1^{l_2}a_2^{l_1}</m> obtained from the diagonal of the determinant, and this is the only term of <m>R</m> containing <m>a_2^{l_1}</m>. Also, when <m>a_1 = 0</m>, <m>R</m> has a term <m>(-1)^{l_2}k_2b_1^{l_2}a_2^{l_1-1}</m>, and this is the only term of <m>R</m> containing <m>a_2^{l_1-1}</m> when <m>a_1 = 0</m>. Hence, when <m>R</m> is expanded in powers of <m>a_2</m> to two terms, we have
+            <md>
+                R = a_1^{l_2}a_2^{l_1} + ba_2^{l_1-1} + \ldots,
+            </md>
+            where
+            <md>
+                b \equiv (-1)^{l_2}k_2b_1^{l_2} \bmod a_1.
+            </md>
+            Hence if <m>R</m> can be written as a product of two factors, we have
+            <md>
+                R = (a_1^{p_1}a_2^{p_2} + \ldots)(a_1^{q_1}a_2^{q_2} + \ldots),
+            </md>
+            where <m>p_1 + q_1 = l_2</m> and <m>p_2 + q_2 = l_1</m>, and either <m>p_1</m> or <m>q_1</m> is zero; for otherwise the coefficient <m>b</m> of <m>a_2^{l_1-1}</m> would be zero or divisible by <m>a_1</m>, which is not the case. Hence one of the factors of <m>R</m> is independent of the coefficients of <m>F_1</m>, since both factors must be homogeneous in the coefficients of <m>F_1</m>. Similarly one of the factors must be independent of the coefficients of <m>F_2</m>, i.e.
+            <md>
+                R = (a_1^{l_2} + \ldots)(a_2^{l_1} + \ldots) = a_1^{l_2}a_2^{l_1},
+            </md>
+            since the whole coefficient of <m>a_1^{l_2}</m> in <m>R</m> is <m>a_2^{l_1}</m>, and of <m>a_2^{l_1}</m> is <m>a_1^{l_2}</m>. This is not true; hence <m>R</m> is irreducible.
+        </p>
+    </section>
+
+    <!-- Original: § 4 -->
+    <section xml:id="ch1-art-4">
+        <title/>
+
+        <!-- Original: theorem without a heading, statement in italic, page 5 -->
+        <theorem xml:id="ch1-theorem-proper-solution-two">
+            <statement>
+                <p>
+                    The necessary and sufficient condition that the equations <m>F_1 = F_2 = 0</m> may have a proper solution (i.e. a solution other than <m>x_1 = x_2 = 0</m>) is the vanishing of <m>R</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This is the fundamental property of the resultant. If the equations <m>F_1 = F_2 = 0</m> have a solution other than <m>x_1 = x_2 = 0</m> it follows from
+            <md>
+                Rx_1^{l+1} \equiv 0 \bmod (F_1, F_2), \quad Rx_2^{l+1} \equiv 0 \bmod (F_1, F_2),
+            </md>
+            that <m>R = 0</m>, by giving to <m>x_1, x_2</m> the values (not both zero) which satisfy the equations <m>F_1 = F_2 = 0</m>.
+        </p>
+
+        <p>
+            Conversely if <m>R = 0</m> we can choose <m>\lambda_1, \lambda_2, \ldots, \lambda_{l+2}</m> so that the sum of their products with the elements in each column of the <!-- page 6 (PDF 26) -->determinant <m>R</m> vanishes. Multiplying each sum by the power product corresponding to its column, and adding by rows, we have
+            <md>
+                <mrow>\amp (\lambda_1x_1^{l_2-1} + \lambda_2x_1^{l_2-2}x_2 + \ldots + \lambda_{l_2}x_2^{l_2-1})F_1</mrow>
+                <mrow>\amp \qquad\qquad + (\lambda_{l_2+1}x_1^{l_1-1} + \ldots + \lambda_{l+2}x_2^{l_1-1})F_2 = 0,</mrow>
+            </md>
+            where <m>\lambda_1, \lambda_2, \ldots\ \lambda_{l+2}</m> do not all vanish. Hence, since <m>\lambda_1x_1^{l_2-1} + \ldots</m> is of less degree than <m>F_2</m>, <m>F_1</m> must have a factor in common with <m>F_2</m>, and the equations <m>F_1 = F_2 = 0</m> have a proper solution.
+        </p>
+
+        <p>
+            In the following article another proof is given which can be extended more easily to any number of variables.
+        </p>
+    </section>
+
+    <!-- Original: § 5 -->
+    <section xml:id="ch1-art-5">
+        <title/>
+
+        <p>
+            When <m>R \neq 0</m> there are <m>l + 2</m> linearly independent members of <m>(F_1, F_2)</m> of degree <m>l + 1</m>, and <m>l</m> of degree <m>l</m>. When <m>R = 0</m> there are only <m>l + 1</m> linearly independent members of degree <m>l + 1</m> and still <m>l</m> of degree <m>l</m>, i.e. in each case <m>1</m> less than the number of terms in a polynomial of degree <m>l + 1</m> and <m>l</m> respectively. Hence there will be one and only one identical linear relation between the coefficients of the general member of <m>(F_1, F_2)</m> whether of degree <m>l + 1</m> or <m>l</m>. Let this identical relation for degree <m>l + 1</m> be
+            <md>
+                c_{l+1,0}z_{l+1,0} + c_{l,1}z_{l,1} + \ldots + c_{0,l+1}z_{0,l+1} = 0,
+            </md>
+            where <m>z_{i,j}</m> denotes the coefficient of <m>x_1^ix_2^j</m> in the general member of <m>(F_1, F_2)</m> of degree <m>i + j</m>, and the <m>c_{i,j}</m> are constants. Then, if <m>F</m> is the general member
+            <md>
+                z_{l,0}x_1^l + z_{l-1,1}x_1^{l-1}x_2 + \ldots + z_{0,l}x_2^l
+            </md>
+            of <m>(F_1, F_2)</m> of degree <m>l</m>, <m>x_1F</m> is a member of degree <m>l + 1</m> whose coefficients must satisfy the relation above. Hence
+            <md>
+                c_{l+1,0}z_{l,0} + c_{l,1}z_{l-1,1} + \ldots + c_{1,l}z_{0,l} = 0.
+            </md>
+            Similarly
+            <md>
+                c_{l,1}z_{l,0} + c_{l-1,2}z_{l-1,1} + \ldots + c_{0,l+1}z_{0,l} = 0,
+            </md>
+            since <m>x_2F</m> is a member of <m>(F_1, F_2)</m> of degree <m>l + 1</m>. These two relations must be equivalent to one only, since only one identical relation exists for degree <m>l</m>. Hence we have
+            <md>
+                \frac{c_{l+1,0}}{c_{l,1}} = \frac{c_{l,1}}{c_{l-1,2}} = \ldots = \frac{c_{1,l}}{c_{0,l+1}} = \frac{\alpha_1}{\alpha_2} \text{ (say)},
+            </md>
+            i.e. <m>c_{l+1,0}, c_{l,1}, \ldots, c_{0,l+1}</m> are proportional to <m>\alpha_1^{l+1}, \alpha_1^l\alpha_2, \ldots, \alpha_2^{l+1}</m>. Hence the original identical relation may be written
+            <md>
+                z_{l+1,0}\alpha_1^{l+1} + z_{l,1}\alpha_1^l\alpha_2 + \ldots + z_{0,l+1}\alpha_2^{l+1} = 0,
+            </md>
+            showing that the general member <m>z_{l+1,0}x_1^{l+1} + \ldots</m> of <m>(F_1, F_2)</m> of degree <m>l + 1</m> vanishes when <m>x_1 = \alpha_1</m>, <m>x_2 = \alpha_2</m>, and that the equations <m>F_1 = F_2 = 0</m> have the proper solution <m>(\alpha_1, \alpha_2)</m>. The theorem being thus proved true in general is assumed to be true in particular.
+        </p>
+    </section>
+
+    <!-- page 7 (PDF 27) -->
+    <!-- Original: § 6 -->
+    <section xml:id="ch1-art-6">
+        <title>Resultant of <m>n</m> homogeneous polynomials in <m>n</m> variables</title>
+
+        <p>
+            The general theory of the resultant to be now given is exactly parallel to that already given for two variables, although it involves points of much greater difficulty as might be expected. Another method of exposition depending on a different definition of the resultant is given in (K<!-- XREF: references, (K) -->, p. 260 ff.).
+        </p>
+
+        <p>
+            Let <m>F_1, F_2, \ldots, F_n</m> be <m>n</m> homogeneous polynomials of degrees <m>l_1, l_2, \ldots, l_n</m> of which all the coefficients are different letters. In particular, let <m>a_1, a_2, \ldots, a_n</m> be the coefficients of <m>x_1^{l_1}, x_2^{l_2}, \ldots, x_n^{l_n}</m> in <m>F_1, F_2, \ldots, F_n</m> respectively, and <m>c_1, c_2, \ldots, c_n</m> the constant terms of <m>F_1, F_2, \ldots, F_n</m> when <m>x_n</m> is put equal to <m>1</m>, so that <m>c_n = a_n</m>. Let
+            <md>
+                l = l_1 + l_2 + \ldots + l_n - n, \quad L = l_1l_2\ldots l_n, \quad L_1 = L/l_1, \quad L_2 = L/l_2, \ldots\ L_n = L/l_n.
+            </md>
+        </p>
+
+        <p>
+            The resultant <m>R</m> of <m>F_1, F_2, \ldots, F_n</m> has already been defined (<xref ref="ch1-art-1" text="custom">§ 1</xref>) as the H.C.F. of the determinants of the array of the coefficients of all elementary members of <m>(F_1, F_2, \ldots, F_n)</m> of degree <m>l + 1</m>.
+        </p>
+
+        <p>
+            We shall first consider a particular determinant <m>D</m> of the array, viz. that representing (<xref ref="ch1-art-1" text="custom">§ 1</xref>) the polynomial
+            <md>
+                X^{(0)}F_1 + X^{(1)}F_2 + \ldots + X^{(n-1)}F_n \text{ of degree } l + 1,
+            </md>
+            where <m>X^{(i)}</m> denotes a polynomial in which all terms divisible by <m>x_1^{l_1}</m> or <m>x_2^{l_2} \ldots</m> or <m>x_i^{l_i}</m> are absent, which may be expressed by saying that <m>X^{(i)}</m> is <em>reduced</em> in <m>x_1, x_2, \ldots, x_i</m>. The polynomial
+            <md>
+                X^{(0)}F_1 + X^{(1)}F_2 + \ldots + X^{(n-1)}F_n
+            </md>
+            is represented by the bordered array
+            <md xml:id="ch1-eq-array-determinant-d">
+                \begin{array}{r|cccc|l}
+                \amp \omega_1^{(l+1)} \amp \omega_2^{(l+1)} \amp \ldots \amp \omega_\mu^{(l+1)} \amp \\ \hline
+                \lambda_1 \amp a_1 \amp b_1 \amp \ldots \amp k_1 \amp = \omega_1F_1 \\
+                \lambda_2 \amp a_2 \amp b_2 \amp \ldots \amp k_2 \amp = \omega_2F_1 \\
+                \amp \ldots \amp \ldots \amp \ldots \amp \ldots \amp \\
+                \lambda_\mu \amp a_\mu \amp b_\mu \amp \ldots \amp k_\mu \amp = \omega_\mu F_n
+                \end{array}
+            </md>
+            where <m>\omega_1^{(l+1)}, \omega_2^{(l+1)}, \ldots, \omega_\mu^{(l+1)}</m> are all the power products of <m>x_1, x_2, \ldots, x_n</m> of degree <m>l + 1</m>, and <m>\lambda_1, \lambda_2, \ldots, \lambda_\mu</m> are the coefficients of <m>X^{(0)}, X^{(1)}, \ldots, X^{(n-1)}</m>. That this array has the same number <m>\mu</m> of rows as columns is seen from the fact that <em>one and only one of the elements <m>a_1, a_2, \ldots, a_n</m></em><!-- Original: footnote *, page 7 --><fn xml:id="ch1-fn-elements-a">These are not the same as the <m>a_1, a_2, \ldots, a_n</m> in the first column of the array. The latter should be represented by some other symbols.</fn> <em>(the coefficients of <m>x_1^{l_1}, x_2^{l_2}, \ldots, x_n^{l_n}</m> in <m>F_1, F_2, \ldots, F_n</m>) occurs in each row and each column.</em> This is evident as regards the rows. To prove <!-- page 8 (PDF 28) -->that the same is true of the columns, we notice firstly that there is no power product <m>\omega^{(l+1)}</m> of degree <m>l + 1</m> reduced in all the variables, for the highest power product of this kind is <m>x_1^{l_1-1}x_2^{l_2-1}\ldots x_n^{l_n-1}</m> which is of degree <m>l \lt l + 1</m>; and secondly, if we put every coefficient of <m>F_1, F_2, \ldots, F_n</m>, except only <m>a_1, a_2, \ldots, a_n</m>, equal to zero, the diagram will represent the polynomial
+            <md>
+                X^{(0)}a_1x_1^{l_1} + X^{(1)}a_2x_2^{l_2} + \ldots + X^{(n-1)}a_nx_n^{l_n},
+            </md>
+            in which each power product <m>\omega^{(l+1)}</m> occurs once and once only, so that one and only one element <m>a_1, a_2, \ldots, a_n</m> occurs in each column of <m>D</m>.
+        </p>
+
+        <p>
+            <em>Thus <m>D</m> when expanded has a term</em> <m>\pm a_1^{\mu_1}a_2^{\mu_2}\ldots a_n^{\mu_n}</m>, where <m>\mu_i</m> is the number of terms in <m>X^{(i-1)}</m>, and by saying that the coefficient of this term in <m>D</m> is to be <m>+1</m> we remove any ambiguity as to the sign of <m>D</m>. Also it is to be noted that <em><m>D</m> vanishes when <m>c_1, c_2, \ldots, c_n</m> all vanish</em>, for the column of <m>D</m> corresponding to <m>x_n^{l+1}</m> contains no elements other than <m>c_1, c_2, \ldots, c_n</m> and zeros.
+        </p>
+
+        <p>
+            Regarding the diagram as giving <m>\mu</m> identical equations for
+            <md>
+                \omega_1^{(l+1)}, \omega_2^{(l+1)}, \ldots, \omega_\mu^{(l+1)},
+            </md>
+            and solving, we have
+            <md>
+                D\omega^{(l+1)} \equiv 0 \bmod (F_1, F_2, \ldots, F_n),
+            </md>
+            where <m>\omega^{(l+1)}</m> is any power product of <m>x_1, x_2, \ldots, x_n</m> of degree <m>l + 1</m>. It can be proved that the factors of <m>D</m> other than <m>R</m> can be divided out of this congruence equation, so that
+            <md>
+                R\omega^{(l+1)} \equiv 0 \bmod (F_1, F_2, \ldots, F_n);
+            </md>
+            but this will not be assumed in what follows<!-- Original: footnote *, page 8 --><fn xml:id="ch1-fn-no-proof-published">No proof of this has been published so far as I know. It can be proved that if <m>A</m> is any whole function of the coefficients of <m>F_1, F_2, \ldots, F_n</m> not divisible by <m>R</m>, and <m>AF \equiv 0 \bmod (F_1, F_2, \ldots, F_n)</m>, then <m>F \equiv 0 \bmod (F_1, F_2, \ldots, F_n)</m>. Hence from <m>D\omega^{(l+1)} \equiv 0 \bmod (F_1, F_2, \ldots, F_n)</m> we have <m>R\omega^{(l+1)} \equiv 0 \bmod (F_1, F_2, \ldots, F_n)</m>. The condition that <m>A</m> is not divisible by <m>R</m> is not needed if <m>F</m> is of degree <m>\leqslant l</m>.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: § 7 -->
+    <section xml:id="ch1-art-7">
+        <title/>
+
+        <p>
+            The number of rows in <m>D</m> corresponding to <m>F_n</m> is the number of terms in <m>X^{(n-1)}</m>. But <m>X^{(n-1)}</m> is of degree <m>l + 1 - l_n</m> or
+            <md>
+                (l_1 - 1) + (l_2 - 1) + \ldots + (l_{n-1} - 1),
+            </md>
+            and its terms consist of all the power products in
+            <md>
+                (1 + x_1 + \ldots + x_1^{l_1-1}) \ldots (1 + x_{n-1} + \ldots + x_{n-1}^{l_{n-1}-1})
+            </md>
+            each multiplied by a power of <m>x_n</m>; hence the number of the terms is <m>l_1l_2\ldots l_{n-1} = L_n</m>. Thus <m>D</m> is homogeneous and of degree <m>L_n</m> in the <!-- page 9 (PDF 29) -->coefficients of <m>F_n</m>, and homogeneous and of degree <m>\gt L_i</m> in the coefficients of <m>F_i</m> <m>(i = 1, 2, \ldots, n - 1)</m>. It follows that <m>R</m>, which is a factor of <m>D</m>, is at most of degree <m>L_n</m> in the coefficients of <m>F_n</m>. We shall prove that <m>R</m> is of this degree, and consequently of degree <m>L_i</m> in the coefficients of <m>F_i</m>.
+        </p>
+
+        <p>
+            Let <m>D'</m> be any other non-vanishing determinant of the array, viz.
+            <md xml:id="ch1-eq-array-determinant-d-prime">
+                \begin{array}{r|cccc|}
+                \amp \omega_1^{(l+1)} \amp \omega_2^{(l+1)} \amp \ldots \amp \omega_\mu^{(l+1)} \\ \hline
+                \alpha_1 \amp a_1' \amp b_1' \amp \ldots \amp k_1' \\
+                \alpha_2 \amp a_2' \amp b_2' \amp \ldots \amp k_2' \\
+                \amp \ldots \amp \ldots \amp \ldots \amp \ldots \\
+                \alpha_\mu \amp a_\mu' \amp b_\mu' \amp \ldots \amp k_\mu'
+                \end{array}
+            </md>
+            This represents the polynomial <m>A_1F_1 + A_2F_2 + \ldots + A_nF_n</m>, in which <m>\alpha_1, \alpha_2, \ldots, \alpha_\mu</m><fn xml:id="ch1-corrected-1">The original prints <m>\alpha_1, \alpha_2, \ldots, \alpha_n</m>, an apparent misprint. The array of <m>D^\prime</m> just above has the <m>\mu</m> rows <m>\alpha_1, \ldots, \alpha_\mu</m>, and the next paragraph speaks of linear functions of <m>\alpha_1, \alpha_2, \ldots, \alpha_\mu</m>.</fn> are the (arbitrarily chosen) coefficients of <m>A_1, A_2, \ldots, A_n</m> which are not zeros. Choose <m>\lambda_1, \lambda_2, \ldots, \lambda_\mu</m> in the previous diagram so that we have identically
+            <md>
+                X^{(0)}F_1 + X^{(1)}F_2 + \ldots + X^{(n-1)}F_n = A_1F_1 + A_2F_2 + \ldots + A_nF_n.
+            </md>
+            This gives, by equating coefficients of power products on both sides,
+            <md>
+                \sum\lambda a = \sum\alpha a', \quad \sum\lambda b = \sum\alpha b', \ldots, \quad \sum\lambda k = \sum\alpha k'
+            </md>
+            as equations for <m>\lambda_1, \lambda_2, \ldots, \lambda_\mu</m>; and they have a unique solution, since <m>D</m> does not vanish.
+        </p>
+
+        <p>
+            Let <m>\dbinom{\lambda}{\alpha}</m> denote the determinant of the substitution corresponding to the solution of the above equations for <m>\lambda_1, \lambda_2, \ldots, \lambda_\mu</m> as linear functions of <m>\alpha_1, \alpha_2, \ldots, \alpha_\mu</m>. Then if we put
+            <md>
+                \sum\lambda a = \sum\alpha a' = \lambda_1', \quad \sum\lambda b = \sum\alpha b' = \lambda_2', \quad \ldots, \quad \sum\lambda k = \sum\alpha k' = \lambda_\mu'
+            </md>
+            we have
+            <md>
+                \binom{\lambda'}{\lambda} = D, \quad \binom{\lambda'}{\alpha} = D', \quad \text{and } \binom{\lambda'}{\lambda}\binom{\lambda}{\alpha} = \binom{\lambda'}{\alpha}, \quad \text{i.e. } D\binom{\lambda}{\alpha} = D',
+            </md>
+            by the rule of successive substitutions, or the rule for multiplying determinants. Hence
+            <md>
+                \frac{D'}{D} = \binom{\lambda}{\alpha}.
+            </md>
+        </p>
+
+        <p>
+            Now we can find the solution for <m>\lambda_1, \lambda_2, \ldots, \lambda_\mu</m>, or the solution of
+            <md>
+                X^{(0)}F_1 + X^{(1)}F_2 + \ldots + X^{(n-1)}F_n = A_1F_1 + A_2F_2 + \ldots + A_nF_n,
+            </md>
+            in the following way. First solve the equation
+            <md>
+                Y^{(0)}F_1 + Y^{(1)}F_2 + \ldots + Y^{(n-2)}F_{n-1} + X^{(n-1)} = A_n
+            </md>
+            <!-- page 10 (PDF 30) -->
+            for the unknowns <m>Y^{(0)}, Y^{(1)}, \ldots, Y^{(n-2)}, X^{(n-1)}</m>. This equation has a unique solution, since the more particular equation
+            <md>
+                Y^{(0)}x_1^{l_1} + Y^{(1)}x_2^{l_2} + \ldots + Y^{(n-2)}x_{n-1}^{l_{n-1}} + X^{(n-1)} = A_n
+            </md>
+            has a unique solution (for any given polynomial <m>A_n</m> can be expressed in one and only one way in the form on the left) and shows that the number of the coefficients of <m>Y^{(0)}, Y^{(1)}, \ldots, Y^{(n-2)}, X^{(n-1)}</m> is equal to the number of equations they have to satisfy.
+        </p>
+
+        <p>
+            Substituting the value thus found for <m>X^{(n-1)}</m> in the equation
+            <md>
+                X^{(0)}F_1 + X^{(1)}F_2 + \ldots + X^{(n-1)}F_n = A_1F_1 + A_2F_2 + \ldots + A_nF_n,
+            </md>
+            it becomes
+            <md>
+                <mrow>\amp X^{(0)}F_1 + X^{(1)}F_2 + \ldots + X^{(n-2)}F_{n-1}</mrow>
+                <mrow>\amp \qquad = (A_1 + Y^{(0)}F_n)F_1 + \ldots + (A_{n-1} + Y^{(n-2)}F_n)F_{n-1},</mrow>
+            </md>
+            where <m>Y^{(0)}, Y^{(1)}, \ldots, Y^{(n-2)}</m> have been found. Next solve the equation
+            <md>
+                Z^{(0)}F_1 + Z^{(1)}F_2 + \ldots + Z^{(n-3)}F_{n-2} + X^{(n-2)} = A_{n-1} + Y^{(n-2)}F_n,
+            </md>
+            which has a unique solution for <m>Z^{(0)}, Z^{(1)}, \ldots, Z^{(n-3)}, X^{(n-2)}</m>. We can proceed in this way till <m>X^{(0)}, X^{(1)}, \ldots, X^{(n-1)}</m>, i.e. <m>\lambda_1, \lambda_2, \ldots, \lambda_\mu</m>, have all been found.
+        </p>
+
+        <p>
+            In this method of solving the unknowns on the left are associated with <m>F_1, F_2, \ldots, F_{n-1}</m> only and not with <m>F_n</m>. Hence <m>\dbinom{\lambda}{\alpha}</m> is a rational function of the coefficients of <m>F_1, F_2, \ldots, F_n</m> whose denominator is independent of the coefficients of <m>F_n</m>, and the same is therefore true of <m>\dfrac{D'}{D} = \dbinom{\lambda}{\alpha}</m>. Hence every determinant <m>D'</m> of the array has a factor in common with <m>D</m> which is of degree <m>L_n</m> in the coefficients of <m>F_n</m>. The resultant <m>R</m>, which is the H.C.F. of all the determinants <m>D'</m>, is therefore of degree <m>L_i</m> in the coefficients of <m>F_i</m> <m>(i = 1, 2, \ldots, n)</m>.
+        </p>
+
+        <p>
+            If we put <m>D = AR</m>, <m>A</m> is called the <em>extraneous factor</em> of <m>D</m>. We have proved that <m>A</m> is independent of the coefficients of <m>F_n</m>; and it is proved at the end of <xref ref="ch1-art-8" text="custom">§ 8</xref> that <m>A</m> depends only on the coefficients of <m>(F_1, F_2, \ldots, F_{n-1})_{x_n=0}</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 8 -->
+    <section xml:id="ch1-art-8">
+        <title>Properties of the Resultant</title>
+
+        <p>
+            Since <m>D</m> has a term <m>a_1^{\mu_1}\ldots a_n^{\mu_n}</m> (<xref ref="ch1-art-6" text="custom">§ 6</xref>) <em><m>R</m> has a term</em> <m>a_1^{L_1}a_2^{L_2}\ldots a_n^{L_n}</m>. This is called the <em>leading term</em> of <m>R</m>.
+        </p>
+
+        <p>
+            Since <em><m>D</m> vanishes when <m>c_1, c_2, \ldots, c_n</m> all vanish</em> (<xref ref="ch1-art-6" text="custom">§ 6</xref>) <em>the same is true of <m>R</m></em>; for <m>D = AR</m> and <m>A</m> is independent of <m>c_1, c_2, \ldots, c_n</m>.
+        </p>
+
+        <!-- Original: theorem without a heading, statement in italic, pages 10-11 -->
+        <theorem xml:id="ch1-theorem-extraneous-factor-minor">
+            <statement>
+                <p>
+                    The extraneous factor <m>A</m> of <m>D</m> is a minor of <m>D</m>, viz. the minor obtained by omitting all the columns of <m>D</m> corresponding to power <!-- page 11 (PDF 31) -->products reduced in <m>n - 1</m> of the variables and the rows which contain the elements <m>a_1, a_2, \ldots, a_n</m> in the omitted columns (<m>\mathrm{M}_2</m><!-- XREF: references, (M_2) -->, p. 14). Thus <m>D/A</m>, where <m>A</m> is this minor of <m>D</m>, is an explicit expression for <m>R</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Each coefficient <m>a</m> of <m>F_1, F_2, \ldots, F_n</m> is said to have a certain numerical <em>weight</em>, equal to the index of the power of one particular variable (say <m>x_n</m>) in the term of which <m>a</m> is the coefficient. In the case of non-homogeneous polynomials the variable chosen is generally the variable <m>x_0</m> of homogeneity. Also the weight of <m>a^p</m> is defined as <m>p</m> times the weight of <m>a</m>, and the weight of <m>a^pb^qc^r\ldots</m> as the sum of the weights of <m>a^p, b^q, c^r, \ldots</m>. A whole function of the coefficients is said to be <em>isobaric</em> when all its terms are of the same weight.
+        </p>
+
+        <!-- Original: theorem without a heading, statement in italic, page 11; the text runs on in the same paragraph -->
+        <theorem xml:id="ch1-theorem-isobaric">
+            <statement>
+                <p>
+                    The resultant is isobaric and of weight <m>L</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Assign to <m>x_1, x_2, \ldots, x_n</m> the weights <m>0, 0, \ldots, 0, 1</m>. Then the coefficients of <m>F_1, F_2, \ldots, F_n</m> have the same weights as the power products of which they are the coefficients. The <m>i</m>th row of the determinant <m>D</m> represents the polynomial <m>\omega_iF_j = a_i\omega_1^{(l+1)} + b_i\omega_2^{(l+1)} + \ldots + k_i\omega_\mu^{(l+1)}</m>. Thus the weights of <m>a_i, b_i, \ldots, k_i</m> are less than the weights of <m>\omega_1^{(l+1)}, \omega_2^{(l+1)}, \ldots, \omega_\mu^{(l+1)}</m> respectively by the same amount, viz. the weight of <m>\omega_i</m>. Hence, on expanding <m>D</m>, the weight of any term is less than the sum of the weights of <m>\omega_1^{(l+1)}, \omega_2^{(l+1)}, \ldots, \omega_\mu^{(l+1)}</m> by the sum of the weights of <m>\omega_1, \omega_2, \ldots, \omega_\mu</m>; i.e. <m>D</m> is isobaric. Again, if in <m>D</m> each letter <m>a</m> is changed to <m>au^q</m>, where <m>q</m> is the weight of <m>a</m>, <m>D</m> becomes <m>Du^w</m>, where <m>w</m> is the weight of <m>D</m>; and consequently if <m>D</m> be expressed as a product of whole factors each factor must be isobaric. Thus <m>R</m> is isobaric and its weight is that of its leading term <m>a_1^{L_1}a_2^{L_2}\ldots a_n^{L_n}</m>, which is <m>l_nL_n = L</m>. The weight of <m>D</m> is the weight of <m>a_1^{\mu_1}a_2^{\mu_2}\ldots a_n^{\mu_n}</m>, which is also <m>L</m>, since <m>\mu_n = L_n</m>.
+        </p>
+
+        <!-- Original: theorem without a heading, statement in italic, page 11; the text runs on in the same paragraph -->
+        <theorem xml:id="ch1-theorem-whole-coefficient">
+            <statement>
+                <p>
+                    The whole coefficient of <m>a_1^{L_1}a_2^{L_2}\ldots a_{n-1}^{L_{n-1}}</m> in <m>R</m> is <m>a_n^{L_n}</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For the coefficient must be a whole function of the coefficients of <m>F_n</m> only of degree <m>L_n</m> and weight <m>l_nL_n</m>, and <m>a_n</m> is the only coefficient of <m>F_n</m> of weight <m>l_n</m>.
+        </p>
+
+        <p>
+            A more general result (<xref ref="ch1-art-9" text="custom">§ 9</xref>) is that <em>the whole coefficient of <m>a_n^{L_n}</m> in <m>R</m> is <m>R_n^{l_n}</m> where <m>R_n</m> is the resultant of <m>(F_1, F_2, \ldots, F_{n-1})_{x_n=0}</m></em>. Hence also <em>the whole coefficient of <m>a_r^{L_r}a_{r+1}^{L_{r+1}}\ldots a_n^{L_n}</m> is <m>R_r^{l_rl_{r+1}\ldots l_n}</m> where <m>R_r</m> is the resultant of <m>(F_1, F_2, \ldots, F_{r-1})_{x_r=\ldots=x_n=0}</m></em>.
+        </p>
+
+        <p>
+            Since the weights of <m>D</m> and <m>R</m> are the same <em>the weight of the extraneous factor <m>A</m> of <m>D</m> is zero</em>. This, taken in conjunction with the fact that <m>A</m> is independent of the coefficients of <m>F_n</m>, shows that <em><m>A</m> is a whole function of the coefficients of <m>(F_1, F_2, \ldots, F_{n-1})_{x_n=0}</m> only</em>.
+        </p>
+    </section>
+
+    <!-- page 12 (PDF 32) -->
+    <!-- Original: § 9 -->
+    <section xml:id="ch1-art-9">
+        <title/>
+
+        <!-- Original: theorem without a heading, statement in italic, page 12; the text runs on in the same paragraph -->
+        <theorem xml:id="ch1-theorem-irreducible-invariant">
+            <statement>
+                <p>
+                    The resultant of <m>F_1, F_2, \ldots, F_n</m> is irreducible and invariant.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            It has been proved that the resultant is irreducible when <m>n = 2</m> (<xref ref="ch1-art-3" text="custom">§ 3</xref>); and the proof can be extended to the general case by induction.
+        </p>
+
+        <p>
+            Let
+            <md>
+                <mrow>R_n \amp = \text{the resultant of } (F_1, F_2, \ldots, F_{n-1})_{x_n=0};</mrow>
+                <mrow>F_0 \amp = \text{the resultant of the homogeneous polynomials } F_1^{(0)},</mrow>
+                <mrow>\amp \qquad F_2^{(0)}, \ldots, F_{n-1}^{(0)} \text{ in } x_1, x_2, \ldots, x_{n-2}, x_0 \text{ obtained from } F_1,</mrow>
+                <mrow>\amp \qquad F_2, \ldots, F_{n-1} \text{ by changing } x_{n-1}, x_n \text{ to } x_{n-1}x_0, x_nx_0;</mrow>
+                <mrow>F_n' \amp = (F_n)_{x_1=\ldots=x_{n-2}=0} = k_nx_{n-1}^{l_n} + \ldots + a_nx_n^{l_n};</mrow>
+                <mrow>R' \amp = \text{the resultant of } F_1, F_2, \ldots, F_{n-1}, F_n';</mrow>
+                <mrow>R_0 \amp = \text{the resultant of } F_0, F_n', \text{ two polynomials in } x_{n-1}, x_n;</mrow>
+                <mrow>L_1'l_1 \amp = L_2'l_2 = \ldots = L_{n-1}'l_{n-1} = l_1l_2\ldots l_{n-1} = L_n.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Finally let <m>a_1, a_2, \ldots, a_n, c_1, c_2, \ldots, c_{n-1}</m> denote the same coefficients of <m>F_1, F_2, \ldots, F_n</m> as in <xref ref="ch1-art-6" text="custom">§ 6</xref>. We assume <m>R_n</m> irreducible and have to prove that <m>R</m> is irreducible.
+        </p>
+
+        <p>
+            <m>F_0</m> is of weight <m>L_n</m> in the coefficients of <m>F_1^{(0)}, F_2^{(0)}, \ldots, F_{n-1}^{(0)}</m> and each coefficient is a homogeneous polynomial in <m>x_{n-1}, x_n</m> of degree equal to its weight in reference to <m>x_0</m>. Hence
+            <md>
+                F_0 = Ax_{n-1}^{L_n} + Bx_{n-1}^{L_n-1}x_n + \ldots,
+            </md>
+            <!-- The first of the three dots after "B," is displaced upwards in the print. -->
+            where <m>A, B, \ldots</m> are whole functions of the coefficients of <m>F_1, F_2, \ldots, F_{n-1}</m> of the same dimensions as <m>R_n</m>. When <m>x_n = 0</m>, <m>F_0</m> becomes the resultant of <m>(F_1^{(0)}, F_2^{(0)}, \ldots, F_{n-1}^{(0)})_{x_n=0}</m>, viz. <m>R_nx_{n-1}^{L_n}</m>; hence <m>A = R_n</m>. Also the whole coefficient of <m>a_1^{L_1'}a_2^{L_2'}\ldots a_{n-2}^{L_{n-2}'}</m> in <m>F_0</m> is <m>a_{n-1}'^{L_{n-1}'}</m>, where <m>a_{n-1}'</m> is the coefficient of <m>x_0^{l_{n-1}}</m> in <m>F_{n-1}^{(0)}</m> (<xref ref="ch1-art-8" text="custom">§ 8</xref>), viz.
+            <md>
+                a_{n-1}' = a_{n-1}x_{n-1}^{l_{n-1}} + bx_{n-1}^{l_{n-1}-1}x_n + \ldots + c_{n-1}x_n^{l_{n-1}}.
+            </md>
+            Hence <m>B</m> has a term <m>L_{n-1}'a_1^{L_1'}\ldots a_{n-2}^{L_{n-2}'}a_{n-1}^{L_{n-1}'-1}b</m>, and cannot be divisible by <m>R_n</m>, since <m>R_n</m> does not involve <m>b</m>. Hence we find that
+            <md>
+                F_0 = R_nx_{n-1}^{L_n} + Bx_{n-1}^{L_n-1}x_n + \ldots
+            </md>
+            where <m>B</m> is neither zero nor divisible by <m>R_n</m>.
+        </p>
+
+        <p>
+            Now if <m>R'</m> vanishes one of the solutions of <m>F_n' = 0</m> for <m>x_{n-1} : x_n</m> will be the same as in one of the solutions of <m>F_1 = \ldots = F_{n-1} = 0</m> (<xref ref="ch1-art-10" text="custom">§ 10</xref>), and will therefore be a solution of <m>F_0 = 0</m>; i.e. <m>R' = 0</m> requires <m>R_0 = 0</m>, and <m>R_0</m> is divisible by each irreducible factor of <m>R'</m>. But (<xref ref="ch1-art-3" text="custom">§ 3</xref>)
+            <md>
+                R_0 = R_n^{l_n}a_n^{L_n} + B'a_n^{L_n-1} + \ldots, \text{ where } B' \equiv (-1)^{l_n}k_nB^{l_n} \bmod R_n,
+            </md>
+            so that <m>B'</m> is neither zero nor divisible by <m>R_n</m>. Hence, as in <xref ref="ch1-art-3" text="custom">§ 3</xref>, <m>R_0</m> has an irreducible factor of the form <m>R_n^{l_n}a_n^p + \ldots</m>, and has no other <!-- page 13 (PDF 33) -->factor involving the coefficients of <m>F_1, F_2, \ldots, F_{n-1}</m>. This must therefore be a factor of <m>R'</m>.
+        </p>
+
+        <p>
+            Again <m>R'</m> is what <m>R</m> becomes when all the coefficients of <m>F_n</m> other than those of <m>F_n'</m> are put equal to zero. Hence <m>R</m> has an irreducible factor of the form <m>R_n^{l_n}a_n^q + \ldots</m>, where <m>q \geqslant p</m>. The remaining factor of <m>R</m> is independent of the coefficients of <m>F_1, F_2, \ldots, F_{n-1}</m>, and therefore also of the coefficients of <m>F_n</m> when <m>n \gt 2</m>. Hence <m>R</m> is irreducible.
+        </p>
+
+        <p>
+            It easily follows that <m>R</m> is invariant for a homogeneous linear substitution whose determinant <m>\dbinom{x}{x'}</m> does not vanish. Suppose that <m>R = 0</m> and that this is the only relation existing between the coefficients of <m>F_1, F_2, \ldots, F_n</m>. Then not more than one relation can exist between the coefficients of <m>F_1', F_2', \ldots, F_n'</m>, the polynomials into which <m>F_1, F_2, \ldots, F_n</m> transform. Since <m>R = 0</m> there are less than <m>\mu</m> linearly independent members of <m>(F_1, F_2, \ldots, F_n)</m> of degree <m>l + 1</m> and therefore less than <m>\mu</m> linearly independent members of <m>(F_1', F_2', \ldots, F_n')</m> of degree <m>l + 1</m>, and the only single relation between the coefficients of <m>F_1', F_2', \ldots, F_n'</m> which will admit this is <m>R' = 0</m>. Hence <m>R = 0</m> requires <m>R' = 0</m>, and <m>R'</m> is divisible by <m>R</m>. The remaining factor of <m>R'</m> is independent of the coefficients of <m>F_1, F_2, \ldots, F_n</m>, and can be shown to be <m>\dbinom{x}{x'}^L</m>. A proof that <m>R</m> is invariant without assuming it irreducible is given in (E<!-- XREF: references, (E) -->, p. 17).
+        </p>
+    </section>
+
+    <!-- Original: § 10 -->
+    <section xml:id="ch1-art-10">
+        <title/>
+
+        <!-- Original: theorem without a heading, statement in italic, page 13 -->
+        <theorem xml:id="ch1-theorem-proper-solution">
+            <statement>
+                <p>
+                    The necessary and sufficient condition that the equations <m>F_1 = F_2 = \ldots = F_n = 0</m> may have a proper solution is the vanishing of <m>R</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            In the general case, when the coefficients are letters,
+            <md>
+                ARx_n^{l+1} \equiv 0 \bmod (F_1, F_2, \ldots, F_n).
+            </md>
+            Put <m>x_n = 1</m> and change<!-- Original: footnote *, page 13 --><fn xml:id="ch1-fn-kronecker-substitution">Called the Kronecker substitution.</fn> <m>c_i</m> to <m>c_i - F_i</m> <m>(i = 1, 2, \ldots, n)</m>; then <m>A</m> does not change, being independent of <m>c_1, c_2, \ldots, c_n</m> (<xref ref="ch1-art-8" text="custom">§ 8</xref>); but <m>R</m> changes to <m>R - A_1F_1 - A_2F_2 - \ldots - A_nF_n</m>, and this must vanish; hence
+            <md>
+                R \equiv 0 \bmod (F_1, F_2, \ldots, F_n)_{x_n=1}.
+            </md>
+            Hence <m>R</m> vanishes if the equations <m>F_1 = F_2 = \ldots = F_n = 0</m> have a solution in which <m>x_n = 1</m>, i.e. if they have a proper solution.
+        </p>
+
+        <p>
+            To prove that <m>R = 0</m> is a sufficient condition, we shall assume that <m>R = 0</m> is the only relation existing between the coefficients of <m>F_1, F_2, \ldots, F_n</m>. There are then less than <m>\mu</m> linearly independent members of <m>(F_1, F_2, \ldots, F_n)</m> of degree <m>l + 1</m>. Hence the coefficients <m>z_{p_1,p_2,\ldots,p_n}</m> of <!-- page 14 (PDF 34) -->the general member of degree <m>l + 1</m> must satisfy an identical linear relation
+            <md>
+                \sum c_{p_1,p_2,\ldots,p_n}z_{p_1,p_2,\ldots,p_n} = 0, \quad p_1 + p_2 + \ldots + p_n = l + 1.
+            </md>
+        </p>
+
+        <p>
+            The coefficients of the general member of degree <m>l</m> also satisfy one <em>and only one</em> identical linear relation, whether <m>R</m> vanishes or not. To prove this it has to be shown that the number <m>N</m> of linearly independent members of <m>(F_1, F_2, \ldots, F_n)</m> of degree <m>l</m> is <m>1</m> less than the number <m>\rho</m> of power products of degree <m>l</m>. If no relation exists between the coefficients of <m>F_1, F_2, \ldots, F_n</m> the equation
+            <md>
+                X^{(0)}F_1 + X^{(1)}F_2 + \ldots + X^{(n-1)}F_n = A_1F_1 + A_2F_2 + \ldots + A_nF_n
+            </md>
+            can always be solved by the method of <xref ref="ch1-art-7" text="custom">§ 7</xref>, where <m>A_1, A_2, \ldots, A_n</m> are arbitrary given polynomials. Hence <m>N</m> is not greater than the number of coefficients in <m>X^{(0)}, X^{(1)}, \ldots, X^{(n-1)}</m>, or in
+            <md>
+                X^{(0)}x_1^{l_1} + X^{(1)}x_2^{l_2} + \ldots + X^{(n-1)}x_n^{l_n},
+            </md>
+            viz. <m>\rho - 1</m>, since, when this expression is of degree <m>l</m>, every power product except <m>x_1^{l_1-1}x_2^{l_2-1}\ldots x_n^{l_n-1}</m> occurs once and only once in it. Hence <m>N \leqslant \rho - 1</m>.
+        </p>
+
+        <p>
+            Any particularity in <m>F_1, F_2, \ldots, F_n</m> can only affect the value of <m>N</m> by diminishing it. Hence for the remainder of the proof it will be sufficient to show that <m>N = \rho - 1</m> in a particular example in which <m>R = 0</m>. Let
+            <md>
+                F_1 = (x_1 - x_2)x_1^{l_1-1}, \quad F_2 = (x_2 - x_3)x_2^{l_2-1}, \ldots, \quad F_n = (x_n - x_1)x_n^{l_n-1}.
+            </md>
+            Then <m>R = 0</m> since the equations <m>F_1 = F_2 = \ldots = F_n = 0</m> have the proper solution <m>x_1 = x_2 = \ldots = x_n = 1</m>. Let <m>x_1^{p_1}x_2^{p_2}\ldots x_n^{p_n}</m> be any power product of degree <m>l</m>. If <m>p_1 \geqslant l_1</m> change <m>x_1^{p_1}x_2^{p_2}</m> to <m>x_1^{l_1-1}x_2^{q_2}</m> where <m>p_1 + p_2 = l_1 - 1 + q_2</m>; this is equivalent to changing <m>x_1^{p_1}x_2^{p_2}\ldots x_n^{p_n}</m> to <m>x_1^{p_1}x_2^{p_2}\ldots x_n^{p_n} + A_1F_1</m>. Again if <m>q_2 \geqslant l_2</m> change <m>x_2^{q_2}x_3^{p_3}</m> to <m>x_2^{l_2-1}x_3^{q_3}</m>; and if <m>q_2 \lt l_2</m> proceed to the first <m>p_r \geqslant l_r</m> and change <m>x_r^{p_r}x_{r+1}^{p_{r+1}}</m> to <m>x_r^{l_r-1}x_{r+1}^{q_{r+1}}</m>. If we continue this process, going round the cycle <m>x_1, x_2, \ldots, x_n</m> as many times as is necessary, the power product <m>x_1^{p_1}x_2^{p_2}\ldots x_n^{p_n}</m> will eventually become changed to <m>x_1^{l_1-1}x_2^{l_2-1}\ldots x_n^{l_n-1}</m>. Hence these two power products are congruent mod <m>(F_1, F_2, \ldots, F_n)</m>, while neither of them is a member of <m>(F_1, F_2, \ldots, F_n)</m>, since they do not vanish when <m>x_1 = \ldots = x_n = 1</m>. Hence <m>N = \rho - 1</m>.
+        </p>
+
+        <p>
+            Let <m>F = \sum z_{q_1,q_2,\ldots,q_n}x_1^{q_1}x_2^{q_2}\ldots x_n^{q_n}</m> be the general member of <m>(F_1, F_2, \ldots, F_n)</m> of degree <m>l</m>; then <m>x_iF</m> is a member of degree <m>l + 1</m> in which the coefficient of <m>x_1^{p_1}x_2^{p_2}\ldots x_n^{p_n}</m> is <m>z_{p_1,p_2,\ldots,p_i-1,\ldots,p_n}</m>. Hence
+            <md>
+                \sum c_{p_1,p_2,\ldots,p_n}z_{p_1,\ldots,p_i-1,\ldots,p_n} = 0 \quad (i = 1, 2, \ldots, n),
+            </md>
+            or
+            <md>
+                \sum c_{q_1,q_2,\ldots,q_i+1,\ldots,q_n}z_{q_1,q_2,\ldots,q_n} = 0 \quad (i = 1, 2, \ldots, n).
+            </md>
+            <!-- page 15 (PDF 35) -->
+            These <m>n</m> equations in <m>z_{q_1,q_2,\ldots,q_n}</m> are therefore equivalent to one only; and the continued ratio <m>c_{q_1+1,q_2,\ldots,q_n} : c_{q_1,q_2+1,\ldots,q_n} : \ldots : c_{q_1,q_2,\ldots,q_n+1}</m> is the same for all sets of values of <m>q_1, q_2, \ldots, q_n</m> whose sum is <m>l</m>. Equating to <m>\alpha_1 : \alpha_2 : \ldots : \alpha_n</m>, it follows that <m>c_{p_1,p_2,\ldots,p_n}</m> is proportional to <m>\alpha_1^{p_1}\alpha_2^{p_2}\ldots\alpha_n^{p_n}</m> <m>(p_1 + p_2 + \ldots + p_n = l + 1)</m>. Hence it follows that <m>(\alpha_1, \alpha_2, \ldots, \alpha_n)</m> is a solution of the equations <m>F_1 = F_2 = \ldots = F_n = 0</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 11 -->
+    <section xml:id="ch1-art-11">
+        <title>The Product Theorem</title>
+
+        <!-- Original: theorem without a heading of its own (the article's title names it), statement in italic, page 15 -->
+        <theorem xml:id="ch1-theorem-product">
+            <statement>
+                <p>
+                    If <m>F_n</m> is the product of two polynomials <m>F_n', F_n''</m>, the resultant <m>R</m> of <m>F_1, F_2, \ldots, F_n</m> is the product of the resultants <m>R', R''</m> of <m>F_1, F_2, \ldots, F_n'</m> and <m>F_1, F_2, \ldots, F_n''</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For in the general case <m>R'</m> and <m>R''</m> are irreducible, and if either vanishes <m>R</m> vanishes. Hence <m>R</m> is divisible by <m>R'R''</m>. Also it can be easily verified that the leading terms of <m>R</m> and <m>R'R''</m> are identical. Hence <m>R = R'R''</m>.
+        </p>
+
+        <p>
+            This result can easily be extended to the case in which any or all of <m>F_1, F_2, \ldots, F_n</m> resolve into two or more factors.
+        </p>
+
+        <!-- Original: theorem without a heading, statement in italic, page 15; the text runs on in the same paragraph -->
+        <theorem xml:id="ch1-theorem-members-divisible">
+            <statement>
+                <p>
+                    If <m>F_1, F_2, \ldots, F_n</m> are all members of the module <m>(F_1', F_2', \ldots, F_n')</m> the resultant <m>R</m> of <m>F_1, F_2, \ldots, F_n</m> is divisible by the resultant <m>R'</m> of <m>F_1', F_2', \ldots, F_n'</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For if <m>R' = 0</m> then <m>R = 0</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 12 -->
+    <section xml:id="ch1-art-12">
+        <title>Solution of Equations by means of the Resultant</title>
+
+        <p>
+            The method of the resultant for solving equations can only be applied in what is called the principal case, that is, the case in which the number <m>r</m> of the equations is not greater than the number <m>n</m> of the unknowns, and the resultant <m>F_0</m> of the equations with respect to <m>x_1, x_2, \ldots, x_{r-1}</m> (after a linear substitution of the unknowns) does not vanish identically. When <m>F_0</m> vanishes identically the method of the resultant fails, but the equations can be solved by the method of the resolvent, due to Kronecker, as explained later. The method of the resolvent is also applicable to any number of equations whether greater or less than the number of unknowns.
+        </p>
+
+        <!-- Original: italic run-in head "Homogeneous Equations.", page 15 -->
+        <paragraphs xml:id="ch1-paragraphs-homogeneous">
+            <title>Homogeneous Equations</title>
+
+            <p>
+                Let the equations be <m>F_1 = F_2 = \ldots = F_r = 0</m> of degrees <m>l_1, l_2, \ldots, l_r</m>, where <m>r \leqslant n</m>. We assume that their resultant <m>F_0</m> with respect to <m>x_1, x_2, \ldots, x_{r-1}</m> does not vanish. We regard <m>x_1, x_2, \ldots, x_r</m> as the unknowns, the solutions being functions of <m>x_{r+1}, \ldots, x_n</m>. But instead of solving for one of the unknowns <m>x_1, x_2, \ldots, x_r</m> we solve for a linear combination of them, viz. for <m>x = u_1x_1 + u_2x_2 + \ldots + u_rx_r</m>,<!-- Original: footnote *, page 15 --><fn xml:id="ch1-fn-liouville-substitution">Called the Liouville substitution.</fn> where <m>u_1, u_2, \ldots, u_r</m> are undetermined quantities. Let <m>F_u</m> stand for <m>x - u_1x_1 - u_2x_2 - \ldots - u_rx_r</m>. Then we regard <m>F_1 = F_2 = \ldots = F_r = F_u = 0</m> <!-- page 16 (PDF 36) -->as the given system of equations with <m>x_1, \ldots, x_r, x</m> as unknowns, and their resultant <m>F_0^{(u)}</m> with respect to <m>x_1, x_2, \ldots, x_r</m> gives the equation <m>F_0^{(u)} = 0</m> for <m>x</m>.
+            </p>
+
+            <!-- Original: unnumbered Definition, page 16 -->
+            <definition xml:id="ch1-definition-u-resultant">
+                <statement>
+                    <p>
+                        <m>F_0^{(u)}</m> is called the <em><m>u</m>-resultant</em> of <m>(F_1, F_2, \ldots, F_r)</m>.
+                    </p>
+                </statement>
+            </definition>
+
+            <p>
+                Applying the reasoning of <xref ref="ch1-art-9" text="custom">§ 9</xref> it is seen that <m>F_0</m> is the resultant (with respect to <m>x_1, \ldots, x_{r-1}, x_0</m>) of <m>F_1, F_2, \ldots, F_r</m> when <m>x_r, x_{r+1}, \ldots, x_n</m> are changed to <m>x_rx_0, x_{r+1}x_0, \ldots, x_nx_0</m>, and is a homogeneous polynomial in <m>x_r, x_{r+1}, \ldots, x_n</m> of degree <m>L = l_1l_2\ldots l_r</m>, viz.
+                <md>
+                    F_0 = R_{r+1}x_r^L + \ldots,
+                </md>
+                where <m>R_{r+1}</m> is the resultant of <m>(F_1, F_2, \ldots, F_r)_{x_{r+1}=\ldots=x_n=0}</m>, and does not vanish; for a homogeneous substitution beforehand between <m>x_r, x_{r+1}, \ldots, x_n</m> only would be carried through to <m>F_0</m>.
+            </p>
+
+            <p>
+                Similarly <m>F_0^{(u)}</m> is the resultant (with respect to <m>x_1, \ldots, x_r, x_0</m>) of <m>F_1, F_2, \ldots, F_r, F_u</m> when <m>x, x_{r+1}, \ldots, x_n</m> are changed to <m>xx_0, x_{r+1}x_0, \ldots, x_nx_0</m>, and is a homogeneous polynomial <m>R_{r+1}'x^L + \ldots</m> in <m>x, x_{r+1}, \ldots, x_n</m> where <m>R_{r+1}'</m> is the resultant of <m>(F_1, F_2, \ldots, F_r, F_u)_{x_{r+1}=\ldots=x_n=0}</m>. It is easily seen<!-- Original: footnote *, page 16 --><fn xml:id="ch1-fn-introducing-a">By introducing <m>a</m> as coefficient of <m>x</m> in <m>F_u</m> it is seen that <m>R_{r+1}'</m> is divisible by <m>a^L</m> by considering weight with respect to <m>x</m>. Also the whole coefficient of <m>a^L</m> in <m>R_{r+1}'</m> is <m>R_{r+1}</m> (<xref ref="ch1-art-8" text="custom">§ 8</xref>). Hence <m>R_{r+1}' = a^LR_{r+1} = R_{r+1}</m>.</fn> that <m>R_{r+1}' = R_{r+1}</m>. Hence
+                <md>
+                    F_0^{(u)} = R_{r+1}x^L + \ldots, \text{ where } R_{r+1} \neq 0.
+                </md>
+            </p>
+
+            <p>
+                To each solution <m>x_r = x_{ri}</m> of <m>F_0 = 0</m> corresponds a solution <m>(x_{1i}, x_{2i}, \ldots, x_{ri})</m> of the equations <m>F_1 = F_2 = \ldots = F_r = 0</m> for <m>x_1, x_2, \ldots, x_r</m> (<xref ref="ch1-art-10" text="custom">§ 10</xref>). There are therefore <m>L</m> solutions altogether, and they are all finite, since <m>R_{r+1} \neq 0</m>.
+            </p>
+
+            <p>
+                Similarly to each of the <m>L</m> solutions <m>x = x_i</m> of <m>F_0^{(u)} = 0</m> there corresponds a solution <m>(x_{1i}, x_{2i}, \ldots, x_{ri}, x_i)</m> of <m>F_1 = \ldots = F_r = F_u = 0</m>; and as regards <m>(x_{1i}, x_{2i}, \ldots, x_{ri})</m> the <m>L</m> solutions must be the same as those obtained by solving <m>F_0 = 0</m>. Hence it follows that
+                <md>
+                    x_i = u_1x_{1i} + u_2x_{2i} + \ldots + u_rx_{ri},
+                </md>
+                where <m>x_{1i}, x_{2i}, \ldots, x_{ri}</m> are independent of <m>u_1, u_2, \ldots, u_r</m>. Hence
+                <md>
+                    F_0^{(u)} = R_{r+1}\prod(x - u_1x_{1i} - \ldots - u_rx_{ri}) \quad (i = 1, 2, \ldots, L).
+                </md>
+            </p>
+
+            <!-- Original: theorem without a heading, statement in italic, page 16 -->
+            <theorem xml:id="ch1-theorem-linear-factors">
+                <statement>
+                    <p>
+                        Thus <m>F_0^{(u)}</m> is a product of <m>L</m> factors which are linear in <m>x, u_1, u_2, \ldots, u_r</m>, and the coefficients of <m>u_1, u_2, \ldots, u_r</m> in each factor supply a solution of the equations <m>F_1 = F_2 = \ldots = F_r = 0</m>.
+                    </p>
+                </statement>
+            </theorem>
+
+            <!-- Original: theorem without a heading, statement in italic, page 16 -->
+            <theorem xml:id="ch1-theorem-number-solutions">
+                <statement>
+                    <p>
+                        Also the number of solutions is either <m>L = l_1l_2\ldots l_r</m> or infinite, the latter being the case when <m>F_0</m> vanishes identically.
+                    </p>
+                </statement>
+            </theorem>
+
+            <!-- page 17 (PDF 37) -->
+            <p>
+                If <m>D_u</m> is the determinant for <m>(F_1, F_2, \ldots, F_r, F_u)</m>, regarding <m>x_1, x_2, \ldots, x_r, x_0</m> as the variables, like the <m>D</m> of <xref ref="ch1-art-6" text="custom">§ 6</xref>, we have <m>D_u = AF_0^{(u)}</m>. The extraneous factor <m>A</m> depends only on the coefficients of <m>(F_1, F_2, \ldots, F_r)_{x_0=0}</m>, that is, of <m>(F_1, F_2, \ldots, F_r)_{x_{r+1}=\ldots=x_n=0}</m>. <em>Hence <m>A</m> is a pure constant, independent of <m>x_{r+1}, \ldots, x_n</m> and of <m>u_1, u_2, \ldots, u_r</m>, and we may take <m>D_u = 0</m> as the equation for <m>x</m>.</em>
+            </p>
+
+            <!-- Original: unnumbered Definition, page 17 -->
+            <definition xml:id="ch1-definition-multiplicity">
+                <statement>
+                    <p>
+                        The number of times a linear factor <m>x - u_1x_{1i} - \ldots - u_rx_{ri}</m> is repeated in <m>F_0^{(u)}</m> or <m>D_u</m> is called the <em>multiplicity</em> of the solution <m>(x_{1i}, x_{2i}, \ldots, x_{ri})</m>. This term has a definite geometrical interpretation; it is the number of solutions or points, in the general case distinct, which come into coincidence with a particular solution or point in the particular example considered.
+                    </p>
+                </statement>
+            </definition>
+
+            <p>
+                In the case of <m>n</m> homogeneous equations in <m>n</m> unknowns such that <m>R \neq 0</m>, the complete solution consists of the non-proper solution <m>(0, 0, \ldots, 0)</m> with multiplicity <m>L = l_1l_2\ldots l_n</m>.
+            </p>
+        </paragraphs>
+
+        <!-- Original: italic run-in head "Non-homogeneous Equations.", page 17 -->
+        <paragraphs xml:id="ch1-paragraphs-non-homogeneous">
+            <title>Non-homogeneous Equations</title>
+
+            <p>
+                In the case of non-homogeneous equations a linear substitution beforehand affects only <m>x_1, x_2, \ldots, x_n</m> and not the variable <m>x_0</m> of homogeneity. Hence it is possible for <m>R_{r+1}</m> to vanish identically, while <m>F_0</m> and <m>F_0^{(u)}</m> do not, no matter what the original substitution may be. In this case there is a diminution in the number of finite solutions for <m>x</m>, but not in the number of linear factors of <m>F_0^{(u)}</m>. To a factor <m>u_1x_{1i} + u_2x_{2i} + \ldots + u_rx_{ri}</m> of <m>F_0^{(u)}</m> not involving <m>x</m> corresponds what is called an infinite solution of <m>F_1 = F_2 = \ldots = F_r = 0</m> in the ratio <m>x_{1i} : x_{2i} : \ldots : x_{ri}</m>. Infinite solutions are however non-existent in the theory of modular systems (§ 42<!-- XREF: ch3, § 42 -->). An extreme case is that in which <m>F_0^{(u)}</m> does not vanish identically, but is independent of <m>x</m>, when all the <m>L</m> solutions are at infinity.
+            </p>
+
+            <p>
+                It may happen that a system of non-homogeneous equations has only a finite number of finite solutions while the resultant <m>F_0</m> vanishes identically. In such a case the method of the resultant fails to give the solutions.
+            </p>
+
+            <!-- Original: unnumbered Example, page 17 -->
+            <example xml:id="ch1-example-vanishing-resultant">
+                <p>
+                    The equations <m>x_1^2 = x_2 + x_1x_3 = x_3 + x_1x_2 = 0</m> have the finite solution <m>x_1 = x_2 = x_3 = 0</m>; but the resultant vanishes identically because the corresponding homogeneous equations
+                    <md>
+                        x_1^2 = x_0x_2 + x_1x_3 = x_0x_3 + x_1x_2 = 0
+                    </md>
+                    are satisfied by <m>x_0 = x_1 = 0</m>, a system of two independent equations only.
+                </p>
+            </example>
+        </paragraphs>
+    </section>
 </chapter>
