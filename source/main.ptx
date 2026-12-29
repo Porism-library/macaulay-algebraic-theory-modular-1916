@@ -9,6 +9,7 @@
         <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
         <macros>
             \newcommand{\derivate}{\mathbin{.}}
+            \newcommand{\norm}{\operatorname{norm}}
         </macros>
     </docinfo>
 
