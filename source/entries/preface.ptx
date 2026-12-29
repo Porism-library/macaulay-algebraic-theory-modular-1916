@@ -1,7 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="preface" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Preface</title>
+    <!-- page v (PDF 11) -->
     <p>
-        Not yet transcribed (printed pages v-vi).
+        The present state of our knowledge of the properties of Modular Systems is chiefly due to the fundamental theorems and processes of L. Kronecker, M. Noether, D. Hilbert, and E. Lasker, and above all to J. König's profound exposition and numerous extensions of Kronecker's theory (<xref ref="references" text="custom">p. xiii</xref>). König's treatise might be regarded as in some measure complete if it were admitted that a problem is finished with when its solution has been reduced to a finite number of feasible operations. If however the operations are too numerous or too involved to be carried out in practice the solution is only a theoretical one; and its importance then lies not in itself, but in the theorems with which it is associated and to which it leads. Such a theoretical solution must be regarded as a preliminary and not the final stage in the consideration of the problem.
     </p>
+    <p>
+        In the following presentment of the subject <xref ref="ch1" text="custom">Section I</xref> is devoted to the Resultant, the case of <m>n</m> equations being treated in a parallel manner to that of two equations; <xref ref="ch2" text="custom">Section II</xref> contains an account of Kronecker's theory of the Resolvent, following mainly the lines of König's exposition; <xref ref="ch3" text="custom">Section III</xref>, on general properties, is closely allied to Lasker's memoir and Dedekind's theory of Ideals; and <xref ref="ch4" text="custom">Section IV</xref> is an extension of Lasker's results founded on the methods originated by Noether. The additions to the theory consist of one or two isolated theorems (especially §§ 50<mdash/>53<!-- XREF: ch3, §§ 50-53 --> and § 79<!-- XREF: ch4, § 79 --> and its consequences) and the introduction of the Inverse System in <xref ref="ch4" text="custom">Section IV</xref>.
+    </p>
+    <!-- page vi (PDF 12) -->
+    <p>
+        The subject is full of pitfalls. I have pointed out some mistakes made by others, but have no doubt that I have made new ones. It may be expected that any errors will be discovered and eliminated in due course, since proofs or references are given for all major and most minor statements.
+    </p>
+    <p>
+        I take this opportunity of thanking the Editors for their acceptance of this tract and the Syndics of the University Press for publishing it.
+    </p>
+    <!-- Original: the signature stands at the right; the place and date stand below it at the left, "London" in small capitals. -->
+    <attribution>
+        <line>F. S. Macaulay.</line>
+        <line>London,</line>
+        <line><em>June</em>, 1916.</line>
+    </attribution>
 </preface>
