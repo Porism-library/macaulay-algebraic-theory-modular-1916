@@ -246,7 +246,6 @@
                 <cell>48<!-- XREF: ch3, § 47, page 48 (PDF 68), definition of module of principal class --></cell>
             </row>
             <row>
-                <!-- As printed: 51.  The definition is in § 52, which begins at the foot of page 52 (PDF 72), so the number should be 52. -->
                 <cell>51<!-- XREF: ch3, § 52 -->.</cell>
                 <cell>Basis consisting of the determinants of a matrix</cell>
                 <cell>52<!-- XREF: ch3, § 52, page 52 (PDF 72), definition of the module whose basis consists of the determinants of a matrix --></cell>
