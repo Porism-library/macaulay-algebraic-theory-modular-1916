@@ -246,7 +246,7 @@
                 <cell>48<!-- XREF: ch3, § 47, page 48 (PDF 68), definition of module of principal class --></cell>
             </row>
             <row>
-                <cell>51<!-- XREF: ch3, § 52 -->.</cell>
+                <cell><xref ref="ch3-art-52" text="custom">52</xref>.<tn>The original prints <q>51</q>, an apparent misprint. The definition is in § 52, on the page named.</tn></cell>
                 <cell>Basis consisting of the determinants of a matrix</cell>
                 <cell><xref ref="ch3-art-52" text="custom">52</xref></cell>
             </row>
