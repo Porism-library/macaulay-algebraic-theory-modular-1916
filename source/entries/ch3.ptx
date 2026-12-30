@@ -355,9 +355,9 @@
         </p>
 
         <p>
-            Let <m>F</m> be any polynomial which contains the spread of <m>M</m>. In <m>F</m> put <m>x_1 = \phi_1/\phi'</m>, <m>x_2 = \phi_2/\phi', \ldots, x_{r-1} = \phi_{r-1}/\phi'</m>; then <m>F</m> becomes a rational function of <m>x_r, x_{r+1}, \ldots, x_n</m> of which the denominator is <m>\phi'^l</m>, where <m>l</m> is the degree of <m>F</m>. This rational function vanishes for all points of the spread at which <m>\phi'</m> does not vanish, and its numerator is therefore divisible by <m>\phi</m>. We have then<fn xml:id="ch3-corrected-1">The original prints <m>\frac{\phi_{r-1}}{\phi'}, x_{r+1}, \ldots, x_n</m>, an apparent misprint. Only <m>x_1, \ldots, x_{r-1}</m> are replaced in <m>F(x_1, \ldots, x_n)</m>, and the text calls the result a function of <m>x_r, x_{r+1}, \ldots, x_n</m>, so the argument <m>x_r</m> must stand.</fn>
+            Let <m>F</m> be any polynomial which contains the spread of <m>M</m>. In <m>F</m> put <m>x_1 = \phi_1/\phi'</m>, <m>x_2 = \phi_2/\phi', \ldots, x_{r-1} = \phi_{r-1}/\phi'</m>; then <m>F</m> becomes a rational function of <m>x_r, x_{r+1}, \ldots, x_n</m> of which the denominator is <m>\phi'^l</m>, where <m>l</m> is the degree of <m>F</m>. This rational function vanishes for all points of the spread at which <m>\phi'</m> does not vanish, and its numerator is therefore divisible by <m>\phi</m>. We have then<fn xml:id="ch3-corrected-1">The original prints <m>\frac{\phi_{r-1}}{\phi'}, x_{r+1}, \ldots, x_n</m>, an apparent misprint for <m>\frac{\phi_{r-1}}{\phi'}, x_r, x_{r+1}, \ldots, x_n</m>. Only <m>x_1, \ldots, x_{r-1}</m> are replaced in <m>F(x_1, \ldots, x_n)</m>, and the text calls the result a function of <m>x_r, x_{r+1}, \ldots, x_n</m>, so the argument <m>x_r</m> must stand.</fn>
             <md>F\left(\frac{\phi_1}{\phi'}, \frac{\phi_2}{\phi'}, \ldots, \frac{\phi_{r-1}}{\phi'}, x_r, x_{r+1}, \ldots, x_n\right) = \frac{X\phi}{\phi'^l},</md>
-            where <m>X</m> is a whole function of <m>x_r, x_{r+1}, \ldots, x_n</m>; i.e.<fn xml:id="ch3-corrected-2">The original prints <m>x_{r-1} - \frac{\psi_{r-1}}{\phi'}, x_{r+1}, \ldots, x_n</m>, an apparent misprint. This display rewrites the one before it, and the next line gives <m>F(x_1, x_2, \ldots, x_n)</m>, so the argument <m>x_r</m> must stand.</fn>
+            where <m>X</m> is a whole function of <m>x_r, x_{r+1}, \ldots, x_n</m>; i.e.<fn xml:id="ch3-corrected-2">The original prints <m>x_{r-1} - \frac{\psi_{r-1}}{\phi'}, x_{r+1}, \ldots, x_n</m>, an apparent misprint for <m>x_{r-1} - \frac{\psi_{r-1}}{\phi'}, x_r, x_{r+1}, \ldots, x_n</m>. This display rewrites the one before it, and the next line gives <m>F(x_1, x_2, \ldots, x_n)</m>, so the argument <m>x_r</m> must stand.</fn>
             <md>F\left(x_1 - \frac{\psi_1}{\phi'}, x_2 - \frac{\psi_2}{\phi'}, \ldots, x_{r-1} - \frac{\psi_{r-1}}{\phi'}, x_r, x_{r+1}, \ldots, x_n\right) = \frac{X\phi}{\phi'^l},</md>
             or
             <md>\phi'^lF(x_1, x_2, \ldots, x_n) = 0 \bmod (\psi_1, \ldots, \psi_{r-1}, \phi) = 0 \bmod M.</md>
@@ -396,7 +396,7 @@
             <md>\phi'^lF = 0 \bmod (\psi_1, \ldots, \psi_{r-1}, \phi).</md>
             Hence the product of any <m>rm^2</m> polynomials <m>F</m> and <m>\phi'^{lrm^2}</m> is a member of
             <!-- The page has no comma after the dots. -->
-            <m>(\psi_1^{m^2}, \psi_2^{m^2}, \ldots \psi_{r-1}^{m^2}, \phi^{m^2})</m><fn xml:id="ch3-corrected-3">The original prints <m>\psi_2</m>, an apparent misprint. The line before shows <m>\psi_2^{m^2} = \ldots = \psi_{r-1}^{m^2} = 0 \bmod M</m>, and every other member of this module carries the exponent <m>m^2</m>.</fn> and of <m>M</m>, i.e. <m>M_1^{rm^2}</m> contains <m>M</m>.
+            <m>(\psi_1^{m^2}, \psi_2^{m^2}, \ldots \psi_{r-1}^{m^2}, \phi^{m^2})</m><fn xml:id="ch3-corrected-3">The original prints <m>\psi_2</m>, an apparent misprint for <m>\psi_2^{m^2}</m>. The line before shows <m>\psi_2^{m^2} = \ldots = \psi_{r-1}^{m^2} = 0 \bmod M</m>, and every other member of this module carries the exponent <m>m^2</m>.</fn> and of <m>M</m>, i.e. <m>M_1^{rm^2}</m> contains <m>M</m>.
         </p>
     </section>
 
@@ -464,7 +464,7 @@
             </p>
 
             <p>
-                In the case <m>l = 2</m><fn xml:id="ch3-corrected-4">The original prints <m>n = 2</m>, an apparent misprint. The example is in 3-dimensional space and depends on <m>l</m>: a curve of order <m>\frac{1}{2}l(l+1)</m> is a cubic, and its basis of <m>l + 1 = 3</m> members can be reduced to <m>l = 2</m>, only when <m>l = 2</m>.</fn> the curve is an ordinary space cubic determining a prime module
+                In the case <m>l = 2</m><fn xml:id="ch3-corrected-4">The original prints <m>n = 2</m>, an apparent misprint for <m>l = 2</m>. The example is in 3-dimensional space and depends on <m>l</m>: a curve of order <m>\frac{1}{2}l(l+1)</m> is a cubic, and its basis of <m>l + 1 = 3</m> members can be reduced to <m>l = 2</m>, only when <m>l = 2</m>.</fn> the curve is an ordinary space cubic determining a prime module
                 <md>(f_1, f_2, f_3) = (vw' - v'w, wu' - w'u, uv' - u'v),</md>
                 where <m>u, v, w, u', v', w'</m> are linear. The basis of three members can be reduced to two <m>f_1 - af_2</m>, <m>f_1 - bf_3</m> provided constants <m>a, b, \lambda, \lambda'</m> and linear functions <m>\alpha, \beta</m> can be chosen so that
                 <md>f_1 = \alpha(f_1 - af_2) + \beta(f_1 - bf_3),</md>
@@ -691,7 +691,7 @@
         </p>
 
         <p>
-            Now the spread of <m>(M, \phi)</m> is of dimensions <m>\lt n - r</m>, since <m>\phi</m> does not contain any spread of <m>M</m> of dimensions <m>n - r</m>. Hence the same process can be applied to <m>(M, \phi)</m> as to <m>M</m>; and we finally arrive at a module <m>(M, \phi, \phi', \ldots)</m> with no spread, which is the module <m>(1)</m>. Hence <m>M = [Q_1, Q_2, \ldots, Q_k]</m> where <m>Q_1, Q_2, \ldots, Q_k</m> are all primary modules of ranks <m>\geqslant r</m><fn xml:id="ch3-corrected-5">The original prints <m>\leqslant r</m>, an apparent misprint. M has rank <m>r</m>, and the spreads of <m>(M, \phi), \ldots</m> have dimensions less than <m>n - r</m>, so every primary module found has rank at least <m>r</m>.</fn>.
+            Now the spread of <m>(M, \phi)</m> is of dimensions <m>\lt n - r</m>, since <m>\phi</m> does not contain any spread of <m>M</m> of dimensions <m>n - r</m>. Hence the same process can be applied to <m>(M, \phi)</m> as to <m>M</m>; and we finally arrive at a module <m>(M, \phi, \phi', \ldots)</m> with no spread, which is the module <m>(1)</m>. Hence <m>M = [Q_1, Q_2, \ldots, Q_k]</m> where <m>Q_1, Q_2, \ldots, Q_k</m> are all primary modules of ranks <m>\geqslant r</m><fn xml:id="ch3-corrected-5">The original prints <m>\leqslant r</m>, an apparent misprint for <m>\geqslant r</m>. M has rank <m>r</m>, and the spreads of <m>(M, \phi), \ldots</m> have dimensions less than <m>n - r</m>, so every primary module found has rank at least <m>r</m>.</fn>.
         </p>
     </section>
 

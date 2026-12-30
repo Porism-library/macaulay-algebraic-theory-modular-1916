@@ -369,7 +369,7 @@
         <md>
             \alpha_i'(\beta_0 + \beta_1u + \ldots + \beta_{k-l}u^{k-l}) = D(\beta_{i0} + \beta_{i1}u + \ldots + \beta_{i,\,k-l}u^{k-l}).
         </md>
-        Multiplying by <m>\alpha_u</m>, and putting <m>F_i = D\phi_i</m>, we have<fn xml:id="note-ideals-corrected-1">The original prints <m>\phi_k u^l</m>, an apparent misprint. Since <m>F_i = D\phi_i</m> and <m>\operatorname{norm}\alpha_u = F_0 + F_1u + \ldots + F_ku^k</m>, the series ends in <m>\phi_k u^k</m>, which also matches the degree <m>k</m> of the right-hand side.</fn>
+        Multiplying by <m>\alpha_u</m>, and putting <m>F_i = D\phi_i</m>, we have<fn xml:id="note-ideals-corrected-1">The original prints <m>\phi_k u^l</m>, an apparent misprint for <m>\phi_ku^k</m>. Since <m>F_i = D\phi_i</m> and <m>\operatorname{norm}\alpha_u = F_0 + F_1u + \ldots + F_ku^k</m>, the series ends in <m>\phi_k u^k</m>, which also matches the degree <m>k</m> of the right-hand side.</fn>
         <md>
             \alpha_i'(\phi_0 + \phi_1u + \ldots + \phi_ku^k) = (\beta_{i0} + \beta_{i1}u + \ldots + \beta_{i,\,k-l}u^{k-l})(\alpha_0 + \alpha_1u + \ldots + \alpha_lu^l).
         </md>
