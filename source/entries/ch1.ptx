@@ -296,7 +296,7 @@
                 \alpha_\mu \amp a_\mu' \amp b_\mu' \amp \ldots \amp k_\mu'
                 \end{array}
             </md>
-            This represents the polynomial <m>A_1F_1 + A_2F_2 + \ldots + A_nF_n</m>, in which <m>\alpha_1, \alpha_2, \ldots, \alpha_\mu</m><fn xml:id="ch1-corrected-1">The original prints <m>\alpha_1, \alpha_2, \ldots, \alpha_n</m>, an apparent misprint. The array of <m>D^\prime</m> just above has the <m>\mu</m> rows <m>\alpha_1, \ldots, \alpha_\mu</m>, and the next paragraph speaks of linear functions of <m>\alpha_1, \alpha_2, \ldots, \alpha_\mu</m>.</fn> are the (arbitrarily chosen) coefficients of <m>A_1, A_2, \ldots, A_n</m> which are not zeros. Choose <m>\lambda_1, \lambda_2, \ldots, \lambda_\mu</m> in the previous diagram so that we have identically
+            This represents the polynomial <m>A_1F_1 + A_2F_2 + \ldots + A_nF_n</m>, in which <m>\alpha_1, \alpha_2, \ldots, \alpha_\mu</m><fn xml:id="ch1-corrected-1">The original prints <m>\alpha_1, \alpha_2, \ldots, \alpha_n</m>, an apparent misprint for <m>\alpha_1, \alpha_2, \ldots, \alpha_\mu</m>. The array of <m>D^\prime</m> just above has the <m>\mu</m> rows <m>\alpha_1, \ldots, \alpha_\mu</m>, and the next paragraph speaks of linear functions of <m>\alpha_1, \alpha_2, \ldots, \alpha_\mu</m>.</fn> are the (arbitrarily chosen) coefficients of <m>A_1, A_2, \ldots, A_n</m> which are not zeros. Choose <m>\lambda_1, \lambda_2, \ldots, \lambda_\mu</m> in the previous diagram so that we have identically
             <md>
                 X^{(0)}F_1 + X^{(1)}F_2 + \ldots + X^{(n-1)}F_n = A_1F_1 + A_2F_2 + \ldots + A_nF_n.
             </md>
