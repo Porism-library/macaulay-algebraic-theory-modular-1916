@@ -1496,7 +1496,7 @@
                 <!-- page 59 (PDF 79) -->
                 whose elements are polynomials, such that the general solution is
                 <md>X_i = A_1f_{1i} + A_2f_{2i} + \ldots + A_lf_{li} \quad (i = 1, 2, \ldots, k)</md>
-                where <m>A_1, A_2, \ldots, A_k</m><fn xml:id="ch3-reading-1">The original prints <m>A_1, A_2, \ldots, A_k</m>, perhaps a misprint for <m>A_1, A_2, \ldots, A_l</m>. The array of solutions has <m>l</m> rows, and the general solution just above is <m>X_i = A_1f_{1i} + \ldots + A_lf_{li}</m>. <url href="https://github.com/Porism-library/macaulay-algebraic-theory-modular-1916/issues/17" visual="the question on GitHub">See the question on GitHub</url></fn> are arbitrary polynomials. The rows of this array are not independent.
+                where <m>A_1, A_2, \ldots, A_l</m><fn xml:id="ch3-corrected-6">The original prints <m>A_1, A_2, \ldots, A_k</m>, an apparent misprint. The array of solutions has <m>l</m> rows, and the general solution just above is <m>X_i = A_1f_{1i} + \ldots + A_lf_{li}</m>.</fn> are arbitrary polynomials. The rows of this array are not independent.
             </p>
 
             <p>
