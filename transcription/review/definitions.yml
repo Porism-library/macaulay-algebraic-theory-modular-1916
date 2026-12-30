@@ -4,7 +4,8 @@ decisions:
     where: "page xii, row 'Basis consisting of the determinants of a matrix', Art. column"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions. A second reviewer agreed on this correction."
     source: page
     printed: '51<!-- XREF: ch3, § 52 -->'
     corrected: '52<!-- XREF: ch3, § 52 -->'

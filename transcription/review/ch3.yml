@@ -74,7 +74,8 @@ decisions:
     where: "§ 54, 'where A_1, A_2, ..., A_k are arbitrary polynomials'"
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions. A second reviewer agreed on this correction."
     source: page
     printed: 'where <m>A_1, A_2, \ldots, A_k</m> are arbitrary polynomials'
     corrected: 'where <m>A_1, A_2, \ldots, A_l</m> are arbitrary polynomials'
